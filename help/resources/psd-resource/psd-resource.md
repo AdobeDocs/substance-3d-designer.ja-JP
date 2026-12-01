@@ -21,7 +21,7 @@ ht-degree: 0%
 
 Designerでは、Adobe Photoshopファイル(`.psd`)のカンバスとレイヤーを[ビットマップリソース](../../resources/bitmap-resource/bitmap-resource.md)に抽出できます。
 
-[レイヤー](https://helpx.adobe.com/photoshop/desktop/create-manage-layers/get-started-layers/layers-overview.html)は、Photoshopファイル内のアートワークの個々のコンポーネントです。 各レイヤーは、個別のビットマップリソースに抽出されます。
+[レイヤー](https://helpx.adobe.com/jp/photoshop/desktop/create-manage-layers/get-started-layers/layers-overview.html)は、Photoshopファイル内のアートワークの個々のコンポーネントです。 各レイヤーは、個別のビットマップリソースに抽出されます。
 
 </td>
 </tr>
