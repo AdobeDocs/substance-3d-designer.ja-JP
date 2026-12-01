@@ -51,7 +51,7 @@ ht-degree: 0%
 
 ### よりスムーズな操作
 
-検索も修正されました。[検索バー](../../interface/the-graph-view/node-finder/node-finder.md)は、グラフの右上隅の&#x200B;**常に手の届く**位置にあります。ファジー検索ではより関連性の高い結果が返されます。
+検索も修正されました。[検索バー](../../interface/the-graph-view/node-finder/node-finder.md)は、グラフの右上隅の&#x200B;**常に手の届く**&#x200B;位置にあります。ファジー検索ではより関連性の高い結果が返されます。
 QOLを改善して、日々のグラフ編集を高速化することもできます。
 
 * ショートカットを使用して追加されたノードは、現在、カーソル位置&#x200B;**に**&#x200B;作成されています。
@@ -66,7 +66,7 @@ QOLを改善して、日々のグラフ編集を高速化することもでき�
 
 [MaterialX](https://materialx.org/)は、豊富なマテリアルや見栄えの開発コンテンツを表現するためのオープンスタンダードです。DCC、ゲームエンジン、レンダラーを通じて広くサポートされ、USDを通じて移植可能です。
 
-Designer 16.0](../version-16-0/version-16-0.md#openpbr-support)で導入された[OpenPBRのサポートに従って、**SubstanceグラフをMaterialXマテリアルとして書き出し**&#x200B;できます。 Designerでマテリアルを1回作成し、数回クリックするだけで任意のMaterialXパイプラインに取り込むことができます。
+Designer 16.0[&#128279;](../version-16-0/version-16-0.md#openpbr-support)で導入されたOpenPBRのサポートに従って、**SubstanceグラフをMaterialXマテリアルとして書き出し**&#x200B;できます。 Designerでマテリアルを1回作成し、数回クリックするだけで任意のMaterialXパイプラインに取り込むことができます。
 
 <img style="display: block; margin: auto; margin-top: 32px; margin-bottom: 32px" src="./version-16-1.resources/version-16-1-materialx-render.png" alt="DesignerからMaterialXとして書き出され、他のアプリケーションでレンダリングされたマテリアル" />
 
