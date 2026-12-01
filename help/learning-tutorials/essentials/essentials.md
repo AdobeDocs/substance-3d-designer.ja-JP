@@ -2,7 +2,7 @@
 title: 必須知識
 description: Designer/Learning Hub/エッセンシャルナレッジ
 hold: true
-source-git-commit: 6327072f1c7ba5ef620b4feacd7df766f133adff
+source-git-commit: 3e030048b00779c5f22145a39924613d51747b83
 workflow-type: tm+mt
 source-wordcount: '121'
 ht-degree: 0%
@@ -14,14 +14,14 @@ ht-degree: 0%
 
 <table style="border: 0; table-layout: fixed">
 <tr style="border: 0">
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![キーコンセプト](essentials.resources/essentials-key-concepts-card.png)](key-concepts/substance-graph-key-concepts.md)
 
 Designerで正常に機能するには、サブグラフ、継承、表示パラメーターなど、いくつかの重要な概念をよく理解する必要があります。
 
 </td>
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![ベストプラクティス](essentials.resources/essentials-best-practices-card.png)](best-practices/best-practices.md)
 
@@ -33,16 +33,16 @@ Designerで正常に機能するには、サブグラフ、継承、表示パラ
 
 <table style="border: 0; table-layout: fixed">
 <tr style="border: 0">
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![用語集](essentials.resources/essentials-glossary-card.png)](glossary/glossary.md)
 
 Designerでの作業に関連する用語と定義の集まり。
 
 </td>
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
-[![PBRガイド](essentials.resources/essentials-pbr-guide-card.png)](https://www.adobe.com/jp/learn/substance-3d-designer/web/the-pbr-guide-part-1)
+[![PBRガイド](essentials.resources/essentials-pbr-guide-card.png)](https://www.adobe.com/learn/substance-3d-designer/web/the-pbr-guide-part-1)
 
 Physically Based Rendering(PBR)の概要と、マテリアルをオーサリングする際にPBRの原則を適用する方法について理解します。
 
