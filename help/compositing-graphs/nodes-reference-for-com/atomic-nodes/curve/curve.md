@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/jp/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/curve.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/curve.html"
 breadcrumb-title: ""
 description: '[カーブ]ノードを使用すると、カスタマイズ可能なカーブを使用してテクスチャ値を調整し、正確なカラーと明るさのコントロールを行うことができます。'
 helpx_creative_field: ""
@@ -10,7 +10,8 @@ helpx_tags: ""
 title: カーブ
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '611'
 ht-degree: 2%
@@ -22,7 +23,7 @@ ht-degree: 2%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![アトミックノード:カーブ](curve.resources/comp_curve_1.png "アトミックノード:カーブ"){width="100%"}
+![アトミックノード:カーブ](../atomic-nodes.resources/comp_curve.png "アトミックノード:カーブ"){width="200px"}
 
 <b>イン：</b> アトミックノード
 
@@ -219,7 +220,7 @@ RGBカーブモードでは、![](curve.resources/image2017-2-17-14-55-0.png)を
 
 ![](curve.resources/viewzoom.gif)
 
-## 入力コネクタ
+## 入力コネクター
 
 |  |  |
 | --- | --- |

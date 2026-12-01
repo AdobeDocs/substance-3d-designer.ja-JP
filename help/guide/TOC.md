@@ -3,16 +3,46 @@ user-guide-title: Substance 3D Designer
 breadcrumb-title: Substance 3D Designer
 user-guide-description: Substance 3D Designer
 nudge: true
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 4790fe9a3e4ad3a136dd903aac71df90bc792ef2
 workflow-type: tm+mt
-source-wordcount: '1905'
+source-wordcount: '1992'
 ht-degree: 22%
 ---
 
 # Substance 3D Designer {#using}
 
 + [ユーザーガイド](/help/home/home.md)
++ {hide-from-toc}ラーニングとチュートリアル{#learning-tutorials}
+  + [学習ハブ](/help/learning-tutorials/learning-hub.md)
+  + [はじめに](/help/learning-tutorials/getting-started/getting-started.md)
+  + 基本{#essentials}
+    + キーコンセプト{#key-concepts}
+      + [Substance グラフの重要な概念](/help/learning-tutorials/essentials/key-concepts/substance-graph-key-concepts.md)
+    + ベストプラクティス{#best-practices}
+      + [ベストプラクティス](/help/learning-tutorials/essentials/best-practices/best-practices.md)
+      + [Filesizeの削減ガイドライン](/help/learning-tutorials/essentials/best-practices/filesize-reduction-gui/filesize-reduction-guidelines.md)
+      + [グラフ作成のエチケット](/help/learning-tutorials/essentials/best-practices/graph-creation-etiquette/graph-creation-etiquette.md)
+      + [パフォーマンス最適化ガイドライン](/help/learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md)
+    + [用語集](/help/learning-tutorials/essentials/glossary/glossary.md)
+    + [サンプル](/help/learning-tutorials/all-samples/all-samples.md)
+  + ワークフロー{#workflows}
+    + [ワークフローガイド](/help/learning-tutorials/workflows/workflows.md)
+    + 3D シーンの操作{#working-with-3d-scenes}
+      + [3D シーンの操作](/help/learning-tutorials/workflows/working-with-3d-scenes/working-with-3d-scenes.md)
+      + [マテリアルの上書き](/help/learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md)
+      + [マテリアルの価値観とテクスチャを抽出する](/help/learning-tutorials/workflows/working-with-3d-scenes/extracting-materials/extracting-materials.md)
+      + [シーンの書き出し](/help/learning-tutorials/workflows/working-with-3d-scenes/exporting-scenes/exporting-scenes.md)
+    + [スプラインの操作](/help/learning-tutorials/workflows/working-with-path-and-splines/working-with-path-and-spline-tools.md)
+    + [SDF 関数の操作](/help/learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 + [用語集](/help/glossary/glossary.md)
++ {hide-from-toc}開始する前に{#before-you-start}
+  + [始める前に](/help/before-you-start/before-you-start.md)
+  + [ライセンス認証とライセンス](/help/before-you-start/activation-and-licenses/activation-and-licenses.md)
+  + [必要システム構成](/help/before-you-start/system-requirements/system-requirements.md)
+  + 概要{#overview}
+    + [概要](/help/before-you-start/overview/overview.md)
+    + [パッケージとは （.sbsファイル）](/help/before-you-start/overview/what-is-a-3d-file/what-is-a-substance-3d-file.md)
+  + [ワークフローの概要](/help/before-you-start/workflow-overview/workflow-overview.md)
 + はじめに{#getting-started}
   + [はじめに](/help/getting-started/getting-started.md)
   + [ライセンス認証とライセンス](/help/getting-started/activation-and-licenses/activation-and-licenses.md)
@@ -46,6 +76,7 @@ ht-degree: 22%
       + [フレーム](/help/interface/the-graph-view/graph-items/frame/frame.md)
       + [注釈](/help/interface/the-graph-view/graph-items/comment/comment.md)
       + [ピン](/help/interface/the-graph-view/graph-items/navigation-pin/navigation-pin.md)
+  + {hide-from-toc}[キーボードショートカット](/help/interface/shortcuts/shortcuts.md)
   + ライブラリ{#library}
     + [ライブラリ](/help/interface/the-library/the-library.md)
     + [カスタムコンテンツとフィルターの管理](/help/interface/the-library/managing-custom-content/managing-custom-content-and-filters.md)
@@ -75,6 +106,8 @@ ht-degree: 22%
     + [ベクターグラフィック - SVGリソース](/help/resources/vector-graphics-svg-res/vector-graphics-svg-resource.md)
     + [ベクター編集ツール](/help/resources/vector-graphics-svg-res/vector-editing-tools/vector-editing-tools.md)
   + [3D シーンリソース](/help/resources/3d-scene-resource/3d-scene-resource.md)
+  + {hide-from-toc}[Photoshopファイルを読み込んでいます](/help/resources/psd-resource/psd-resource.md)
+  + {hide-from-toc}[Illustratorファイルを読み込んでいます](/help/resources/ai-artboard-resource/ai-artboard-resource.md)
   + [AxF – アピアランス交換形式](/help/resources/axf-appearance-exchange/axf-appearance-exchange-format.md)
   + [フォントリソース](/help/resources/font-resource/font-resource.md)
   + [依存関係からの警告](/help/resources/warnings-from-dep/warnings-from-dependencies.md)
@@ -764,6 +797,7 @@ ht-degree: 22%
 + リリースノート{#release-notes}
   + [リリースノート](/help/release-notes/release-notes.md)
   + [すべての変更](/help/release-notes/all-changes/all-changes.md)
+  + {hide-from-toc}[バージョン16.1](/help/release-notes/version-16-1/version-16-1.md)
   + [バージョン16.0](/help/release-notes/version-16-0/version-16-0.md)
   + [バージョン15.1](/help/release-notes/version-15-1/version-15-1.md)
   + [バージョン15.0](/help/release-notes/version-15-0/version-15-0.md)

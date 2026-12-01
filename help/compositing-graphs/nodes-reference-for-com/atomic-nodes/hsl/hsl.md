@@ -1,7 +1,7 @@
 ---
-helpx_url: "https://helpx.adobe.com/jp/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/hsl.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/hsl.html"
 breadcrumb-title: ""
-description: HSLノードを使用して、テクスチャの色相、彩度、明度を調整し、カラーの操作や補正を行います。
+description: HSLノードを使用して、色相、彩度、色明度のテクスチャを調整し、カラーを操作および補正します。
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Atomic nodes > HSL
 helpx_experience_level: ""
@@ -10,7 +10,8 @@ helpx_tags: ""
 title: HSL
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '152'
 ht-degree: 9%
@@ -22,9 +23,9 @@ ht-degree: 9%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![原子ノード： HSL](hsl.resources/comp_hsl_1.png "原子ノード： HSL"){width="100%"}
+![アトミックノード: HSL](../atomic-nodes.resources/comp_hsl.png "アトミックノード: HSL"){width="200px"}
 
-<b>In:</b>個のアトミックノード
+<b>イン：</b> アトミックノード
 
 </td>
 <td style="border: 0; width:66.66%; vertical-align:top" width="66.66%" valign="top">
@@ -53,11 +54,11 @@ ht-degree: 9%
 
 |  |  |
 | --- | --- |
-| <b>色相</b> *フロート* | 入力画像のカラーを指定します。   0.5より小さい値を指定すると色相が負にシフトし、0.5より大きい値を指定するとプラスにシフトします。 |
-| <b>彩度</b> *フロート* | 入力画像のカラーの彩度を指定します。   0.5より小さい値を指定すると彩度が下がり、0.5より大きい値を指定すると彩度が上がります。 |
-| <b>明るさ</b> *フロート* | 入力イメージの明度を決定します。0.5より小さい値を指定すると明度が下がり、0.5より大きい値を指定すると明度が上がります。 |
+| <b>色相</b> *浮動小数* | 入力画像のカラーを指定します。   0.5より小さい値を指定すると色相が負にシフトし、0.5より大きい値を指定するとプラスにシフトします。 |
+| <b>彩度</b> *浮動小数* | 入力画像のカラーの彩度を指定します。   0.5より小さい値を指定すると彩度が下がり、0.5より大きい値を指定すると彩度が上がります。 |
+| <b>明度</b> *浮動小数* | 入力画像の明度を指定します。0.5より小さい値にすると明度が下がり、0.5より大きい値にすると上がります。 |
 
-## 入力コネクタ
+## 入力コネクター
 
 |  |  |
 | --- | --- |

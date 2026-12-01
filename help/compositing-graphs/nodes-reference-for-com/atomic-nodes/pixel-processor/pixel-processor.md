@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/jp/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/pixel-processor.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/pixel-processor.html"
 breadcrumb-title: ""
 description: ピクセルプロセッサーノードを使用すると、高度なテクスチャ処理用のカスタム式を使用して個々のピクセルを処理できます。
 helpx_creative_field: ""
@@ -10,9 +10,10 @@ helpx_tags: ""
 title: ピクセルプロセッサー
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
-source-wordcount: '353'
+source-wordcount: '359'
 ht-degree: 1%
 ---
 
@@ -22,7 +23,7 @@ ht-degree: 1%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![アトミックノード: ピクセルプロセッサー](pixel-processor.resources/comp_pixelprocessor_1.png "アトミックノード: ピクセルプロセッサー"){width="100%"}
+![アトミックノード: ピクセルプロセッサー](../atomic-nodes.resources/comp_pixelprocessor.png "アトミックノード: ピクセルプロセッサー"){width="200px"}
 
 <b>イン：</b> アトミックノード
 
@@ -51,18 +52,16 @@ ht-degree: 1%
 
 このピクセルプロセッサーは、[バリュープロセッサー](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/value-processor/value-processor.md)に似ています。これは1つの値でのみ実行され、ピクセルプロセッサーと比較して適切な最適化を行うことができます。
 
-ノードベースのエディターで[シェーダー](../../../../glossary/glossary.md)関数を作成する場合は、ピクセルプロセッサーを使用すると使い慣れた環境を実現できます。
-
+ノードベースのエディターで[シェーダー](../../../../learning-tutorials/essentials/glossary/glossary.md#s)関数を作成する場合は、ピクセルプロセッサーを使用すると使い慣れた環境を実現できます。
 
 >[!TIP]
 >
-> ピクセルプロセッサーノードの簡単な使用方法を示す注釈付きのプロジェクトファイルは、このドキュメントの[サンプルSubstance グラフ](../../../../compositing-graphs/sample-compositing-graphs/sample-substance-compositing-graphs.md)のセクションにあります。
+> ピクセルプロセッサーと[Substance関数グラフ](../../../../function-graphs/the-function-graph/the-function-graph.md)の使用を開始するには、以下の[サンプルプロジェクト](#sample-projects)のセクションを参照してください。
+> この種のグラフを扱い、数学的な演算を行うことは、このノードから何かを得るために必須です。
+>
+> [バリュープロセッサー](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/value-processor/value-processor.md)ノードは、次のことを学ぶための良い出発点でもあります。
 > 
-> [バリュープロセッサー](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/value-processor/value-processor.md)ノードは、[Substance関数グラフ](../../../../function-graphs/the-function-graph/the-function-graph.md)について理解するための良い出発点となります。
-> 
-> また、この種のノードを使用して数学的な演算を実行することは、このグラフから何かを得るために必須です。
-> 
-> また、[UV](../../../../glossary/glossary.md)、[テクスチャサンプリング](../../../../glossary/glossary.md)、およびベクターの概念を理解しておくことをお勧めします。
+> また、[UV](../../../../learning-tutorials/essentials/glossary/glossary.md#u)、[テクスチャサンプリング](../../../../learning-tutorials/essentials/glossary/glossary.md#t)、およびベクターの概念を理解しておくことをお勧めします。
 
 
 ## パラメーター
@@ -70,7 +69,7 @@ ht-degree: 1%
 |  |  |
 | --- | --- |
 | <b>カラーモード</b> *ブーリアン* | グレースケールとカラー出力画像を切り替えます。 |
-| <b>ピクセル関数あたり</b> *浮動小数/浮動小数4* | [Substance関数のグラフ](../../../../function-graphs/the-function-graph/the-function-graph.md)が出力イメージのピクセルごとに評価されました。   現在のピクセルの[正規化](../../../../glossary/glossary.md)位置にアクセスするには、<b>$pos</b>変数に設定された[Get 浮動小数 2](../../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/get-nodes/get-nodes.md)ノードを使用します。 |
+| <b>ピクセル関数あたり</b> *浮動小数/浮動小数4* | [Substance関数のグラフ](../../../../function-graphs/the-function-graph/the-function-graph.md)が出力イメージのピクセルごとに評価されました。   現在のピクセルの[正規化](../../../../learning-tutorials/essentials/glossary/glossary.md#n)位置にアクセスするには、<b>$pos</b>変数に設定された[Get 浮動小数 2](../../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/get-nodes/get-nodes.md)ノードを使用します。 |
 
 ## 入力コネクター
 
@@ -82,3 +81,13 @@ ht-degree: 1%
 ## 例
 
 *近日公開。*
+
+
+## サンプルプロジェクト
+
+<table style="border: 0">
+{{sample-pixel-processor}}
+{{sample-pixel-processor-convolution}}
+{{sample-pixel-processor-loop}}
+{{sample-functions-in-sbs-グラフ}}
+</table>
