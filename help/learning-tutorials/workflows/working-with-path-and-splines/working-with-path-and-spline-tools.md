@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/jp/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/working-with-path-and-spline-tools.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/working-with-path-and-spline-tools.html"
 breadcrumb-title: ""
 description: パスとスプラインツールを操作して、グラフにプロシージャルパターンやオーガニックなシェイプを作成する方法を説明します。
 helpx_creative_field: ""
@@ -11,7 +11,7 @@ title: パススプラインツールの操作
 user-guide-description: ""
 user-guide-title: ""
 hold: true
-source-git-commit: f9d18a20cc884fa5d010504bbd081d0f89c9f268
+source-git-commit: 6327072f1c7ba5ef620b4feacd7df766f133adff
 workflow-type: tm+mt
 source-wordcount: '1544'
 ht-degree: 0%
@@ -85,7 +85,7 @@ ht-degree: 0%
 
 これら2つの設定のいずれかを推奨状態に変更すると、パフォーマンスが大幅に向上します。
 
-![ライブラリのパスツール](working-with-path-and-spline-tools.resources/PathsTools.jpg "ライブラリのパスツール")
+![ライブラリのパスツール](working-with-path-and-spline-tools.resources/PathsTools.jpg "ライブラリのパスツール"){align="center" width="80%" zoomable="yes"}
 
 ## パスツール
 
@@ -96,7 +96,7 @@ ht-degree: 0%
 または、[Mask to Paths](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/mask-to-paths/mask-to-paths.md)ノードを使用して、グレースケールイメージからパスを抽出できます。\
 これは現在、複雑な図形を作成する唯一の方法です。[パスパスパスのノード](../../../compositing-graphs/nodes-reference-for-com/nodes-reference-for-substance-compositing-graphs.md)のライブラリ全体を利用して、最終的にSubstanceに変換される図形を作成できます。
 
-![パス生成ノード](working-with-path-and-spline-tools.resources/paths_generation.png "パス生成ノード"){width="600px"}
+![パス生成ノード](working-with-path-and-spline-tools.resources/paths_generation.png "パス生成ノード"){align="center" width="80%" zoomable="yes"}
 
 ### パスの編集
 
@@ -136,7 +136,7 @@ ht-degree: 0%
 
 <b>マスク/パスにマスク/スプラインへのパス</b>
 
-![スプラインへのパス](working-with-path-and-spline-tools.resources/paths_to_spline.png "スプラインへのパス")
+![スプラインへのパス](working-with-path-and-spline-tools.resources/paths_to_spline.png "スプラインへのパス"){align="center" width="80%" zoomable="yes"}
 
 ### パス形式の仕様
 
@@ -145,7 +145,7 @@ ht-degree: 0%
 
 この仕様を使用して、このフォーマットを使用して独自のノードを作成し、[Paths 頂点プロセッサ](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-vertex-processor/paths-vertex-processor.md)のノードを最大限に活用できます。
 
-![ライブラリ内のスプラインツール](working-with-path-and-spline-tools.resources/SplineTools.jpg "ライブラリ内のスプラインツール")
+![ライブラリ内のスプラインツール](working-with-path-and-spline-tools.resources/SplineTools.jpg "ライブラリ内のスプラインツール"){align="center" width="80%" zoomable="yes"}
 
 ## スプラインツール
 
@@ -184,7 +184,7 @@ ht-degree: 0%
 
 これは、[スプラインブリッジ（一覧）](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-bridge-list/spline-bridge-list.md)、[スプラインブリッジマッパー](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-bridge-mapper-gra/spline-bridge-mapper-grayscale.md)、[スプライン結合リスト](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-merge-list/spline-merge-list.md)など、スプラインを結合する必要があるノードに影響を与えます。
 
-![リンク作成モードでスプラインを追加しています](working-with-path-and-spline-tools.resources/splines_link_modes.gif "リンク作成モードでスプラインを追加しています")
+![リンク作成モードでスプラインを追加しています](working-with-path-and-spline-tools.resources/splines_link_modes.gif "リンク作成モードでスプラインを追加しています"){align="center" width="80%" zoomable="yes"}
 
 ### スプライン入力および出力
 
@@ -211,7 +211,7 @@ ht-degree: 0%
 </td>
 <td style="border: 0;" valign="top">
 
-![スプラインノードのプレビュー出力](working-with-path-and-spline-tools.resources/spline_preview_output.png "スプラインノードのプレビュー出力")
+![スプラインノードのプレビュー出力](working-with-path-and-spline-tools.resources/spline_preview_output.png "スプラインノードのプレビュー出力"){zoomable="yes"}
 
 </td>
 </tr>
@@ -219,7 +219,7 @@ ht-degree: 0%
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="75%" style="border: 0;" valign="top">
 
 ### セグメントとしてレンダリング
 
@@ -228,7 +228,7 @@ ht-degree: 0%
 スプラインをピクセルとして描画するには、ツールセットを使用して、スプラインの軌道に沿って描画された直線またはセグメントに単純化します。
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="25%" style="border: 0;" valign="top">
 
 ![セグメントとしてレンダリングされたスプライン](working-with-path-and-spline-tools.resources/Spline_Segments.jpg "セグメントとしてレンダリングされたスプライン")
 
@@ -248,4 +248,4 @@ ht-degree: 0%
 
 * [スプラインレンダリング](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-render/spline-render.md)または[スプライン塗りつぶし](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-fill/spline-fill.md)ノードで、シェイプとプロパティを使用してスプラインをレンダリングします。
 * [スプラインマッパー](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-mapper-grayscale/spline-mapper-grayscale.md)、[スプラインブリッジマッパー](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-bridge-mapper-gra/spline-bridge-mapper-grayscale.md)および[スプラインフローマッパー](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-flow-mapper/spline-flow-mapper.md)などのマッピングノードを使用して、スプラインに沿ってイメージをマップします。
-* スプライン[&#128279;](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/scatter-spline-grayscale/scatter-on-spline-grayscale.md)ノードの散乱を使用して、スプラインに沿って散乱パターンを作成します。
+* スプライン](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/scatter-spline-grayscale/scatter-on-spline-grayscale.md)ノードの[散乱を使用して、スプラインに沿って散乱パターンを作成します。

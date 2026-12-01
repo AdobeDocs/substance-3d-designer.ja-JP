@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/jp/substance-3d-designer/home.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/home.html"
 breadcrumb-title: ""
 description: Substance 3D Designerを使用して、ノードベースのワークフローでプロシージャルマテリアル、テクスチャ、3Dアセットを作成する方法について説明します。
 helpx_creative_field: ""
@@ -11,24 +11,24 @@ title: Substance 3D Designerユーザーガイド
 user-guide-description: ""
 user-guide-title: ""
 hold: true
-source-git-commit: 2932a9f9faa178cfeb1391fcf6701568c87d1302
+source-git-commit: 6327072f1c7ba5ef620b4feacd7df766f133adff
 workflow-type: tm+mt
-source-wordcount: '345'
-ht-degree: 49%
+source-wordcount: '267'
+ht-degree: 37%
 ---
 
 # Substance 3D Designerユーザーガイド
 
-![Substance 3D Designerのメインウィンドウ](home.resources/ds-main-window.png "Substance 3D Designerのメインウィンドウ")
+![Substance 3D Designerのメインウィンドウ](home.resources/ds-main-window.png "Substance 3D Designerのメインウィンドウ"){zoomable="yes"}
 
 <table style="border: 0; table-layout: fixed;">
 <tr style="border: 0;">
-<td width="15%" style="border: 0;" valign="top">
+<td width="10%" style="border: 0;" valign="top">
 
 ![Substance 3D Designerアイコン](../assets/icons/ds-icon.png)
 
 </td>
-<td width="85%" style="border: 0;" valign="top">
+<td width="90%" style="border: 0;" valign="top">
 
 [Substance 3D Designer](https://www.adobe.com/jp/products/substance3d-designer.html)は、**マテリアル グラフ**&#x200B;を使用して、プロシージャルのパターンおよびノイズから&#x200B;**テクスチャを生成**&#x200B;できるノードオーサリングソフトウェアです。 また、3D シーンの視覚化および&#x200B;**ベイク処理テクスチャ**&#x200B;のための強力なソリューションも含まれています。
 
@@ -36,13 +36,9 @@ ht-degree: 49%
 </tr>
 </table>
 
-Designer で使用されている単語や概念になじみがありませんか？ [用語集](../learning-tutorials/essentials/glossary/glossary.md)に移動して詳細を確認してください。
-
-このマニュアルで回答されていない質問がある場合は、[コミュニティサポートフォーラム](https://community.adobe.com/t5/substance-3d-designer/ct-p/ct-substance-3d-designer)で自由に質問してください。 PBR の詳細については、[物理ベースレンダリングガイド](https://substance3d.adobe.com/tutorials/courses/the-pbr-guide-part-1)をダウンロードすることもできます。
-
 <table style="border: 0; table-layout: fixed;">
 <tr style="border: 0;">
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![home-before-you-start-card.png](home.resources/home-before-you-start-card.png)](../before-you-start/before-you-start.md)
 
@@ -52,7 +48,7 @@ Designer で使用されている単語や概念になじみがありません�
 * [ワークフローの概要](../before-you-start/workflow-overview/workflow-overview.md)
 
 </td>
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![学習ハブ](home.resources/home-learning-hub-card.png)](../learning-tutorials/learning-hub.md)
 
@@ -69,13 +65,13 @@ Designer で使用されている単語や概念になじみがありません�
 
 <table style="border: 0; table-layout: fixed;">
 <tr style="border: 0;">
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![インターフェイス](home.resources/home-interface-card.png)](../interface/interface.md)
 
 <table style="border: 0; table-layout: fixed;">
 <tr style="border: 0;">
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 * [ホーム画面](../interface/home-screen/home-screen.md)
 * [ワークスペースの配置](../interface/customizing-your-wor/customizing-your-workspace.md)
@@ -85,7 +81,7 @@ Designer で使用されている単語や概念になじみがありません�
 * [グラフビュー](../interface/the-graph-view/the-graph-view.md)
 
 </td>
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 * [ライブラリ](../interface/the-library/the-library.md)
 * [プロパティ](../interface/properties/properties.md)
@@ -99,13 +95,13 @@ Designer で使用されている単語や概念になじみがありません�
 </table>
 
 </td>
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![グラフ](home.resources/home-substance-graphs-card.png)](../compositing-graphs/substance-compositing-graphs.md)
 
 <table style="border: 0; table-layout: fixed;">
 <tr style="border: 0;">
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 * [キーコンセプト](../learning-tutorials/essentials/key-concepts/substance-graph-key-concepts.md)
 * [グラフの作成](../compositing-graphs/creating-compositing-gra/creating-a-substance-compositing-graph.md)
@@ -115,7 +111,7 @@ Designer で使用されている単語や概念になじみがありません�
 * [出力サイズ](../compositing-graphs/output-size/output-size.md)
 
 </td>
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 * [値](../compositing-graphs/values-compositing-graphs/values-in-substance-compositing-graphs.md)
 * [SBSARへの公開](../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)
@@ -134,7 +130,7 @@ Designer で使用されている単語や概念になじみがありません�
 
 <table style="border: 0; table-layout: fixed;">
 <tr style="border: 0;">
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![リソース](home.resources/home-resources-card.png)](../resources/resources.md)
 
@@ -147,7 +143,7 @@ Designer で使用されている単語や概念になじみがありません�
 * [依存関係からの警告](../resources/warnings-from-dep/warnings-from-dependencies.md)
 
 </td>
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![パイプラインとプロジェクトの構成](home.resources/home-pipeline-project-config-card.png)](../pipeline-and-project-con/pipeline-and-project-configuration.md)
 
@@ -163,7 +159,7 @@ Designer で使用されている単語や概念になじみがありません�
 
 <table style="border: 0; table-layout: fixed;">
 <tr style="border: 0;">
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![技術的な問題](home.resources/home-technical-issues-card.png)](../technical-issues/technical-issues.md)
 
@@ -177,7 +173,7 @@ Designer で使用されている単語や概念になじみがありません�
 * [ユーザーインターフェイスの問題](../technical-issues/user-interface-issues/user-interface-issues.md)
 
 </td>
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 ![コミュニティ](home.resources/home-our-community-card.png)
 
