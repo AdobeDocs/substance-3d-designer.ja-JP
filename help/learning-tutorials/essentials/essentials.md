@@ -42,7 +42,7 @@ Designerでの作業に関連する用語と定義の集まり。
 </td>
 <td width="50%" style="border: 0;" valign="top">
 
-[![PBRガイド](essentials.resources/essentials-pbr-guide-card.png)](https://www.adobe.com/learn/substance-3d-designer/web/the-pbr-guide-part-1)
+[![PBRガイド](essentials.resources/essentials-pbr-guide-card.png)](https://www.adobe.com/jp/learn/substance-3d-designer/web/the-pbr-guide-part-1)
 
 Physically Based Rendering(PBR)の概要と、マテリアルをオーサリングする際にPBRの原則を適用する方法について理解します。
 
