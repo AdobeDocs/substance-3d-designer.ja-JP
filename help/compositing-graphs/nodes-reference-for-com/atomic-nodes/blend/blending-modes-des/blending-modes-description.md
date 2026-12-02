@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/jp/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/blend/blending-modes-description.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Substance 3D Designerで、テクスチャを様々な合成エフェクトと組み合わせる際に使用できる描画モードについて説明します。
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Atomic nodes > Blend > Blending modes
@@ -8,15 +8,14 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: 描画モード
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 989234054615406114d2f7664ebee6f8c86f4bf2
+user-guide-description: ""
+user-guide-title: ""
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '555'
 ht-degree: 2%
-
 ---
-
 
 # 描画モード
 
@@ -28,17 +27,17 @@ ht-degree: 2%
 
 ![描画モード：コピー](blending-modes-description.resources/image2015-8-20-9-38-0.png "描画モード：コピー"){zoomable="yes"}
 
-カラー画像の場合、アルファチャンネルは不透明度のデフォルトで考慮されます。
+カラー画像の場合、アルファチャンネル度は不透明度のデフォルトで考慮されます。
 
-これは、「Alphaブレンド」パラメーターを使用して変更できます。
+これは&#39;アルファブレンディング&#39;パラメーターを使用して変更できます。
 
 ![描画モード：コピー(2)](blending-modes-description.resources/image2015-8-20-14-15-29.png "描画モード：コピー(2)"){zoomable="yes"}
 
-## 追加(覆い焼き（リニア）)
+## 追加(覆い焼きリニア)
 
 *追加*&#x200B;描画モードでは、前景入力値が背景の対応する各ピクセルに追加されます。
 
-![描画モード：追加(覆い焼き（リニア）](blending-modes-description.resources/image2015-8-20-9-38-19.png "描画モード：追加(覆い焼き（リニア）)"){zoomable="yes"}
+![描画モード：追加(覆い焼きリニア)](blending-modes-description.resources/image2015-8-20-9-38-19.png "描画モード：追加(覆い焼きリニア)"){zoomable="yes"}
 
 ## 減算
 
@@ -69,7 +68,7 @@ ht-degree: 2%
 
 *最大*&#x200B;描画モードでは、背景と前景の間のより高い値が選択されます。
 
-![描画モード：最大（明）](blending-modes-description.resources/image2015-8-20-9-40-12.png "描画モード：最大（明）"){zoomable="yes"}
+![描画モード：最大(明るくする)](blending-modes-description.resources/image2015-8-20-9-40-12.png "描画モード：最大(明るくする)"){zoomable="yes"}
 
 ## 最小 (暗)
 

@@ -10,98 +10,142 @@ helpx_tags: ""
 title: Substance 3D Designerユーザーガイド
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+hold: true
+source-git-commit: 6327072f1c7ba5ef620b4feacd7df766f133adff
 workflow-type: tm+mt
-source-wordcount: '650'
-ht-degree: 89%
+source-wordcount: '267'
+ht-degree: 37%
 ---
 
 # Substance 3D Designerユーザーガイド
 
-![Substance 3D Designerのメインウィンドウ](home.resources/sdsummerinterface.jpg "Substance 3D Designerのメインウィンドウ")
+![Substance 3D Designerのメインウィンドウ](home.resources/ds-main-window.png "Substance 3D Designerのメインウィンドウ"){zoomable="yes"}
 
-[Substance 3D Designer](https://www.adobe.com/jp/products/substance3d-designer.html) はマテリアルオーサリングソフトウェアです。 ノードグラフを使用して、プロシージャルのパターンおよびノイズからテクスチャを生成したり、ビットマップを操作することができます。
-
-Designer で使用されている単語や概念になじみがありませんか？ 「[用語集](../glossary/glossary.md)」に移動して学んでください。
-
-このマニュアルで回答されていない質問がある場合は、[コミュニティサポートフォーラム](https://community.adobe.com/t5/substance-3d-designer/ct-p/ct-substance-3d-designer)で自由に質問してください。 PBR の詳細については、[物理ベースレンダリングガイド](https://substance3d.adobe.com/tutorials/courses/the-pbr-guide-part-1)をダウンロードすることもできます。
-
-<table>
+<table style="border: 0; table-layout: fixed;">
 <tr style="border: 0;">
-<td style="border: 0;" valign="top">
+<td width="10%" style="border: 0;" valign="top">
 
-## はじめに
-
-* [アクティベーションとライセンス](../getting-started/activation-and-licenses/activation-and-licenses.md) — このページには、Designer の使用を開始できるようにライセンスをアクティベートおよび管理する方法に関する情報があります。
-* [必要システム構成](../getting-started/system-requirements/system-requirements.md) — このページには、必要システム構成およびハードウェア互換性情報がリストされています。
-* [概要](../getting-started/overview/overview.md) — このページでは、Substance 3D Designer https://www.adobe.com/jp/products/substance3d-designer.html の概要、Substance エコシステム内の他のアプリケーションとの比較方法、ならびに作業するファイル形式およびリソースの種類を示します。
-* [ワークフローの概要](../getting-started/workflow-overview/workflow-overview.md) — このページでは、ノードベースのワークフローの概念と、Designer で作成できる 3 つの主なタイプのグラフの概要を説明しています。
-* [ショートカット](../getting-started/shortcuts/shortcuts.md) — このページでは、Substance 3D Designer のすべてのショートカットの概要を確認できます。
-* [チュートリアルと学習](../getting-started/tutorials-learning/tutorials-learning.md) — ビデオや、他のより焦点を絞った、学習用のマテリアルで調べたい場合は、はじめる前にこれらのチュートリアルが適しています。
+![Substance 3D Designerアイコン](../assets/icons/ds-icon.png)
 
 </td>
-<td style="border: 0;" valign="top">
+<td width="90%" style="border: 0;" valign="top">
 
-## インターフェイス
-
-* [ホーム画面](../interface/home-screen/home-screen.md) — Substance 3D Designer を起動すると、ホーム画面が歓迎します。 ソフトウェアの使用を開始し、最も役立つリンクにアクセスするのに役立ちます。
-* [ワークスペースのカスタマイズ](../interface/customizing-your-wor/customizing-your-workspace.md) — このページでは、Adobe Substance 3D Designer の https://www.adobe.com/jp/products/substance3d-designer.html ユーザーインターフェイスでパネルを並べ替える方法と、その機能を活用してワークフローを強化する方法を提示しています。
-* [メインツールバー](../interface/the-main-toolbar/the-main-toolbar.md) — このページでは、Adobe Substance 3D Designer のメインツールバーおよびメニューについて説明しています。これらは、メインウィンドウの左上に表示されます。
-* [環境設定](../interface/preferences-window/preferences-window.md) — このページでは、環境設定ウィンドウとそのすべての設定を提示しています。
-* [エクスプローラー](../interface/the-explorer-window/the-explorer-window.md) — このページでは、Adobe Substance 3D Designer のエクスプローラードックについて説明しています。 このドックを使用すると、パッケージとそのリソースを管理できます。
-* [グラフビュー](../interface/the-graph-view/the-graph-view.md) — このページでは、Substance 3D Designer のグラフビューを提示しています。
-* [ライブラリ](../interface/the-library/the-library.md) — このページでは、Substance 3D Designer のライブラリパネル、そのレイアウト、コンテンツの検索およびフィルタリングに使用できるツールを提示しています。
-* [プロパティ](../interface/properties/properties.md) — このページでは、Substance 3D Designer の属性パネル、そのレイアウト、様々なロールアウトとカテゴリ、およびパラメーターを提示しています。 Substance グラフのプロパティに焦点が絞られています。 Substance機能グラフとFX-Map グラフのレイアウトがシンプルになります。
-* [2D ビュー](../interface/2d-view/2d-view.md) — このページでは、Substance 3D Designer の 2D ビューパネルのユーザーインターフェイスおよび機能について説明しています。
-* [3D ビュー](../interface/3d-view/3d-view.md) — 3D ビューは、カスタムメッシュおよびレンダリングされた PBR マテリアルを含んだマテリアルを表示し、理解するのに役立ちます。
-* [依存関係マネージャー](../interface/dependency-manager/dependency-manager.md)
+[Substance 3D Designer](https://www.adobe.com/jp/products/substance3d-designer.html)は、**マテリアル グラフ**&#x200B;を使用して、プロシージャルのパターンおよびノイズから&#x200B;**テクスチャを生成**&#x200B;できるノードオーサリングソフトウェアです。 また、3D シーンの視覚化および&#x200B;**ベイク処理テクスチャ**&#x200B;のための強力なソリューションも含まれています。
 
 </td>
 </tr>
 </table>
 
-<table>
+<table style="border: 0; table-layout: fixed;">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-## Substance グラフ
+[![home-before-you-start-card.png](home.resources/home-before-you-start-card.png)](../before-you-start/before-you-start.md)
 
-* [Substance グラフの重要な概念](../compositing-graphs/compositing-graph-key-con/substance-compositing-graph-key-concepts.md)
-* [Substance グラフの作成](../compositing-graphs/creating-compositing-gra/creating-a-substance-compositing-graph.md)
-* [パラメーターの表示](../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)
-* [グラフパラメーター](../compositing-graphs/graph-parameters/graph-parameters.md)
-* [Substance グラフの継承](../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md)
-* [出力サイズ](../compositing-graphs/output-size/output-size.md)
-* [Substance グラフの値](../compositing-graphs/values-compositing-graphs/values-in-substance-compositing-graphs.md)
-* [Substance 3D アセットファイル（SBSAR）の公開](../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)
-* [ビットマップの書き出し](../compositing-graphs/exporting-bitmaps/exporting-bitmaps.md)
-* [PSD ファイルの書き出し](../compositing-graphs/exporting-psd-files/exporting-psd-files.md)
-* [サンプル Substance グラフ](../compositing-graphs/sample-compositing-graphs/sample-substance-compositing-graphs.md)
-* [Substance グラフの警告](../compositing-graphs/warnings-compositing-gra/warnings-in-substance-compositing-graphs.md)
-* [Substance グラフのノード参照](../compositing-graphs/nodes-reference-for-com/nodes-reference-for-substance-compositing-graphs.md)
+* [ライセンス認証とライセンス](../before-you-start/activation-and-licenses/activation-and-licenses.md)
+* [必要システム構成](../before-you-start/system-requirements/system-requirements.md)
+* [概要](../before-you-start/overview/overview.md)
+* [ワークフローの概要](../before-you-start/workflow-overview/workflow-overview.md)
 
 </td>
 <td style="border: 0;" valign="top">
 
-## リソース
+[![学習ハブ](home.resources/home-learning-hub-card.png)](../learning-tutorials/learning-hub.md)
+
+* [はじめに](../learning-tutorials/getting-started/getting-started.md)
+* [必須知識](../learning-tutorials/essentials/essentials.md)
+* [新機能](../release-notes/version-16-1/version-16-1.md)
+* [サンプル](../learning-tutorials/all-samples/all-samples.md)
+* [ワークフローガイド](../learning-tutorials/workflows/workflows.md)
+
+
+</td>
+</tr>
+</table>
+
+<table style="border: 0; table-layout: fixed;">
+<tr style="border: 0;">
+<td style="border: 0;" valign="top">
+
+[![インターフェイス](home.resources/home-interface-card.png)](../interface/interface.md)
+
+<table style="border: 0; table-layout: fixed;">
+<tr style="border: 0;">
+<td style="border: 0;" valign="top">
+
+* [ホーム画面](../interface/home-screen/home-screen.md)
+* [ワークスペースの配置](../interface/customizing-your-wor/customizing-your-workspace.md)
+* [メインツールバー](../interface/the-main-toolbar/the-main-toolbar.md)
+* [環境設定](../interface/preferences-window/preferences-window.md)
+* [エクスプローラー](../interface/the-explorer-window/the-explorer-window.md)
+* [グラフビュー](../interface/the-graph-view/the-graph-view.md)
+
+</td>
+<td style="border: 0;" valign="top">
+
+* [ライブラリ](../interface/the-library/the-library.md)
+* [プロパティ](../interface/properties/properties.md)
+* [2D ビュー](../interface/2d-view/2d-view.md)
+* [3D ビュー](../interface/3d-view/3d-view.md)
+* [依存関係マネージャー](../interface/dependency-manager/dependency-manager.md)
+* [キーボードショートカット](../interface/shortcuts/shortcuts.md)
+
+</td>
+</tr>
+</table>
+
+</td>
+<td style="border: 0;" valign="top">
+
+[![グラフ](home.resources/home-substance-graphs-card.png)](../compositing-graphs/substance-compositing-graphs.md)
+
+<table style="border: 0; table-layout: fixed;">
+<tr style="border: 0;">
+<td style="border: 0;" valign="top">
+
+* [キーコンセプト](../learning-tutorials/essentials/key-concepts/substance-graph-key-concepts.md)
+* [グラフの作成](../compositing-graphs/creating-compositing-gra/creating-a-substance-compositing-graph.md)
+* [パラメーターの表示](../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)
+* [グラフパラメーター](../compositing-graphs/graph-parameters/graph-parameters.md)
+* [継承](../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md)
+* [出力サイズ](../compositing-graphs/output-size/output-size.md)
+
+</td>
+<td style="border: 0;" valign="top">
+
+* [値](../compositing-graphs/values-compositing-graphs/values-in-substance-compositing-graphs.md)
+* [SBSARへの公開](../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)
+* [ビットマップの書き出し](../compositing-graphs/exporting-bitmaps/exporting-bitmaps.md)
+* [PSD ファイルの書き出し](../compositing-graphs/exporting-psd-files/exporting-psd-files.md)
+* [警告](../compositing-graphs/warnings-compositing-gra/warnings-in-substance-compositing-graphs.md)
+* [ノード参照](../compositing-graphs/nodes-reference-for-com/nodes-reference-for-substance-compositing-graphs.md)
+
+</td>
+</tr>
+</table>
+
+</td>
+</tr>
+</table>
+
+<table style="border: 0; table-layout: fixed;">
+<tr style="border: 0;">
+<td style="border: 0;" valign="top">
+
+[![リソース](home.resources/home-resources-card.png)](../resources/resources.md)
 
 * [新しいリソースの読み込み、リンクおよび追加](../resources/importing-linking-and-new/importing-linking-and-new-resources.md)
-* [ビットマップリソース](../resources/bitmap-resource/bitmap-resource.md)
-* [ベクターグラフィック（SVG）リソース](../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md)
-* [3D シーンリソース](../resources/3d-scene-resource/3d-scene-resource.md)
-* [AxF（Appearance eXchange Format）](../resources/axf-appearance-exchange/axf-appearance-exchange-format.md)
-* [フォントリソース](../resources/font-resource/font-resource.md)
+* [ビットマップ](../resources/bitmap-resource/bitmap-resource.md)
+* [ベクターグラフィック(SVG)](../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md)
+* [3D シーン](../resources/3d-scene-resource/3d-scene-resource.md)
+* [AxF](../resources/axf-appearance-exchange/axf-appearance-exchange-format.md)
+* [フォント](../resources/font-resource/font-resource.md)
 * [依存関係からの警告](../resources/warnings-from-dep/warnings-from-dependencies.md)
 
 </td>
-</tr>
-</table>
-
-<table>
-<tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-## パイプラインおよびプロジェクト設定
+[![パイプラインとプロジェクトの構成](home.resources/home-pipeline-project-config-card.png)](../pipeline-and-project-con/pipeline-and-project-configuration.md)
 
 * [プロジェクト設定ファイル - SBSPRJ](../pipeline-and-project-con/project-configuration-fil/project-configuration-files-sbsprj.md)
 * [設定リスト - SBSCFG](../pipeline-and-project-con/configuration-list-sbscfg/configuration-list-sbscfg.md)
@@ -110,9 +154,14 @@ Designer で使用されている単語や概念になじみがありません�
 * [環境変数](../pipeline-and-project-con/environment-variables/environment-variables.md)
 
 </td>
+</tr>
+</table>
+
+<table style="border: 0; table-layout: fixed;">
+<tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-## 技術的な問題
+[![技術的な問題](home.resources/home-technical-issues-card.png)](../technical-issues/technical-issues.md)
 
 * [警告とエラー](../technical-issues/warnings-and-errors/warnings-and-errors.md)
 * [プロジェクトを作成できない／読み込めない](../technical-issues/cannot-create-load-pro/cannot-create-load-a-project.md)
@@ -122,6 +171,19 @@ Designer で使用されている単語や概念になじみがありません�
 * [画像出力が正しくない](../technical-issues/incorrect-image-output/incorrect-image-output.md)
 * [3D ビューの問題](../technical-issues/3d-view-issues/3d-view-issues.md)
 * [ユーザーインターフェイスの問題](../technical-issues/user-interface-issues/user-interface-issues.md)
+
+</td>
+<td style="border: 0;" valign="top">
+
+![コミュニティ](home.resources/home-our-community-card.png)
+
+* [フォーラム](https://community.adobe.com/substance-3d-designer-47)
+* [不和](https://discord.com/invite/adobe-substance-3d-179919948569640960)
+* [Reddit](https://www.reddit.com/r/Substance3D/)
+* [YouTube](https://www.youtube.com/substance3d)
+* [Instagram](https://www.instagram.com/substance3dart)
+* [X.com](https://x.com/Substance3D?lang=en)
+* [Behance](https://www.behance.net/galleries/substance-3d-designer)
 
 </td>
 </tr>

@@ -1,7 +1,7 @@
 ---
 helpx_url: "https://helpx.adobe.com/jp/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/directional-warp.html"
 breadcrumb-title: ""
-description: 方向ワープノードを使用して、テクスチャに方向ゆがみを適用し、フローエフェクトやモーションエフェクトを作成します。
+description: 指向性ワープノードを使用して、フローおよびモーションエフェクトを作成するテクスチャに方向ゆがみを適用します。
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Atomic nodes > Directional warp
 helpx_experience_level: ""
@@ -10,7 +10,8 @@ helpx_tags: ""
 title: 指向性ワープ
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '231'
 ht-degree: 9%
@@ -22,7 +23,7 @@ ht-degree: 9%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![原子ノード：方向ワープ](directional-warp.resources/comp_directionalwarp_1.png "原子ノード：方向ワープ"){width="100%"}
+![アトミックノード：方向ワープ](../atomic-nodes.resources/comp_directionalwarp.png "アトミックノード：方向ワープ"){width="200px"}
 
 **<b>内：</b> アトミックノード**
 
@@ -53,16 +54,16 @@ ht-degree: 9%
 
 |  |  |
 | --- | --- |
-| <b>適用度</b> *フロート* | ワープの強さを設定します。 |
-| <b>ワープ角度</b> *フロート* | ワープ効果の角度をターン数で設定します。 |
-| <b>入力フィルターモード</b> *ブール値* | <b>入力</b>のサンプリングに最も近いフィルターとバイリニアフィルターのどちらを使用するかを制御します。 |
-| <b>強度マップのオフセット</b> *フロート* | この値は、<b>強度入力</b>画像の値から差し引かれます。 |
+| <b>適用度</b> *浮動小数* | ワープの強さを設定します。 |
+| <b>ワープ角度</b> *浮動小数* | ワープ効果の角度をターン数で設定します。 |
+| <b>入力フィルターリングモード</b> *ブーリアン* | <b>入力</b>のサンプリングに最も近いフィルタリングを使用するか、バイリニアのデータを使用するかを制御します。 |
+| <b>強度マップのオフセット</b> *浮動小数* | この値は、<b>強度入力</b>画像の値から差し引かれます。 |
 
-## 入力コネクタ
+## 入力コネクター
 
 |  |  |
 | --- | --- |
-| <b>入力</b> *グレースケール/カラー*&#x200B;プライマリ | ワープ効果を適用するグレースケールまたはカラー入力画像。 |
+| <b>入力</b> *グレースケール/カラー*&#x200B;プライマリ | ワープ効果を適用するグレースケールまたはカラー入力画像です。 |
 | <b>強度入力</b> *グレースケール* | <b>入力</b>画像に適用する必要のあるワープの量を定義するグレースケールイメージです。 |
 
 

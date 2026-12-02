@@ -10,7 +10,8 @@ helpx_tags: ""
 title: 指向性ブラー
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '200'
 ht-degree: 8%
@@ -22,7 +23,7 @@ ht-degree: 8%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![アトミックノード：ブラー（方向）](directional-blur.resources/comp_dirmotionblur_1.png "アトミックノード：ブラー（方向）"){width="100%"}
+![アトミックノード：ブラー（方向）](../atomic-nodes.resources/comp_dirmotionblur.png "アトミックノード：ブラー（方向）"){width="200px"}
 
 <b>イン：</b> アトミックノード
 
@@ -83,7 +84,7 @@ ht-degree: 8%
 
 |  |  |
 | --- | --- |
-| <b>入力</b> *グレースケール/カラー* [プライマリ](../../../../glossary/glossary.md) | 処理する画像。 |
+| <b>入力</b> *グレースケール/カラー* [プライマリ](../../../../learning-tutorials/essentials/glossary/glossary.md#p) | 処理する画像。 |
 
 
 ## 例
