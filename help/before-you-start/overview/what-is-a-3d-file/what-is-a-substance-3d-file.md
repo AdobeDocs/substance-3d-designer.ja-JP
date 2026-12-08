@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/jp/substance-3d-designer/getting-started/overview/what-is-a-substance-3d-file.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/getting-started/overview/what-is-a-substance-3d-file.html"
 breadcrumb-title: ""
 description: Substance 3Dのファイル形式と、アプリケーション間で使用するためのプロシージャルのマテリアルおよびテクスチャを保存する方法について説明します。
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: Substance 3Dファイルとは
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: 9463bc7f8ff0056e1c1b958251f69a70873b2885
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '210'
 ht-degree: 0%
@@ -25,7 +24,7 @@ ht-degree: 0%
 
 例えば、オブジェクトのDust量、サッカーチームのジャージの色、カットストーンの床のパターンなどをオンザフライで変更できます。 事実上限界は君の想像力だけだ。
 
-パッケージを&#x200B;*コンパイル済みの自己完結型の&#x200B;**Substance 3Dアーカイブファイル**(`*.sbsar`)に発行*&#x200B;して、含まれているグラフを[アプリケーション統合](https://www.adobe.com/jp/products/substance3d/plugins.html)が存在する外部Substanceで使用できるようにすることができます。
+パッケージを&#x200B;*コンパイル済みの自己完結型の&#x200B;**Substance 3Dアーカイブファイル**(`*.sbsar`)に発行*&#x200B;して、含まれているグラフを[アプリケーション統合](https://www.adobe.com/products/substance3d/plugins.html)が存在する外部Substanceで使用できるようにすることができます。
 
 グラフでは、**100%プロシージャル**&#x200B;のテクスチャが生成される可能性があり、その結果、パッケージのファイルサイズが非常に小さくなります。
 

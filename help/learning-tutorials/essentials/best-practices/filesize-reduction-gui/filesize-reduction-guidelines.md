@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/jp/substance-3d-designer/best-practices/filesize-reduction-guidelines.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/best-practices/filesize-reduction-guidelines.html"
 breadcrumb-title: ""
 description: グラフのファイルサイズを縮小して、パフォーマンスとストレージの要件を最適化するためのガイドラインについて説明します。
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: Filesizeの削減ガイドライン
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: 275f2886ffb55c83739d20ddb5842b9edb1acab6
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '826'
 ht-degree: 1%

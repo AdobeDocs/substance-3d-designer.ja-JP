@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/jp/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/curve.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/curve.html"
 breadcrumb-title: ""
 description: '[カーブ]ノードを使用すると、カスタマイズ可能なカーブを使用してテクスチャ値を調整し、正確なカラーと明るさのコントロールを行うことができます。'
 helpx_creative_field: ""
@@ -10,10 +10,9 @@ helpx_tags: ""
 title: カーブ
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
-source-wordcount: '611'
+source-wordcount: '608'
 ht-degree: 2%
 ---
 
@@ -79,31 +78,29 @@ ht-degree: 2%
 </td>
 <td style="border: 0;" valign="top">
 
-![](curve.resources/image2017-2-17-14-5-36.png)
+![](curve.resources/curvepointsmodes.gif){zoomable="yes"}
 
 </td>
 </tr>
 </table>
 
-![](curve.resources/image2017-2-17-14-13-27.png)ポイントモードを既定値にリセットします。
+![](curve.resources/reset.png){width="20px"}ポイントモードを既定値にリセットします。
 
-![](curve.resources/image2017-2-17-14-12-6.png) 2つのベジェハンドラーをロックまたはロック解除して、ユーザーがまとめて移動したり、個別に移動したりできるようにします。
+![](curve.resources/lock.png){width="20px"} 2つのベジェハンドラーをロックまたはロック解除して、ユーザーがまとめて移動したり、個別に移動したりできるようにします。
 
-![](curve.resources/image2017-2-17-14-14-0.png)ポイントの両側はベジェハンドラーによって制御されます。
+![](curve.resources/bezier_both.png){width="20px"}ポイントの両側はベジェハンドラーによって制御されます。
 
-![](curve.resources/image2017-2-17-14-16-22.png)ポイントの右側はベジェハンドラーによって制御され、左側は平らな状態のままです。
+![](curve.resources/bezier_r.png){width="20px"}ポイントの右側はベジェハンドラーによって制御され、左側は平らな状態のままです。
 
-![](curve.resources/image2017-2-17-14-18-25.png)ポイントの左側はベジェハンドラーによって制御され、右側は平らな状態を維持します。
+![](curve.resources/bezier_l.png){width="20px"}ポイントの左側はベジェハンドラーによって制御され、右側は平らな状態を維持します。
 
-![](curve.resources/image2017-2-17-14-19-32.png)点の側面は平らなままです
-
-![](curve.resources/curvepointsmodes.gif)
+![](curve.resources/flat.png){width="20px"}点の側面は平らなままです
 
 ### 入力ヒストグラムを表示
 
-![](curve.resources/image2017-2-17-14-50-13.png)をクリックするだけで、入力のヒストグラムを表示/非表示にできます
+![](curve.resources/histogram.png){width="20px"}をクリックすると、入力のヒストグラムの表示/非表示を切り替えることができます。
 
-![](curve.resources/image2017-2-17-14-48-35.png)
+![](curve.resources/input_histogram.png)
 
 ### 各チャンネルを個別に制御する（カラー入力）
 
@@ -118,44 +115,26 @@ ht-degree: 2%
 </td>
 <td style="border: 0;" valign="top">
 
-![](curve.resources/image2017-2-17-14-52-43.png)
+![](curve.resources/channels_curves.png){zoomable="yes"}
 
 </td>
 </tr>
 </table>
 
-RGBカーブモードでは、![](curve.resources/image2017-2-17-14-55-0.png)を押すか押さないかで、個々のチャンネルカーブの表示と非表示を切り替えることができます。
+RGBカーブモードでは、![](curve.resources/channels.png){width="20px"}をクリックして個々のチャンネルカーブを切り替えることができます。
 
-![](curve.resources/image2017-2-17-14-55-38.png)
+
 
 ### 位置合わせ、鏡像化、反転
 
-<table>
-<tr style="border: 0;">
-<td style="border: 0;" valign="top">
-
 カーブビューを右クリックすると、さらにオプションが表示されます。
 
-<b>上に揃える：</b>選択したポイントを水平方向に最も高いポイントに揃えます。
-
-<b>中央揃え：</b>選択したポイントを選択範囲の平均Heightに対して水平方向に揃えます。
-
-<b>下に揃える：</b>選択したポイントを最も低いポイントに水平に揃えます。
-
-</td>
-<td width="50.00%" style="border: 0;" valign="top">
-
-![](curve.resources/image2017-6-27-16-11-9.png)
-
-</td>
-</tr>
-</table>
-
-<b>水平方向/垂直方向に分布：</b>選択した軸にポイントを分布します
-
-<b>水平方向/垂直方向に反転：</b>選択した軸に従って、選択したポイントを反転します。
-
-<b>水平方向/垂直方向にミラー：</b>選択した軸に従ってカーブ全体をミラーします
+* **上に揃える：**&#x200B;選択したポイントを水平方向に最も高いポイントに揃えます。
+* **中央揃え：**&#x200B;選択したポイントを選択範囲の平均Heightに対して水平方向に揃えます。
+* **下に揃える：**&#x200B;選択したポイントを最も低いポイントに水平に揃えます。
+* **水平方向/垂直方向に分布：**&#x200B;選択した軸にポイントを分布します
+* **水平方向/垂直方向に反転：**&#x200B;選択した軸に従って、選択したポイントを反転します。
+* **水平方向/垂直方向にミラー：**&#x200B;選択した軸に従ってカーブ全体をミラーします
 
 ### キーボードショートカット
 
@@ -170,7 +149,7 @@ RGBカーブモードでは、![](curve.resources/image2017-2-17-14-55-0.png)を
 </td>
 <td style="border: 0;" valign="top">
 
-![](curve.resources/ctrl.gif)
+![](curve.resources/lmb_drag.gif){zoomable="yes" align="right"}
 
 </td>
 </tr>
@@ -187,7 +166,7 @@ RGBカーブモードでは、![](curve.resources/image2017-2-17-14-55-0.png)を
 </td>
 <td style="border: 0;" valign="top">
 
-![](curve.resources/shift.gif)
+![](curve.resources/shift_drag.gif){zoomable="yes" align="right"}
 
 </td>
 </tr>
@@ -204,21 +183,33 @@ RGBカーブモードでは、![](curve.resources/image2017-2-17-14-55-0.png)を
 </td>
 <td style="border: 0;" valign="top">
 
-![](curve.resources/altclick.gif)
+![](curve.resources/alt_lmb_drag.gif){zoomable="yes" align="right"}
 
 </td>
 </tr>
 </table>
 
+<table>
+<tr style="border: 0;">
+<td style="border: 0;" valign="top">
+
 ### 曲線のフレーミングを調整する
 
 ハンドラを微調整する際に、1つのハンドラがカーブビュー上を通過している場合があります。
 
-その場合は、![](curve.resources/image2017-2-20-19-11-53.png)ボタンを使用してサイズをコンテンツに合わせることができます。
+その場合は、![](curve.resources/fit.png){width="20px"}ボタンを使用してサイズをコンテンツに合わせることができます。
 
-「![](curve.resources/image2017-2-20-19-12-45.png)」ボタンにより、ズームレベルが1にリセットされます
+「![](curve.resources/frame.png){width="20px"}」ボタンをクリックすると、ズームレベルが1にリセットされます。
 
-![](curve.resources/viewzoom.gif)
+</td>
+<td style="border: 0;" valign="top">
+
+![](curve.resources/adjust_frame.gif){zoomable="yes" align="right"}
+
+</td>
+</tr>
+</table>
+
 
 ## 入力コネクター
 

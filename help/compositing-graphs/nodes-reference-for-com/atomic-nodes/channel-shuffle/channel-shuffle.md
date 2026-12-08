@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/jp/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/channel-shuffle.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/channel-shuffle.html"
 breadcrumb-title: ""
 description: チャンネルシャッフルノードを使用して、カラーエフェクトを作成したりチャンネルを入れ替えたりするためのテクスチャでカラーチャンネルを並べ替えます。
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: チャンネルシャッフル
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '267'
 ht-degree: 7%

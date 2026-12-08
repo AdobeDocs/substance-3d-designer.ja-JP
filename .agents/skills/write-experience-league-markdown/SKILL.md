@@ -1,11 +1,11 @@
 ---
 name: write-experience-league-markdown
 description: |
-  Adobe Experience Leagueで公開されたMarkdownコンテンツを記述するための構文規則、カスタム拡張、およびgotchas。 このスキルは、このリポジトリ（またはその他のExperience Leagueコンテンツリポジトリ）のhelp/の下に見出し、リンク、画像、表、メモ/アラートブロック、UICONTROL/DNLタグ、ビデオ埋め込み、アンカー、既知のレンダリングの落とし穴などのページを作成または編集する場合に使用します。 出典： https://experienceleague.adobe.com/ja/docs/contributor/contributor-guide/writing-essentials/markdown
-source-git-commit: ed17c57a1aa9669a602d4523bdef20cd7d82db75
+  Adobe Experience Leagueで公開されたMarkdownコンテンツを記述するための構文規則、カスタム拡張、およびgotchas。 このスキルは、このリポジトリ（またはその他のExperience Leagueコンテンツリポジトリ）のhelp/の下に見出し、リンク、画像、表、メモ/アラートブロック、UICONTROL/DNLタグ、ビデオ埋め込み、アンカー、既知のレンダリングの落とし穴などのページを作成または編集する場合に使用します。 出典： https://experienceleague.adobe.com/en/docs/contributor/contributor-guide/writing-essentials/markdown
+source-git-commit: e704973ca22166966ce2b9036f60f7770be4dbed
 workflow-type: tm+mt
-source-wordcount: '1263'
-ht-degree: 4%
+source-wordcount: '1265'
+ht-degree: 5%
 ---
 
 # Experience Leagueマークダウンの書き込み
@@ -28,9 +28,9 @@ Experience Leagueがカスタムパイプラインを介してGitHubフレーバ
 * バックスラッシュを使用したエスケープリテラル特殊文字（`\*`、`\_`など）。
 * 見出し/タイトルの&#x200B;**アンパサンド**&#x200B;は、(`and`)として書き出すか、エンコードする必要があります
   `&amp;` – タイトル内のRAW `&`は解析を中断できます。
-* **山かっこ**&#x200B;を実際のHTMLではなくリテラルテキストとして使用する場合は、エンコードする必要があります：
+* **山かっこ**を実際のHTMLではなくリテラルテキストとして使用する場合は、エンコードする必要があります：
   `<placeholder>` → `&lt;placeholder&gt;`。
-* ワードプロセッサーからペーストされた&#x200B;**引用符の自動調節**&#x200B;は、エンコードする必要があります。エンコードしたままにすることはできません。
+* ワードプロセッサーからペーストされた&#x200B;**引用符の自動調節**は、エンコードする必要があります。エンコードしたままにすることはできません。
 リテラルの中括弧：左ダブル`&#8220;`、右ダブル`&#8221;`、
 アポストロフィ/右シングル`&#8217;`。
 
@@ -45,14 +45,13 @@ Experience Leagueがカスタムパイプラインを介してGitHubフレーバ
 
 ## リンク
 
-* 内部相互参照は、リンクへの&#x200B;**相対**&#x200B;マークダウンリンクである必要があります
+* 内部相互参照は、リンクへの&#x200B;**相対**マークダウンリンクである必要があります
 ターゲット`.md`ファイル： `[Overview](../../overview.md)`。
 * 外部参照は&#x200B;**絶対** URLである必要があります。
 * 別のページの見出し/スパンにアンカーします：例： `#anchor-id`を追加します。
-  `[Mesh](../../glossary/glossary.md#mesh)`.
+  `[loading 3D scenes](../../working-with-3d-scenes/working-with-3d-scenes.md#loading-a-scene)`.
 * ページ内アンカーは、見出し（自動スラッグ）または
-用語の直前の明示的な`<span id="anchor-id"></span>` (HTML) / `{: #anchor-id}` （マークダウン） —
-このリポジトリ全体で使用されるパターンについては、`help/glossary/glossary.md`を参照してください。
+用語の直前の明示的な`<span id="anchor-id"></span>` (HTML) / `{: #anchor-id}` （マークダウン）。
 * `TOC.md`セクションアンカーは、見出し/一覧の後に`{#section-id}`構文を使用します
 ラベル（例： `Getting started{#getting-started}`）。
 
@@ -196,7 +195,7 @@ HTMLは、マークダウンが
 
 * インラインコード：1つのバックティック。
 * フェンスで囲まれたブロック：3つのバックチック（オプションの構文用言語あり）
-強調表示（` `&#x200B;``python `、` ``&#x200B;`javascript `など）
+強調表示（` ```python `、` ```javascript `など）
 
 ## メモ/警告ブロック
 

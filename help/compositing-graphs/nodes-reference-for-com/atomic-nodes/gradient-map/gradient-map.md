@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/jp/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/gradient-map.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/gradient-map.html"
 breadcrumb-title: ""
 description: グラデーションマップノードを使用して、カラー化とエフェクトのグラデーションランプを使用してグレースケール値をカラーにマップします。
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: グラデーションマップ
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '1160'
 ht-degree: 2%
@@ -65,17 +64,14 @@ ht-degree: 2%
 * <b>グラデーションエディター</b>ボタンで「LMB」をクリックします。
 * グラデーションバーのピンで「LMB」をダブルクリックします。 クリックしたピンがグラデーションエディターで自動選択されるので、その値を直接編集できます。
 
-![グラデーションエディター](gradient-map.resources/image2017-2-17-16-13-5.png "グラデーションエディター")
+![グラデーションエディター](gradient-map.resources/gradient_editor.png "グラデーションエディター")
 
 ### グラデーションピンを編集する
 
 グラデーションのカラーとカラーの位置は、グラデーションバーに沿って配置されたピンによって制御されます。
 
-各ピンは、グラデーションに沿った場所にカラーを設定します。
-
+各ピンは、グラデーションに沿った場所にカラーを設定します。\
 グラデーションの最初と最後のピンの前と後の部分は、それぞれピンのカラーに設定されます。
-
-![グラデーションエディター – グラデーション表示](gradient-map.resources/image2017-2-17-17-27-46.png "グラデーションエディター – グラデーション表示")
 
 ピンを編集するには、次のコントロールを使用できます。
 
@@ -92,7 +88,7 @@ ht-degree: 2%
 </td>
 <td style="border: 0;" valign="top">
 
-![グラデーションエディター – ピンを追加](gradient-map.resources/move-pin.gif "グラデーションエディター – ピンを追加")
+![グラデーションエディター – ピンを追加](gradient-map.resources/insertpin.gif "グラデーションエディター – ピンを追加")
 
 </td>
 </tr>
@@ -108,12 +104,12 @@ LMBを押したまま、選択したピンをグラデーションバーに沿�
 
 数値を選択し、<b>Position</b>パラメーターを使用して、ピンの位置を数値で設定することもできます。 位置は[0;1]の範囲の値です。0はグラデーションの開始で、1は終了です。
 
-![グラデーションエディター – ピンの位置パラメーター](gradient-map.resources/image2015-8-27-13-56-2.png "グラデーションエディター – ピンの位置パラメーター")
+![グラデーションエディター – ピンの位置パラメーター](gradient-map.resources/pinposition.png "グラデーションエディター – ピンの位置パラメーター")
 
 </td>
 <td style="border: 0;" valign="top">
 
-![グラデーションエディター – ピンを移動](gradient-map.resources/movepin2.gif "グラデーションエディター – ピンを移動")
+![グラデーションエディター – ピンを移動](gradient-map.resources/movepin.gif "グラデーションエディター – ピンを移動")
 
 </td>
 </tr>
@@ -152,7 +148,7 @@ LMBを押したまま、選択したピンをグラデーションバーに沿�
 </td>
 <td style="border: 0;" valign="top">
 
-![グラデーションエディター：位置を反転](gradient-map.resources/invert.gif "グラデーションエディター：位置を反転")
+![グラデーションエディター – 位置を反転](gradient-map.resources/invert.gif "グラデーションエディター – 位置を反転")
 
 </td>
 </tr>
@@ -169,7 +165,7 @@ LMBを押したまま、選択したピンをグラデーションバーに沿�
 </td>
 <td style="border: 0;" valign="top">
 
-![グラデーションエディター – すべてを消去](gradient-map.resources/remove.gif "グラデーションエディター – すべてを消去")
+![グラデーションエディター – すべてを消去](gradient-map.resources/clearall.gif "グラデーションエディター – すべてを消去")
 
 </td>
 </tr>
@@ -186,6 +182,8 @@ LMBを押したまま、選択したピンをグラデーションバーに沿�
 ### 補間モード
 
 ピンを設定した後は、使用可能な補間モードを使用して、ある補間から次のピンへのカラーのトランジション方法を制御できます。
+
+![グラデーションエディター – 補間モード](gradient-map.resources/interpolationmodes.gif "グラデーションエディター – 補間モード")
 
 +++線形
 デフォルトの補間モード：各ピンの間に単純なリニア補間を適用して、グラデーションを均一に進行させます。
@@ -217,7 +215,7 @@ LMBを押したまま、選択したピンをグラデーションバーに沿�
 
 ### カラーピッカー
 
-![グラデーションエディター – カラーピッカー](gradient-map.resources/image2017-2-17-18-21-29.png "グラデーションエディター – カラーピッカー")
+![グラデーションエディター – カラーピッカー](gradient-map.resources/colorpicker.png "グラデーションエディター – カラーピッカー")
 
 カラーピッカーを使用すると、いくつかの方法でカラーを設定できます。
 
@@ -251,7 +249,7 @@ LMBを押したまま、選択したピンをグラデーションバーに沿�
   </td>
   <td style="border: 0;" valign="top">
 
-  ![カラーピッカー – RGB、HSV、Alphaスライダー](gradient-map.resources/image2017-2-17-18-31-41.png "カラーピッカー – RGB、HSV、Alphaスライダー")
+  ![カラーピッカー – RGB、HSV、Alphaスライダー](gradient-map.resources/sliders.png "カラーピッカー – RGB、HSV、Alphaスライダー")
 
   </td>
   </tr>
@@ -284,7 +282,7 @@ LMBを押したまま、選択したピンをグラデーションバーに沿�
 </td>
 <td width="16.67%" style="border: 0;" valign="top">
 
-![カラーピッカー – カラーを元に戻す](gradient-map.resources/image2015-8-27-14-40-39.png "カラーピッカー – カラーを元に戻す")
+![カラーピッカー – カラーを元に戻す](gradient-map.resources/revertcolor.png "カラーピッカー – カラーを元に戻す")
 
 </td>
 </tr>
@@ -313,7 +311,7 @@ LMBを押したまま、選択したピンをグラデーションバーに沿�
 </td>
 <td width="25.00%" style="border: 0;" valign="top">
 
-![カラーピッカー – ボタン](gradient-map.resources/invert2.gif "カラーピッカー – ボタン")
+![カラーピッカー – ボタン](gradient-map.resources/colorthumb_buttons.gif "カラーピッカー – ボタン")
 
 </td>
 </tr>
@@ -323,7 +321,7 @@ LMBを押したまま、選択したピンをグラデーションバーに沿�
 
 グラデーションスポイトツールは、このノードが提供する最も便利な機能の1つです。参照画像に線を描画するだけで複雑なグラデーションを作成できます。
 
-![グラデーションエディター – グラデーションピッカー](gradient-map.resources/pickgradient.gif "グラデーションエディター – グラデーションピッカー")
+![グラデーションエディター – グラデーションピッカー](gradient-map.resources/gradient_eyedropper.gif "グラデーションエディター – グラデーションピッカー")
 
 <b>精度</b>スライダーを使用すると、キーの数を増やしたり減らしたりして、新しく作成したグラデーションを調整できます。値が小さいほど、選択した値に一致するグラデーションの精度が高くなります。
 

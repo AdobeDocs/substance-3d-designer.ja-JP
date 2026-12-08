@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/jp/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/path-tools/paths-format-specifications.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/path-tools/paths-format-specifications.html"
+breadcrumb-title: ""
 description: パス形式の仕様と、パスノードとスプラインノードで使用されるデータ構造について学習します。
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Node library > Spline  Path Tools > Path Tools > Paths Format Specifications
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: パス形式の仕様
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: f9ae596767e754b5c0f62ed6bdb6f16dd33bb799
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 7226507e2d8cca84ec61fb479e77ad998e3d27d9
 workflow-type: tm+mt
 source-wordcount: '2491'
 ht-degree: 0%
-
 ---
-
 
 # パス形式の仕様
 
@@ -30,9 +28,9 @@ ht-degree: 0%
 
 このセクションでは、<b>パスドキュメント</b> （または画像）をエンコードする方法について説明します：
 
-Pathsドキュメントはパスのリストです。各パスは、<b>32ビット浮動小数点カラーテクスチャ</b>でエンコードされたセグメントのリストを記述します。
+Pathsドキュメントはパスの一覧です。各パスは、<b>32ビット浮動小数点カラーテクスチャ</b>でエンコードされたセグメントの一覧を表します。
 
-テクスチャは、「上」(*$pos.y &lt; 0.5*)と「下」(*$pos.y > 0.5*)の部分に分割されます。
+テクスチャは、&#39;top&#39; (*$pos.y &lt; 0.5*)部分と&#39;bottom&#39; (*$pos.y > 0.5*)部分に分割されます。
 
 「上」の部分のピクセルのデータは、「下」の部分の一致するピクセルと意味的に密接に関連し、逆も同様です。
 
@@ -49,7 +47,7 @@ Pathsドキュメントはパスのリストです。各パスは、<b>32ビッ�
 >
 > パスデータは32ビットの精度を必要とし、低いビット深度を使用すると不正確な結果が生成されます。
 > 
-> したがって、パスデータを生成するノードの「出力フォーマット」パラメーターを「HDR高精度(32F)」に設定してください。
+> したがって、Pathsデータを生成するノードの&#39;Outptut Format&#39;パラメーターを&#39;HDR High Precision (32F)&#39;に設定してください。
 
 `*uv\_pos*`を&#39;top&#39;パーツのピクセルの2Dアドレス（*$pos*&#x200B;など）にします。
 
@@ -58,7 +56,7 @@ Pathsドキュメントはパスのリストです。各パスは、<b>32ビッ�
 * <b>top[uv\_pos].XYZW</b>は、上部のピクセルに格納されている4つのフロートを参照します。\
   top[uv\_pos] == sample\_color(paths, uv\_pos)
 * <b>bottom[uv\_pos].XYZW</b>は、最下部の一致するピクセルに格納されている4つのフロートを参照します。\
-  bottom[uv\_pos] == sample\_color(paths, uv\_pos + Float2(0, 0.5))
+  bottom[uv\_pos] == sample\_color(paths, uv\_pos + 浮動小数 2(0, 0.5))
 
 top[uv\_pos]とbottom[uv\_pos]を組み合わせると、ドキュメントの意味単位U[uv\_pos]が形成され、8つのフロートで構成されます。
 
@@ -90,7 +88,7 @@ top[uv\_pos]とbottom[uv\_pos]を組み合わせると、ドキュメントの�
 
 この文書で定義された最後の頂点のアドレス。 これは、新しいデータを追加する場合に便利です。
 
-したがって、実際には、最後の頂点のアドレスよりも（スキャンライン順に）大きいアドレスであればどれでもかまいません。 範囲は、 &rbrack;0, 1[×]0,.5&lbrack;
+したがって、実際には、最後の頂点のアドレスよりも（スキャンライン順に）大きいアドレスであればどれでもかまいません。 範囲は、 ]0, 1[×]0,.5[
 
 <b>ZW</b>
 
@@ -203,15 +201,15 @@ if |top[vert\_addr].W| = 1, then bottom[vert\_addr].ZW = vert\_addr + (0,pixel\_
 
 基本は、[Paths 頂点プロセッサ](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-vertex-processor/paths-vertex-processor.md)および[Paths 頂点プロセッサシンプル](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-vertex-processor-1/paths-vertex-processor-simple.md)ノードによって提供されます。これらのノードは基本的に[ピクセルプロセッサー](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md)と同じように使用できます。
 
-頂点プロセッサノードが提供するパス（より多くの入力テクスチャ、またはより多くの前後の頂点）以上の機能が必要な場合は、このグラフの実装をコピーすることをお勧めします(<b>Get(&quot;%perVertex&quot;)</b>ノードをカスタム処理で置き換えると仮定します)。
+Paths 頂点プロセッサノードが提供する以上の機能（より多くの入力テクスチャ、またはより多くの前または次の頂点）が必要な場合は、このグラフの実装を最初にコピーすることをお勧めします(<b>Get(&quot;%perVertex&quot;)</b>ノードをカスタム処理と置き換えると仮定します)。
 
-しかし、頂点単位の機能を適用するよりもエイリアンな作業を行いたい場合は、以下の説明で使用できるツールを詳しく説明します。 これらは通常、他のパスノード(*paths\_tools.sbs)*&#x200B;と同じパッケージに含まれる小さなヘルパー関数です。 （これらの関数は、[<b>ライブラリ</b>](../../../../../../interface/the-library/the-library.md)および<b>ノードメニュー</b>には表示されません）。
+しかし、頂点単位の機能を使うよりも、もっとエイリアンな何かをしたいと思う場合は、以下に使えるツールを詳しく説明します。 これらは通常、他のPathsノード(*paths\_tools.sbs)*&#x200B;と同じパッケージに含まれる小さなヘルパー関数です。 （これらの関数は、[<b>Library</b>](../../../../../../interface/the-library/the-library.md)および<b>Node menu</b>では表示されません）。
 
 ### &#39;読み取り&#39;関数
 
 `Read`フォルダーには、パスに関する情報を収集するのに便利ないくつかの情報があります。
 
-特定のピクセルに関する情報を提供する場合もあります。 これらはすべて\*top\*部分のサンプルされたFloat4値を入力として受け取ります。 これらの実装を見ると、非常にシンプルです。 そのポイントは、単なる原子ノードよりも多くの意味を伝えることにある。
+特定のピクセルに関する情報を提供する場合もあります。 これらはすべて\*top\*部分のサンプルされた浮動小数4値を入力として取ります。 これらの実装を見ると、非常にシンプルです。 彼らのポイントは単なるアトミックノードよりも多くの意味を伝えることだ。
 
 +++is_header
 現在のサンプル値がパスヘッダーまたはドキュメントヘッダーであることを確認します。
@@ -223,23 +221,23 @@ if |top[vert\_addr].W| = 1, then bottom[vert\_addr].ZW = vert\_addr + (0,pixel\_
 
 +++
 
-+++is_vertex
-現在のサンプリング値が頂点（ヘッダーや空のピクセルではない）であることを確認します。
++++is_頂点
+現在のサンプル値がヘッダーではないこと、つまり頂点や空のピクセルであることを確認します。
 
 +++
 
-+++is_start_vertex
-\*トップパーツのサンプリングされた\*値が開始頂点かどうかをチェックします（最初に`is\_vertex`をチェックする必要はありません）。
++++is_start_頂点
+\*先頭でサンプリングされた\*値が開始頂点かどうかをチェックします（最初に`is\_vertex`をチェックする必要はありません）。
 
 +++
 
-+++is_mid_vertex
-\*トップパーツのサンプリングされた\*値が開始頂点でも終了頂点でもない頂点であるかどうかをチェックします（最初に`is\_vertex`をチェックする必要はありません）。
++++is_mid_頂点
+先頭でサンプリングした\*トップパーツの\*値が、開始または終了頂点ではない頂点であるかどうかを確認してください（最初に`is\_vertex`を確認する必要はありません）。
 
 +++
 
-+++is_end_vertex
-\*最上位のサンプリングされた\*値が終了頂点かどうかをチェックします（最初に`is\_vertex`をチェックする必要はありません）。
++++is_end_頂点
+\*先頭でサンプリングされた\*値が終了頂点かどうかをチェックします（最初に`is\_vertex`をチェックする必要はありません）。
 
 +++
 
@@ -249,93 +247,93 @@ if |top[vert\_addr].W| = 1, then bottom[vert\_addr].ZW = vert\_addr + (0,pixel\_
 +++
 
 +++is_corner
-頂点のコーナーフラグを確認してください（最初に`is\_vertex`を確認する必要はありません。回答がtrueの場合は、確実に頂点を確認してください）。 このフラグはまだ公式ノードではサポートされていないことに注意してください。
+頂点の四隅のフラグを確認してください（最初に`is\_vertex`を確認する必要はありません。回答がtrueの場合は、頂点を確認してください）。 このフラグはまだ公式ノードではサポートされていないことに注意してください。
 
 +++
 
 +++has_trivial_links
-頂点の場合は、底部をサンプリングしなくても、前後の頂点の位置を簡単に推定できるかどうかを示します。 （注：頂点以外の場合は、常にfalseが返されます）。
+頂点の場合は、底部をサンプリングすることなく、前後の頂点の位置を簡単に推定できるかどうかを示します。 （注意：非頂点は常にfalseを返します）。
 
 これを直接使用するのではなく、`sample\_next\*`または`sample\_prev\*`のいずれかの関数を使用して処理を行うことをお勧めします。
 
 +++
 
 +++sample_next, sample_prev
-トップパーツのサンプリング値`*sampled*`とその位置`*sampled\_position*`を指定して、次の（それぞれ前の）頂点のトップパーツのサンプリング値を返し、この近隣の（トップパーツの）位置にFloat2変数`*next\_sampled\_pos*`を設定します(&lt;戻り値> = SampleColor(next\_sampled\_pos, image0))。 `*input0PixSize*`は、パスのピクセルサイズ(top[(0,0)].YZ)と等しくなければなりません。
+先頭のサンプル値`*sampled*`とその場所`*sampled\_position*`を指定して、次の（それぞれ前の） 頂点先頭のサンプル値を返し、浮動小数2変数`*next\_sampled\_pos*`をこの近隣ノードの場所（先頭）に設定します(&lt;戻り値> = SampleColor(next\_sampled\_pos, image0))。 `*input0PixSize*`は、パスのピクセルサイズ(top[(0,0)].YZ)と等しくなければなりません。
 
-現在のピクセル(`*sampled*`)が<b>開始</b>頂点の場合、*sample\_prev*&#x200B;によってこの頂点の次の兄弟が返されます。同様に、それが<b>終了</b>頂点の場合、*sample\_next*&#x200B;によってこの頂点の次の兄弟が返されます（つまり、望むものではない可能性があります）。 この問題を解決するには、以下の`*sample\_next\_advanced*`と`*sample\_prev\_advanced*`を参照してください。
+現在のピクセル(`*sampled*`)が<b>Start</b> 頂点の場合、*sample\_prev*&#x200B;によってこの頂点の次の兄弟が返されます。同様に、それが<b>End</b> 頂点の場合、*sample\_next*&#x200B;によってこの頂点の次の兄弟が返されます（つまり、望むものではない可能性があります）。 この問題を解決するには、以下の`*sample\_next\_advanced*`と`*sample\_prev\_advanced*`を参照してください。
 
 簡単にするために、<b>パス情報はinput0!</b>に格納されていると見なされます。 また、関数のドキュメントの状態とは異なり、`*next\_sampled\_pos*`を事前に宣言する必要はありません。 `*[out]next\_sampled\_pos*`は、この2番目の「戻り値」が存在することを通知するダミーパラメーターです。
 
-`*paths\_trace*` [Fx-Map](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md)は、3番目のIterateノードのIterationsパラメーターで使用方法の例を確認できます。
+`*paths\_trace*` [Fx-Map](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md)は、3番目のIterateノードの反復パラメーターで使用方法の例を確認できます。
 
 ![sample_nextの最小限の使用例](paths-format-specifications.resources/paths-spec_fxmap-sample-next_02.png "sample_nextの最小限の使用例")
 
 
 
-![プレビューパス(path_trace)でのsample_nextの使用例](paths-format-specifications.resources/paths-spec_fxmap-sample-next_01.png "プレビューパス(path_trace)でのsample_nextの使用例")
+![パスプレビュー(path_trace)のsample_nextの使用例](paths-format-specifications.resources/paths-spec_fxmap-sample-next_01.png "パスプレビュー(path_trace)のsample_nextの使用例")
 
 
 
 +++
 
 +++sample_next_advanced, sample_prev_advanced
-これは、閉じたパスでの作業を目的としています。 オープンパスの場合、開始または終了の頂点には兄弟がありません。この場合、両方の関数は同じ隣接する唯一の関数を返します。 複数の兄弟（ネットワークとして接続されたパス）を持つ開始または終了の頂点の場合は、リンクリスト内の次の兄弟の隣接する頂点を返します。
+これは、閉じたパスでの作業を目的としています。 オープンパスの場合、StartまたはEnd 頂点には兄弟がありません。この場合、両方の関数は同じ隣人のみを返します。 複数の兄弟（ネットワークとして接続された頂点）を持つ開始または終了パスの場合、リンクされたリスト内の次の兄弟の近隣頂点を返します。
 
 +++
 
 ### &#39;書き込み&#39;関数
 
-`Write`フォルダーには、[Fx-Map](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md)</b>で<b>書き込み可能なFloat4を構築する小さなヘルパーがあります。
+`Write`フォルダーには、[Fx-Map](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md)</b>で<b>書き込み可能な浮動小数 4を構築する小さなヘルパーがあります。
 
-実際、[Fx-Map](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md)は描画する前にRGBとAlphaを掛け合わせるので、実際の値は掛け合わされずに補正されます。 例えば[ピクセルプロセッサー](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md)でこれらの関数を使用する場合は、前乗算を自分で再適用するか、カスタムバージョン（ユースケースに合わせて最適化され、使用が簡単なバージョン）を作成することをお勧めします。
+実際、[Fx-Map](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md)は描画する前にRGBとAlphaを掛け合わせるので、実際の値は掛け合わされずに補正されます。 これらの関数を例えば[ピクセルプロセッサー](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md)で使用する場合は、事前に乗算を自分で再適用するか、カスタム版（使用する環境に合わせて最適化され、使用が容易な版）を作成することをお勧めします。
 
 +++document_header
 指定したパスの数を宣言して、文書ヘッダーの最上部を構築します。
 
 +++
 
-+++document_last_vertex_spec
-最後の頂点アドレスを指定する文書ヘッダの\*bottom\*部分を構築する（A.1を参照）。
++++document_last_頂点_spec
+文書ヘッダの\*bottom\*部分を構築します。これは最後の頂点アドレスを指定します（A.1を参照）。
 
 +++
 
 +++path_header
-パス`*nbVertices*`の頂点の数、`*isClosed*`フラグ、および`*pathIndex*`に基づいて、パスヘッダーの上部を構築します。
+パス`*nbVertices*`の頂点数、`*isClosed*`フラグ、および`*pathIndex*`に基づいて、パスヘッダーの上部をビルドします。
 
 +++
 
-+++start_vertex、mid_vertex、end_vertex
++++開始頂点、中間頂点、終了頂点
 頂点の最上部を構築し、位置、種類、その他のオプションを適宜設定します。
 
-*mid\_vertex*&#x200B;および&#x200B;*hasTrivialLinks*&#x200B;パラメーターのバージョン情報：適切な値を設定することをお勧めします。ただし、リンクが重要な値であるかどうかを判断できない場合は、安全にfalseに設定できます（生成されたパスの処理に時間がかかります）。
+*mid\_parameter*&#x200B;および&#x200B;*hasTrivialLinks* 頂点ーのバージョン情報：適切な値を設定するのが理想的ですが、リンクがトリビアルかどうかわからない場合は、安全にfalseに設定できます（生成されたパスの処理に時間がかかります）。
 
 +++
 
-パスのヘッダと頂点に対するボトムパートビルダはありません。どちらもトップ部分への2つのリンクをエンコードするので、この関数は本質的に2つのFloat2からのベクトルFloat4コンストラクタになります。 [Fx-Map](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md)を使用して書く場合は、XYZをWで除算することを忘れないでください（WはアドレスのYです。Wをnullにすることはできません）。
+パスのヘッダと頂点のボトムパートのビルダはありません。どちらもトップの部分への2つのリンクをエンコードするので、この関数は本質的に2つの浮動小数2の浮動小数点ベクトル4コンストラクタになります。 [Fx-Map](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md)を使用して書く場合は、XYZをWで除算することを忘れないでください（WはアドレスのYです。Wをnullにすることはできません）。
 
 [Paths Polygon](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-polygon/paths-polygon.md)ノードをホストする&#x200B;<b>*paths\_polygon.sbs* </b>パッケージで、これらの関数の適切な使用例を確認できます。
 
 ### パスを処理するメソッド
 
-通常は、ピクセルプロセッサーまたはFx-Mapを使用して、次のような長所と短所のあるカスタム処理を実装します。
+ピクセルプロセッサーまたはFx-Mapを使用して、カスタム処理を実装する可能性があります。カスタム処理には、次の強さと弱点があります。
 
 +++FX-Map
-[Fx-Map](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md)ベースのソリューションは通常、パス全体（またはパス）または累積パス（たとえば、デシメーションまたはテッセレーション後に頂点を再パックするなど）のグローバルな知識を必要とする高レベルの操作を実行する場合に推奨されます。 また、この方法は最も簡単です。初めてカスタム処理を行う場合は、Fx-Mapを使用することをお勧めします。ただし、*速度が遅くなる可能性があります*。
+[Fx-Map](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md)ベースのソリューションは通常、パス全体（またはパス）、または累積パス（たとえば、デシメーションまたはテセレーション後に頂点を再パックするなど）に関するグローバルな知識が必要な高レベルの処理を実行する場合に推奨されます。 また、この方法は最も簡単です。初めてカスタム処理を行う場合は、Fx-Mapを使用することをお勧めします。ただし、*速度が遅くなる可能性があります*。
 
 そもそもFx-Mapに精通している必要があります。 これに該当しない場合は、[固有のドキュメント](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md)を確認してください。
 
-Fx-Mapを使用したパスの読み取りと書き込みの方法について理解するには、<b>*paths\_trace.sbs*</b>&#x200B;の[Preview Paths](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md)の実装と、<b>*paths\_polygon.sbs*</b>&#x200B;の[Paths Polygon](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-polygon/paths-polygon.md)を参照することをお勧めします。
+Fx-Mapを使用したパスの読み取りと書き込みの方法について理解するには、<b>*paths\_trace.sbs*</b>&#x200B;の[Pathsプレビュー](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md)と&#x200B;<b>*paths\_polygon.sbs*</b>&#x200B;の[Paths Polygon](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-polygon/paths-polygon.md)の実装を確認することをお勧めします。
 
 +++
 
 +++ピクセルプロセッサー
-[ピクセルプロセッサ](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md)ソリューションは、「ローカル」情報のみが必要な場合に適しています。 ここでは、空間的（要素間の距離）ではなく、位相的（頂点が互いにリンクしている）に「ローカル」を意味します。 これが頂点プロセッサの実装方法です。 通常、ピクセルプロセッサはFx-Mapよりも高速です。これは、各ピクセルの機能が並列に評価され、アクセスされるデータの量が限られているためです。 現在のピクセルしか変更できないため、実装作業の方がはるかに重要な場合があります。
+[ピクセルプロセッサー](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md)ソリューションは、「ローカル」情報のみが必要な場合に適しています。 ここでは空間的（頂点間の距離）ではなく、位相的（要素が互いにリンクしている）に対して「ローカル」を意味します。 これが頂点プロセッサの実装方法です。 この種の処理では、ピクセルプロセッサーは通常Fx-Mapよりも高速です。これは、各ピクセルの関数が並列に評価され、アクセスされるデータ量が限られているためです。 現在のピクセルしか変更できないため、実装作業の方がはるかに重要な場合があります。
 
 具体的なユースケースに応じて言うべきことはたくさんありますが、最初にすべきことは、自分がどこにいるか確認することです。
 
-上位($pos.y &lt; 0.5)または下位($pos.y > 0.5)のパーツにいますか？ 専用の変数（例： `*isTop*`）で、`*vert.addr*`浮動小数点2を作成して、その値を上部の`*$pos*`、下部の`$pos - (0,0.5)`にすることを推奨します。
+上位($pos.y &lt; 0.5)または下位($pos.y > 0.5)のパーツにいますか？ 専用の変数（例： `*isTop*`）で、`*vert.addr*` 浮動小数2を作成することをお勧めします。この値は、上部パーツで`*$pos*`、下部パーツで`$pos - (0,0.5)`です。
 
-*vert.addr*&#x200B;とは何ですか？ これをサンプリングして、何かあるかどうか(W != 0)をチェックし、あるとしたらどうなるかを正確にチェックします。 ヘッダー(W = 0.0625) （`*Read/is\_header*`でチェック）または頂点（`Read/is\_vertex`でチェック） ヘッダーの場合は、ドキュメントヘッダーですか、パスヘッダーですか？ （`*Read/current\_pixel\_is\_document\_header*`を使用して確認できます）。 ヘルパー関数の1つまたは複数を使用して、興味を引くものと一致させます。
+*vert.addr*&#x200B;とは何ですか？ これをサンプリングして、何かあるかどうか(W != 0)をチェックし、あるとしたらどうなるかを正確にチェックします。 ヘッダー(W = 0.0625) （`*Read/is\_header*`で確認）または頂点 （`Read/is\_vertex`で確認） ヘッダーの場合は、ドキュメントヘッダーですか、パスヘッダーですか？ （`*Read/current\_pixel\_is\_document\_header*`を使用して確認できます）。 1つまたは複数のヘルパー関数を使用して、興味を引くものに一致させます。
 
 +++

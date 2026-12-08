@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/jp/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/path-tools.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/path-tools.html"
 breadcrumb-title: ""
 description: グラフ内のパスを作成、操作、変換するためのすべてのパスツールノードにアクセスできます。
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: パスツール
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 7226507e2d8cca84ec61fb479e77ad998e3d27d9
 workflow-type: tm+mt
 source-wordcount: '135'
 ht-degree: 1%
@@ -26,7 +26,7 @@ ht-degree: 1%
 
 >[!TIP]
 >
-> [パスとスプラインツールの操作](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/working-with-path-and-spl/working-with-path-and-spline-tools.md)について学習して、ツールセットを最大限に活用することをお勧めします。
+> [パスとスプラインツールの操作](../../../../../learning-tutorials/workflows/working-with-path-and-splines/working-with-path-and-spline-tools.md)について学習して、ツールセットを最大限に活用することをお勧めします。
 > 
 > 上級ユーザー向けに、[パス形式の仕様](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-format-spe/paths-format-specifications.md)では、パスのデータがカラー画像にエンコードされる方法について説明し、このデータを直接操作するためのヒントを提供します。
 
@@ -40,7 +40,7 @@ ht-degree: 1%
 
 [多角形のパス](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-polygon/paths-polygon.md)
 
-[パスをプレビュー](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md)
+[パスのプレビュー](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md)
 
 [パスワープ](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-warp/paths-warp.md)
 

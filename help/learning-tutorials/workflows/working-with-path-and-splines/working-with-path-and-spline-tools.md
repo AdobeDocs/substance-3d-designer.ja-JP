@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/jp/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/working-with-path-and-spline-tools.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/working-with-path-and-spline-tools.html"
 breadcrumb-title: ""
 description: パスとスプラインツールを操作して、グラフにプロシージャルパターンやオーガニックなシェイプを作成する方法を説明します。
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: パススプラインツールの操作
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: 6327072f1c7ba5ef620b4feacd7df766f133adff
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '1544'
 ht-degree: 0%
@@ -34,7 +33,7 @@ ht-degree: 0%
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ### ノード出力
 
@@ -43,7 +42,7 @@ ht-degree: 0%
 例えば、右側の画像は、[Paths Polygon](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-polygon/paths-polygon.md)ノードによる出力画像を表しています。
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![パス多角形の出力](working-with-path-and-spline-tools.resources/PathsPolygon_Data.jpg "パス多角形の出力")
 
@@ -57,7 +56,7 @@ ht-degree: 0%
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ### 2D ビュー相互作用
 
@@ -66,7 +65,7 @@ ht-degree: 0%
 たとえば、[スプライン（3次）](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-cubic/spline-cubic.md)や[スプライン（多角形）](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-poly-quadratic/spline-poly-quadratic.md)などのスプライン生成ノードを使用すると、スプラインの制御点を移動できます。 パスの場合、[パスのクアッド変形](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/quad-transform-on-path/quad-transform-on-path.md)を選択すると、同様のコントロールが表示されます。
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![2D ビューの3次スプライン](working-with-path-and-spline-tools.resources/SplineCubic-Demo.gif "2D ビューの3次スプライン")
 
@@ -108,7 +107,7 @@ ht-degree: 0%
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="60%" style="border: 0;" valign="top">
 
 ### パスプレビューノード
 
@@ -118,7 +117,7 @@ ht-degree: 0%
 個別のパスにはプレビューで一意のカラーが使用され、各パスを簡単に区別できます。
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="40%" style="border: 0;" valign="top">
 
 ![パスプレビューノード](working-with-path-and-spline-tools.resources/paths_preview_node.png "パスプレビューノード")
 
@@ -248,4 +247,4 @@ ht-degree: 0%
 
 * [スプラインレンダリング](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-render/spline-render.md)または[スプライン塗りつぶし](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-fill/spline-fill.md)ノードで、シェイプとプロパティを使用してスプラインをレンダリングします。
 * [スプラインマッパー](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-mapper-grayscale/spline-mapper-grayscale.md)、[スプラインブリッジマッパー](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-bridge-mapper-gra/spline-bridge-mapper-grayscale.md)および[スプラインフローマッパー](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-flow-mapper/spline-flow-mapper.md)などのマッピングノードを使用して、スプラインに沿ってイメージをマップします。
-* スプライン[&#128279;](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/scatter-spline-grayscale/scatter-on-spline-grayscale.md)ノードの散乱を使用して、スプラインに沿って散乱パターンを作成します。
+* スプライン](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/scatter-spline-grayscale/scatter-on-spline-grayscale.md)ノードの[散乱を使用して、スプラインに沿って散乱パターンを作成します。

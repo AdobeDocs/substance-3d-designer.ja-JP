@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/jp/substance-3d-designer/getting-started/workflow-overview.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/getting-started/workflow-overview.html"
 breadcrumb-title: ""
 description: Substance 3D Designerでプロシージャルマテリアルを最初から最後まで作成するための基本的なワークフローについて説明します。
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: ワークフローの概要
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: 9463bc7f8ff0056e1c1b958251f69a70873b2885
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '1117'
 ht-degree: 0%
@@ -28,7 +27,7 @@ Substance 3D Designerはノードベースのエディターです。 つまり�
 
 Designerでの作業は、Photoshopなどの他の2D画像編集ソフトウェアでの作業とは異なります。 手動で操作（メニューオプションに移動して彩度を調整したり、スライダーを変更するなど）を行う代わりに、画像を編集または作成する論理的な手順を構築します。 これは、「ノード」と呼ばれる小さな構成要素のネットワークを構築することによって起こります。 画像データは、<b>から右</b>へと構成要素を通って移動し、情報のパスを決定するリンクによって接続されます。 すべてのノードが接続されている場合は、最終的な結果に貢献します。
 
-主な利点は、ワークフローが&#x200B;**非線形**&#x200B;になることです。履歴スタックに入る手動で実行された操作とは異なり、いつでもノードを入れ替えたり変更したりできます。
+主な利点は、ワークフローが&#x200B;**非線形**になることです。履歴スタックに入る手動で実行された操作とは異なり、いつでもノードを入れ替えたり変更したりできます。
 最終結果に影響する最初のコントラスト調整が強すぎると判断した場合は、後で実行したすべての作業を失うことなく、前に戻って調整したり、完全に切り抜いたりすることができます。
 
 ![簡略化されたグラフインスタンス](workflow-overview.resources/sub-graph.png "簡略化されたグラフインスタンス")

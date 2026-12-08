@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/jp/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/blend/blending-modes-description.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/blend/blending-modes-description.html"
 breadcrumb-title: ""
 description: Substance 3D Designerで、テクスチャを様々な合成エフェクトと組み合わせる際に使用できる描画モードについて説明します。
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: 描画モード
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '555'
 ht-degree: 2%
@@ -99,7 +98,7 @@ ht-degree: 2%
 
 *オーバーレイ*&#x200B;描画モードは、乗算とスクリーンの描画モードを組み合わせたものです。
 
-* &#x200B;
+* 
   * 下のレイヤーのピクセルの値が0.5未満の場合は、*乗算*&#x200B;型の描画が適用されます
   * 下のレイヤーのピクセルの値が0.5より大きい場合は、*スクリーン*&#x200B;の種類の描画が適用されます
 

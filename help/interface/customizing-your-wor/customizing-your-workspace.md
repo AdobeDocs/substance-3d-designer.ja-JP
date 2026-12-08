@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/jp/substance-3d-designer/interface/customizing-your-workspace.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/customizing-your-workspace.html"
+breadcrumb-title: ""
 description: Substance 3D Designerでワークスペースをカスタマイズし、ワークフローやレイアウトの環境設定を最適化する方法について説明します。
 helpx_creative_field: ""
 helpx_description: Designer > Interface > Customizing your workspace
@@ -8,27 +8,25 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: ワークスペースのカスタマイズ
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 9297416d538a70b80b8be3b2d23a3c442a79a23b
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 5dace66171739a8e00f6272f2698c3e293365bb1
 workflow-type: tm+mt
 source-wordcount: '820'
 ht-degree: 0%
-
 ---
-
 
 # ワークスペースのカスタマイズ
 
 このページでは、[Adobe Substance 3D Designer](https://www.adobe.com/jp/products/substance3d-designer.html)のユーザーインターフェイスでパネルを並べ替える方法と、その機能を使用してワークフローを強化する方法について説明します。
 
-<table>
-<tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
-
 ## ウィンドウメニュー
 
 このメニューを使用すると、Designerのメインユーザーインターフェイスを管理できます。 各オプションは、[このページ](../the-main-toolbar/the-main-toolbar.md)の<b>Windows</b>セクションで、メインツールバーについて説明されています。 ここでは、このメニューに関連する追加の概念について説明します。
+
+<table style="border: 0">
+<tr style="border: 0;">
+<td width="70.00%" style="border: 0;" valign="top">
 
 ### ビューを表示/非表示にする
 
@@ -38,33 +36,37 @@ ht-degree: 0%
 
 Designerでは、ドックは内容とは別の&#x200B;*コンテナです*。 これは、<b>ライブラリ</b>ドックが存在し、空でもできることを意味します。このドックにはライブラリ&#x200B;*ビュー*&#x200B;が保持されていません。
 
-<b>新しいエクスプローラー</b>、<b>新しい3Dビュー</b>および<b>新しいライブラリビュー</b>オプションでは、ビューが作成され、ユーザーインターフェイスの現在の状態に従って配置されます：
+<b>新しいエクスプローラー</b>、<b>新しい3Dビュー</b>、および<b>新しいライブラリビュー</b>オプションを使用すると、ビューが作成され、ユーザーインターフェイスの現在の状態に従って配置されます。
 
 * 空のドックが使用可能な場合、新しいビューは&#x200B;*その中に*&#x200B;作成されます
 * 空のドックが&#x200B;*使用できない*&#x200B;場合、新しいビューを保持するために&#x200B;*新しいドック*&#x200B;が作成されます
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30.00%" style="border: 0;" valign="top">
 
-![Windowsメニュー](customizing-your-workspace.resources/windows-menu-1.png "Windowsメニュー")
+![Windowsメニュー](customizing-your-workspace.resources/windows-menu-1.png "Windowsメニュー"){zoomable="yes"}
 
 </td>
 </tr>
 </table>
 
-## ドックのサイズ変更
++++ ドックのサイズ変更
 
 ドックのサイズは、ドックの端を移動して変更できます。 他のドックは、サイズに合わせて動的に変更されます。
 
 ![ドックのサイズ変更](customizing-your-workspace.resources/interface-customisation-resize.gif "ドックのサイズ変更")
 
-## ドックの移動
++++
+
++++ ドックの移動
 
 任意のドックを、*タイトルバー*&#x200B;を使用してメインウィンドウの周りに移動できます。 ドックの移動先の場所に応じて、ドックのサイズが変更されます。
 
 ![ドックの移動](customizing-your-workspace.resources/interface-customisation-move.gif "ドックの移動")
 
-## ドックのタブ移動
++++
+
++++ ドックのタブ移動
 
 ドックは複数のタブに分けて積み重ねてもよい。 これは、何らかの形で互いに関連する画面のスペースや集約ビューを保存するのに便利です。
 
@@ -72,7 +74,9 @@ Designerでは、ドックは内容とは別の&#x200B;*コンテナです*。 �
 
 ![ドックをタブ移動](customizing-your-workspace.resources/interface-customisation-tab.gif "ドックをタブ移動")
 
-## ドッキング解除
++++
+
++++ ドッキング解除
 
 ドックは、*フローティングウィンドウ*&#x200B;にドッキング解除できます。フローティングウィンドウは、サイズを変更したり、別のディスプレイに移動するなど、メインウィンドウの外に移動したりできます。
 
@@ -81,9 +85,12 @@ Designerでは、ドックは内容とは別の&#x200B;*コンテナです*。 �
 * *タイトルバー*&#x200B;を使用してドックを移動し、*メインウィンドウの外*&#x200B;に配置するか、または&#x200B;*ドックではない*&#x200B;メインウィンドウの領域に配置します。 このドックを再ドッキングするには、メインウィンドウ&#x200B;*の別のドック*&#x200B;に移動するか、<b>![](customizing-your-workspace.resources/dock-icons-redock.png) [再ドッキング]</b>ボタンをクリックします。
 * <b>![](customizing-your-workspace.resources/dock-icons-undock.png) [ドッキング解除]</b>ボタンをクリックします。 このメソッドでドッキングを解除したドックは、<b>![](customizing-your-workspace.resources/dock-icons-redock.png) [再ドッキング]</b>ボタンをクリックして&#x200B;*のみ*&#x200B;再ドッキングできます。
 
+
 ![ドッキング解除](customizing-your-workspace.resources/interface-customisation-undock.gif "ドッキング解除")
 
-## ドックの最大化
++++
+
++++ ドックの最大化
 
 どのドックも、領域またはその&#x200B;*親ウィンドウ*&#x200B;に合わせて最大化できます。
 
@@ -116,7 +123,9 @@ Designerでは、ドックは内容とは別の&#x200B;*コンテナです*。 �
 
 ![ドックの最大化](customizing-your-workspace.resources/interface-customisation-maximise.gif "ドックの最大化")
 
-## ドックの固定
++++
+
++++ ドックの固定
 
 ドック&#x200B;*を固定すると、他のコンテンツや別のビューがドックに追加されるのを防ぐことができます*。
 
@@ -134,7 +143,9 @@ Designerでは、ドックは内容とは別の&#x200B;*コンテナです*。 �
 
 ![ドックの固定](customizing-your-workspace.resources/interface-customisation-pin.gif "ドックの固定")
 
-## ドックのクローズ
++++
+
++++ ドックのクローズ
 
 どのドックも、![](customizing-your-workspace.resources/dock-icons-close.png) <b>閉じる</b>ボタンをクリックして閉じることができます。
 
@@ -145,3 +156,5 @@ Designerでは、ドックは内容とは別の&#x200B;*コンテナです*。 �
 これらの表示状態もリセットされます。つまり、閉じたドックは&#x200B;*再度開く* （例： 3Dビュー）ことができ、表示したドックは&#x200B;*閉じる* （例：コンソール、依存関係マネージャー、プラグインで作成したドック）ことができます。
 
 ![レイアウトのリセット](customizing-your-workspace.resources/interface-customisation-reset.gif "レイアウトのリセット")
+
++++

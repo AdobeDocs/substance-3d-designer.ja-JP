@@ -1,24 +1,24 @@
 ---
 title: モーフ
 description: Designer/Substance合成グラフ/ノード合成の参照Substance合成グラフ/Node library/SDF 関数/演算子/モーフ
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '102'
-ht-degree: 1%
+source-wordcount: '104'
+ht-degree: 3%
 ---
 
 # モーフ
 
 <table>
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![モーフアイコン](./3d-sdf-op-morph.png "モーフ")
 
-<b>イン：</b> SDF 関数 >演算子
+**イン：** SDF 関数 >演算子
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## 説明
 
@@ -28,16 +28,14 @@ ht-degree: 1%
 </tr>
 </table>
 
-<a name='inputs'></a>
-
 >[!INFO]
 > 
-> SDF 関数に関する概念やワークフローについて詳しくは、専用ページ（[SDF 関数の操作](../../working-with-sdf-functions.md)）を参照してください
+> SDF 関数に関する概念やワークフローについて詳しくは、専用ページ（[SDF 関数の操作](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)）を参照してください
 
 ## 入力
 
-|  |  |
+| 名前 | 説明 |
 | :--- | :--- |
-| <b>基本SDF</b> *浮動小数* | 基本SDFシェイプ。 |
-| <b>ターゲットSDF</b> *浮動小数* | 対象のSDFシェイプ。 |
-| <b>ミックス要素</b> *浮動小数* | 入力シェイプのモーフィングに使用するミックス係数。0は基本シェイプ、1はターゲットシェイプです。 |
+| **基本SDF** *浮動小数* | 基本SDFシェイプ。 |
+| **対象のSDF** *浮動小数* | 対象のSDFシェイプ。 |
+| **ミックス要素** *浮動小数* | 入力シェイプのモーフィングに使用するミックス係数。0は基本シェイプ、1はターゲットシェイプです。 |

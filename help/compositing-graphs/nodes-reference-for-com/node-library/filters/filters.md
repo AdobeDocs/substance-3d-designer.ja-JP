@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/jp/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/filters.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/filters.html"
+breadcrumb-title: ""
 description: Substance 3D Designerのフィルターノードにアクセスして、エフェクト、調整、変形、および処理オペレーションをテクスチャに適用します。
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Node library > Filters
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: フィルター
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 6c55ac0f1f6da5bc5683a34a4eca174f978eac64
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 26b8fdac084dab153d72a29e520f7ede751ddfd3
 workflow-type: tm+mt
-source-wordcount: '185'
+source-wordcount: '169'
 ht-degree: 1%
-
 ---
-
 
 # フィルター
 
@@ -34,13 +32,15 @@ ht-degree: 1%
   拡張されたチャンネルミキシングノード。
 * [効果](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/effects/effects.md)\
   テクスチャリングを使用するイメージエフェクトと「レイヤースタイル」タイプのエフェクト。
-* [標準マップ](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/normal-map/normal-map.md)\
-  Normal Mapのフォーカスされた操作。
-* [タイル表示](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/tiling/tiling.md)\
+* [法線マップ](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/normal-map/normal-map.md)\
+  法線マップに焦点を当てたオペレーション。
+* [タイリング](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/tiling/tiling.md)\
   ノードは、タイリングの修正と向上に重点を置いています。
 * [変形](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/transforms/transforms.md)\
   高度な（数学的な）2D空間変換操作。
 
->[!NOTE]
->
-> *カスタム*&#x200B;フィルターの簡単な設定を示すプロジェクトファイルは、このドキュメントの[Substance合成グラフのサンプル](../../../../compositing-graphs/sample-compositing-graphs/sample-substance-compositing-graphs.md)セクションにあります。
+## カスタムフィルターのサンプルプロジェクト
+
+<table style="border: 0">
+{{sample-filters}}
+</table>

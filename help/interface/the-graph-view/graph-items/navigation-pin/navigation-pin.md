@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/jp/substance-3d-designer/interface/the-graph-view/graph-items/navigation-pin.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/the-graph-view/graph-items/navigation-pin.html"
+breadcrumb-title: ""
 description: グラフビューのナビゲーションピンを使用すると、Substance 3D Designer グラフの様々な場所をすばやくジャンプできます。
 helpx_creative_field: ""
 helpx_description: Designer > Interface > Graph view > Graph items > Pin
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: ピン
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 01adf91721f742481a84e22a1fa0c22e5e0de887
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: a1a8bdb1edb8783023191adc10e4351c7e510782
 workflow-type: tm+mt
-source-wordcount: '232'
+source-wordcount: '234'
 ht-degree: 1%
-
 ---
-
 
 # ピン
 
@@ -24,10 +22,10 @@ ht-degree: 1%
 <tr style="border: 0;">
 <td width="25.00%" style="border: 0;" valign="top">
 
-![ナビゲーションピンアイコン](navigation-pin.resources/graphatomic-pin_1.png "ナビゲーションピンアイコン")
+![グラフ項目：ナビゲーションピン](../graph-items.resources/graphatomic_pin.png "グラフ項目：ナビゲーションピン"){width="200px"}
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="75.00%" style="border: 0;" valign="top">
 
 ピンは、グラフ内の特定の場所をすばやくジャンプできるヘルパーです。
 
@@ -41,30 +39,35 @@ ht-degree: 1%
 
 ピンは次のいずれかの方法で作成できます。
 
-+++ノードメニュー
-グラフビューの<b>スペースバー</b>を押して<b>ノードメニュー</b>を開き、一覧の[ピン]をクリックします。
++++ ノードメニュー
+
+グラフビューの&#x200B;**スペースバー**&#x200B;を押して&#x200B;**ノードメニュー**&#x200B;を開き、一覧の[ピン]をクリックします。
 
 検索フィールドに「ピン」と入力して、アイテムのサーフェスを表示し、すばやく検索することができます。
 
 +++
 
-+++ショートカット
++++ ショートカット
+
 [環境設定](../../../../interface/preferences-window/preferences-window.md)の「ピン」項目にキーボードショートカットがマッピングされている場合は、グラフビューにフォーカスがあるときにそのショートカットを押します。
 
 +++
 
-+++コンテキストメニュー
-グラフビューで、空き領域の<b>人民元</b>を押し、「<b>ピンの追加</b>」オプションを選択します。
++++ コンテキストメニュー
+
+グラフビューで、空き領域の&#x200B;**人民元**&#x200B;を押し、「**ピンの追加**」オプションを選択します。
 
 +++
 
-+++グラフツールバー
-グラフビューツールバーで、<b>ノードパレット</b>の[ピン]ボタンをクリックします。
++++ グラフツールバー
+
+グラフビューツールバーで、**ノードパレット**&#x200B;の[ピン]ボタンをクリックします。
 
 +++
 
-+++ライブラリ
-ライブラリで、<b>グラフ項目</b>カテゴリを選択し、&#39;ピン&#39;項目をグラフビューにドラッグアンドドロップします。
++++ ライブラリ
+
+ライブラリで、**グラフ項目**&#x200B;カテゴリを選択し、&#39;ピン&#39;項目をグラフビューにドラッグアンドドロップします。
 
 +++
 
@@ -74,8 +77,8 @@ ht-degree: 1%
 
 ## ピンにジャンプ
 
-任意のグラフの種類で<b>F2</b>を押すと、そのグラフのすべてのピンが順番に切り替わります。
+任意のグラフの種類で&#x200B;**F2**&#x200B;を押すと、そのグラフのすべてのピンが順番に切り替わります。
 
 ビューポート内の現在のズームレベルで、ピンにフレームが作成されます。
 
-![ピン: ピンにジャンプ](navigation-pin.resources/graph-pin_jumping.gif "ピン: ピンにジャンプ")
+![ピン: ピンにジャンプ](navigation-pin.resources/graph-pin_jumping.gif "ピン: ピンにジャンプ"){width="80%" zoomable="yes" align="center"}

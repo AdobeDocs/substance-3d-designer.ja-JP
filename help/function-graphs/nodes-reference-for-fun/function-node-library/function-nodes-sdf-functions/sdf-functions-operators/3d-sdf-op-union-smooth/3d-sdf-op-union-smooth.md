@@ -1,24 +1,24 @@
 ---
 title: ユニオンスムーズ
 description: Designer/Substance合成グラフ/ノード合成の参照Substance合成グラフ/Node library/SDF 関数/演算子/結合スムーズ
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '101'
-ht-degree: 1%
+source-wordcount: '103'
+ht-degree: 3%
 ---
 
 # ユニオンスムーズ
 
 <table>
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![ユニオンスムーズアイコン](./3d-sdf-op-union-smooth.png "ユニオンスムーズ")
 
-<b>イン：</b> SDF 関数 >演算子
+**イン：** SDF 関数 >演算子
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## 説明
 
@@ -28,16 +28,14 @@ ht-degree: 1%
 </tr>
 </table>
 
-<a name='inputs'></a>
-
 >[!INFO]
 > 
-> SDF 関数に関する概念やワークフローについて詳しくは、専用ページ（[SDF 関数の操作](../../working-with-sdf-functions.md)）を参照してください
+> SDF 関数に関する概念やワークフローについて詳しくは、専用ページ（[SDF 関数の操作](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)）を参照してください
 
 ## 入力
 
-|  |  |
+| 名前 | 説明 |
 | :--- | :--- |
 | <b>SDF 1</b> *浮動小数* | 最初のSDFシェイプ。 |
 | <b>SDF 2</b> *浮動小数* | 2番目のSDFシェイプ。 |
-| <b>Smoothness</b> *浮動小数* | 交点のエッジから開始されるスムージング半径。<br><br><i>既定値： 0</i><br><br><i>注：</i>スムージング半径が交差する部分にハードなエッジが表示される場合があります。 |
+| **Smoothness** *浮動小数* | 交点のエッジから開始されるスムージング半径。<br><br><i>既定値： 0</i><br><br><i>注：</i>スムージング半径が交差する部分にハードなエッジが表示される場合があります。 |

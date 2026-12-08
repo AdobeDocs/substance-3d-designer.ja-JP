@@ -1,24 +1,24 @@
 ---
 title: 平面
 description: Designer > Substance合成グラフ >ノードリファレンスのSubstance合成グラフ >ノードライブラリ> SDF 関数 >プリミティブ>プレーン
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '154'
-ht-degree: 2%
+source-wordcount: '156'
+ht-degree: 3%
 ---
 
 # 平面
 
 <table>
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![平面アイコン](./3d-sdf-plane.png "平面")
 
-<b>イン：</b> SDF 関数 >プリミティブ
+**イン：** SDF 関数 >プリミティブ
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## 説明
 
@@ -28,18 +28,16 @@ ht-degree: 2%
 </tr>
 </table>
 
-<a name='inputs'></a>
-
 >[!INFO]
 > 
-> SDF 関数に関する概念やワークフローについて詳しくは、専用ページ（[SDF 関数の操作](../../working-with-sdf-functions.md)）を参照してください
+> SDF 関数に関する概念やワークフローについて詳しくは、専用ページ（[SDF 関数の操作](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)）を参照してください
 
 ## 入力
 
-|  |  |
+| 名前 | 説明 |
 | :--- | :--- |
-| <b>標準</b> *浮動小数3* | 平面の方向を制御する平面のワールド空間法線ベクトル。<br>ベクトルが正規化されています。<br><br><i>既定値： (0, 0, 1)</i> |
-| <b>サイズ</b> *浮動小数2* | X方向とY方向の平面のサイズ。<br><br><i>既定： (1, 1)</i> |
-| <b>Thickness</b> *浮動小数* | すべての方向に適用される平面のThickness。<br>Thicknessを上げると平面が丸められます。<br><br><i>既定値： 0</i> |
-| <b>中央位置</b> *浮動小数3* | 平面の基点のワールド空間位置。<br><br><i>既定値： (0, 0, 0)</i> |
-| <b>P</b> *浮動小数3* | ワールド空間の位置。 この入力を使用して、<b>Offset P</b>および<b>Rotate P</b>ノードを使用する他の変換を適用します。<br><br><i>既定：変換されていないワールド空間の位置。</i> |
+| **通常** *浮動小数3* | 平面の方向を制御する平面のワールド空間法線ベクトル。<br>ベクトルが正規化されています。<br><br><i>既定値： (0, 0, 1)</i> |
+| **サイズ** *浮動小数2* | X方向とY方向の平面のサイズ。<br><br><i>既定： (1, 1)</i> |
+| **Thickness** *浮動小数* | すべての方向に適用される平面のThickness。<br>Thicknessを上げると平面が丸められます。<br><br><i>既定値： 0</i> |
+| **中央位置** *浮動小数3* | 平面の基点のワールド空間位置。<br><br><i>既定値： (0, 0, 0)</i> |
+| **P** *浮動小数3* | ワールド空間の位置。 この入力を使用して、<b>Offset P</b>および<b>Rotate P</b>ノードを使用する他の変換を適用します。<br><br><i>既定：変換されていないワールド空間の位置。</i> |

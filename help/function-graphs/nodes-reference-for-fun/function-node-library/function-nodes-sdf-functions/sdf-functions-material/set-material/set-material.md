@@ -1,24 +1,24 @@
 ---
 title: マテリアルを設定
 description: SDFシーンのマテリアルのbase color、ラフネス、金属化を設定します。
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '111'
-ht-degree: 5%
+source-wordcount: '113'
+ht-degree: 7%
 ---
 
 # マテリアルを設定
 
-<table>
+<table style="border: 0">
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![マテリアルアイコンの設定](set-material.png "マテリアルの設定")
 
 <b>In:</b> 3D関数> マテリアル
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## 説明
 
@@ -32,13 +32,13 @@ SDFシーンのマテリアルのbase color、ラフネス、金属化を設定�
 
 >[!INFO]
 > 
-> SDF 関数に関する概念やワークフローについて詳しくは、専用ページ（[SDF 関数の操作](../../working-with-sdf-functions.md)）を参照してください
+> SDF 関数に関する概念やワークフローについて詳しくは、専用ページ（[SDF 関数の操作](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)）を参照してください
 
 ## 入力
 
-|                            |                                  |
+| 名前 | 説明 |
 |----------------------------|----------------------------------|
-| <b>SDF シーン</b> *浮動小数* | 入力SDF シーン。 |
-| <b>Base color</b> *浮動小数3* | 設定するbase color値。 |
-| <b>メタル</b> *浮動小数* | 設定するメタネス値。 |
-| <b>ラフネス</b> *浮動小数* | 設定するラフネス値。 |
+| **SDF シーン** *浮動小数* | 入力SDF シーン。 |
+| **Base color** *浮動小数3* | 設定するbase color値。 |
+| **メタル** *浮動小数* | 設定するメタネス値。 |
+| **ラフネス** *浮動小数* | 設定するラフネス値。 |

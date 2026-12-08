@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/jp/substance-3d-designer/resources/bitmap-resource.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/resources/bitmap-resource.html"
 breadcrumb-title: ""
 description: テクスチャベースのマテリアル作成のために、Substance 3D Designerでビットマップリソースを読み込み、作成、使用する方法について説明します。
 helpx_creative_field: ""
@@ -10,63 +10,90 @@ helpx_tags: ""
 title: ビットマップリソース
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 321f200d947104d22d1df19522750b4cb060bbf0
 workflow-type: tm+mt
-source-wordcount: '648'
-ht-degree: 2%
+source-wordcount: '545'
+ht-degree: 1%
 ---
 
 # ビットマップリソース
 
-ビットマップリソースは、Substanceパッケージ内のリソースです。 [atomicビットマップノードとは異なります。 アトミックビットマップノード](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md)は、Substance グラフ[内のビットマップを表します。](../../compositing-graphs/substance-compositing-graphs.md)
+ビットマップリソースは、[パッケージ](../../learning-tutorials/essentials/glossary/glossary.md#p)内のリソースです。
 
-ビットマップは、Substance 3D Designerで最も一般的なグラフ以外のリソースであり、通常は次のいずれかの用途に使用されます。
+[ビットマップノード](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md)を介したグラフで使用でき、[ベイカー](../../bakers/bakers.md)で入力として渡され、[3D ビュー](../../interface/3d-view/3d-view.md)でテクスチャとして直接適用されます。
 
-* [Designer](../../bakers/bakers.md)によって内部でベイクされたベイク済みマップ、または他のアプリケーションによって外部で送信されたアプリケーションです。
-* パターン、経年劣化マップ、デカールなどのヘルパーテクスチャ。
-* 描画のためのシンプルなグレースケールマスクです。[ビットマップノード](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md)を使用して内部で作成するか、外部アプリを使用して作成します。
 
-## ビットマップストレージ
+## ストレージ
 
 通常、ビットマップは、Designerが扱う最大のリソースです。 そのため、Designerでは2つの主要なファイルタイプでこれらのファイルを処理する方法を理解していると便利です。
 
 ### Substance 3Dファイル内(SBS)
 
-SBSでのビットマップの保存方法は、[リンクするか読み込むかによって異なります。最初に、この概念をよく理解してください。](../../resources/importing-linking-and-new/importing-linking-and-new-resources.md) 読み込まれたビットマップは、[ビットマップペイントツール](../../resources/bitmap-resource/bitmap-painting-tools/bitmap-painting-tools.md)を使用して編集できます。
+SBSでのビットマップの保存方法は、[リンクするか読み込むか](../../resources/importing-linking-and-new/importing-linking-and-new-resources.md)によって異なります。最初に、この概念をよく理解してください。\
+作成または読み込んだビットマップは、[ビットマップペイントツール](../../resources/bitmap-resource/bitmap-painting-tools/bitmap-painting-tools.md)を使用して編集できます。
 
-SVG(ベクターグラフィック)リソースとは異なり、ビットマップは、新しいリソースとして作成された場合や読み込まれた場合でも、常に外部に保存されます。 新しいSubstanceパッケージの場合、.SBSファイルがディスクに保存されるまで、それらはメモリに保持されます。 ディスクに保存されると、ビットマップはSBSファイルの横の&#x200B;*/resources*&#x200B;フォルダーに保存されます。
+SVG(ベクターグラフィック)リソースとは異なり、ビットマップは常に外部に保存されます。
+* **リンクされた**&#x200B;のビットマップは、ディスク上の現在の場所でインプレイス参照され、Designerはパッケージデータ内のその場所への参照を保持します。
+* 新しいパッケージで&#x200B;**作成またはインポートされた**&#x200B;個のビットマップは、パッケージファイルがディスクに保存されるまで、一時的な場所に保持されます。 ディスクに保存されると、ビットマップはパッケージの横の`<package_name>.resources`フォルダーに保存されます。
 
 ### Substance 3Dアセット(SBSAR)
 
-[SBSARファイル](../../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)にはビットマップが埋め込まれています。つまり、ビットマップは最終的なSBSARファイルサイズに大きな影響を与えます。 ファイルサイズへの影響については、このページで詳しく説明します。 SBSARファイルが公開されると、グラフの出力の計算に使用されるビットマップのみが埋め込まれます。 未使用のビットマップはすべて最適化され、最終的なSBSARパッケージから除外されます。ファイル化には影響しません。
+[SBSARファイル](../../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)では、グラフの結果に関与しているビットマップがファイルに&#x200B;*埋め込まれています*。 これは、最終的なSBSARファイルサイズに大きな影響を与えることを意味します。
+
+>[!TIP]
+>
+> この影響について詳しくは、「[ベストプラクティス](../../learning-tutorials/essentials/best-practices/best-practices.md)」セクションの[ファイル化の削減ガイドライン](../../learning-tutorials/essentials/best-practices/filesize-reduction-gui/filesize-reduction-guidelines.md)ページを参照してください。\
+> このページでは、SBSARファイルに埋め込まれたビットマップのファイルサイズを最小限に抑えるための推奨事項を提供します。
+
 
 ## ファイルタイプ、カラーモード、解像度
 
-Substance 3D Designerでは、ビットマップのデータを簡単に編集および並べ替えできますが、次の点に注意してください。
+多くのタイプの画像ファイルがサポートされていますが、ユースケースに最適なファイルを選択してください。\
+関連する条件は次のとおりです。
+* **圧縮：**&#x200B;可逆圧縮と非可逆圧縮、およびファイルサイズへの影響。
+* **ビット深度:**&#x200B;滑らかなグラデーション、浮動小数点精度、HDRイメージのサポート。
+* **カラーモード:** RGB、RGBA、グレースケール。
 
-* 解像度を2の累乗に設定します。つまり、<b>256、512、1024、2048、</b>など、標準のリアルタイムテクスチャサイズに従います。Designerは、この範囲外のテクスチャを最も近い解像度に再スケールします。 正方形の縦横比である必要はありません。
-* 多くのファイルタイプがサポートされていますが、使用するケースに最適なファイルタイプを選択してください。 PNGやTGAなどの<b>可逆圧縮や非圧縮</b>のファイルタイプは、JPGやDDSよりも画質が高くなります。
-* 必要なカラー、グレースケール、またはアルファチャンネルに応じて、<b>カラーモードを正しく設定</b>してください。
 
-## ビットマップ属性
+## 属性
 
-パッケージ内のビットマップリソースには、カスタマイズ可能な属性が多数あります。 ほとんどの属性には大きな目的がなく、ライブラリフィルター用ですが、少数の属性はファイルサイズに影響します。
+パッケージ内のビットマップリソースには、カスタマイズ可能な属性が多数あります。\
+ほとんどの属性には大きな目的がなく、ライブラリフィルター用ですが、少数の属性はファイルサイズに影響します。
 
-| 属性名 | 目的 |
-| --- | --- |
-| 識別子 | パッケージ内のビットマップリソースを参照するために使用される関数は、一意である必要があります。 |
-| ファイルパス | リソースによって参照されるビットマップのディスク上のパスです。 |
-| 説明 | このリソースの[エクスプローラー](../../interface/the-explorer-window/the-explorer-window.md)と[ライブラリ](../../interface/the-library/the-library.md)のツールヒントに表示された説明です。 |
-| カテゴリ | [ライブラリ](../../interface/the-library/the-library.md)の[リソースの並べ替えとキュレーション](../../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md)に使用されます。 |
-| ラベル | [ライブラリ](../../interface/the-library/the-library.md)の[リソースの並べ替えとキュレーション](../../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md)に使用されます。 |
-| 作成者 | [ライブラリ](../../interface/the-library/the-library.md)の[リソースの並べ替えとキュレーション](../../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md)に使用されます。 |
-| 作成者の URL | [ライブラリ](../../interface/the-library/the-library.md)の[リソースの並べ替えとキュレーション](../../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md)に使用されます。 |
-| タグ | [ライブラリ](../../interface/the-library/the-library.md)の[リソースの並べ替えとキュレーション](../../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md)に使用されます。 |
-| ユーザーデータ | オプションの追加データ。ビットマップでは使用されません。 |
-| ライブラリで表示 | ビットマップを[ライブラリビューで非表示にするかどうかを決定します。](../../interface/the-library/the-library.md) |
-| ビットマップ形式 | RawまたはJpegは、SBSARファイルサイズに大きな影響を与えます。 詳しくは、[ファイル化の削減ガイドライン](../../best-practices/filesize-reduction-gui/filesize-reduction-guidelines.md)を参照してください。 |
-| ビットマップ圧縮品質 | Jpeg圧縮にのみ影響し、画質/ファイルサイズのバランスを決定します。 |
+| 名前 | 説明 |
+| :-- | :-- |
+| **識別子** | パッケージ内のビットマップリソースを参照するために使用される関数は、一意である必要があります。 |
+| **ファイルパス** | リソースによって参照されるビットマップのディスク上のパスです。 |
+| **説明** | このリソースの[エクスプローラー](../../interface/the-explorer-window/the-explorer-window.md)と[ライブラリ](../../interface/the-library/the-library.md)のツールヒントに表示された説明です。 |
+| **カテゴリ** | [ライブラリ](../../interface/the-library/the-library.md)の[リソースの並べ替えとキュレーション](../../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md)に使用されます。 |
+| **ラベル** | [ライブラリ](../../interface/the-library/the-library.md)の[リソースの並べ替えとキュレーション](../../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md)に使用されます。 |
+| **作成者** | [ライブラリ](../../interface/the-library/the-library.md)の[リソースの並べ替えとキュレーション](../../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md)に使用されます。 |
+| **作成者URL** | [ライブラリ](../../interface/the-library/the-library.md)の[リソースの並べ替えとキュレーション](../../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md)に使用されます。 |
+| **タグ** | [ライブラリ](../../interface/the-library/the-library.md)の[リソースの並べ替えとキュレーション](../../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md)に使用されます。 |
+| **ユーザーデータ** | オプションの追加データ。ビットマップでは使用されません。 |
+| **ライブラリに表示** | ビットマップを[ライブラリビューで非表示にするかどうかを決定します。](../../interface/the-library/the-library.md) |
+| **ビットマップ形式** | RawまたはJpegは、SBSARファイルサイズに大きな影響を与えます。 詳しくは、[ファイル化の削減ガイドライン](../../learning-tutorials/essentials/best-practices/filesize-reduction-gui/filesize-reduction-guidelines.md)を参照してください。 |
+| **ビットマップ圧縮品質** | Jpeg圧縮にのみ影響し、画質/ファイルサイズのバランスを決定します。 |
 
-## Filesizeの縮小
 
-[公開されているSubstance 3Dアセット(SBSAR)](../../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)に埋め込まれたビットマップのファイルサイズを最小化する方法に関する推奨事項については、[ベストプラクティス](../../best-practices/best-practices.md)の[ファイルサイズを縮小するガイドライン](../../best-practices/filesize-reduction-gui/filesize-reduction-guidelines.md)のページを参照してください。
+## PhotoshopファイルおよびIllustratorファイルのビットマップリソース
+
+<table style="border: 0;">
+<tr style="border: 0;">
+<td width="30%" style="border: 0;" valign="top">
+
+![psd-filetype-icon.png](bitmap-resource.resources/psd-filetype-icon.png){width="64"}
+![ai-filetype-icon.png](bitmap-resource.resources/ai-filetype-icon.png){width="64"}
+
+</td>
+<td width="70%" style="border: 0;" valign="top">
+
+Adobe Photoshop(`.psd`)およびAdobe Illustrator(`.ai`)のファイルをDesignerに読み込むことができます。 これらのファイルに含まれているレイヤーとアートボードが抽出され、ビットマップリソースに変換されます。
+
+詳しくは、専用ページを参照してください。
+* [Photoshopファイルの読み込み](../psd-resource/psd-resource.md)
+* [Illustratorファイルの読み込み](../ai-artboard-resource/ai-artboard-resource.md)
+
+</td>
+</tr>
+</table>

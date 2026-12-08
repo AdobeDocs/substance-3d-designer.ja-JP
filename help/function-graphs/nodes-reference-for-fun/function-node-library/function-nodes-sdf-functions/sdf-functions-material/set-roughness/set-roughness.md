@@ -1,24 +1,24 @@
 ---
 title: ラフネスを設定
 description: SDF シーンのマテリアルのラフネスを設定します。
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '84'
-ht-degree: 2%
+source-wordcount: '86'
+ht-degree: 4%
 ---
 
 # ラフネスを設定
 
-<table>
+<table style="border: 0">
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![ラフネスアイコンの設定](set-roughness.png "ラフネスの設定")
 
-<b>In:</b> 3D関数> マテリアル
+**In:** 3D関数> マテリアル
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## 説明
 
@@ -32,14 +32,14 @@ SDF シーンのマテリアルのラフネスを設定します。
 
 >[!INFO]
 > 
-> SDF 関数に関する概念やワークフローについて詳しくは、専用ページ（[SDF 関数の操作](../../working-with-sdf-functions.md)）を参照してください
+> SDF 関数に関する概念やワークフローについて詳しくは、専用ページ（[SDF 関数の操作](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)）を参照してください
 
 ## 入力
 
-|  |  |
+| 名前 | 説明 |
 | --- | --- |
-| <b>SDF シーン</b> *浮動小数* | 入力SDF シーン。 |
-| <b>ラフネス</b> *浮動小数* | 設定するラフネス値。 |
+| **SDF シーン** *浮動小数* | 入力SDF シーン。 |
+| **ラフネス** *浮動小数* | 設定するラフネス値。 |
 
 
 

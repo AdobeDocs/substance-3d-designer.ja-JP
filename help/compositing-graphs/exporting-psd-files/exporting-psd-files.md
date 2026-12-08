@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/jp/substance-3d-designer/substance-compositing-graphs/exporting-psd-files.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/exporting-psd-files.html"
+breadcrumb-title: ""
 description: Substance合成グラフをPSDファイルとして書き出し、Adobe Photoshopやその他の画像編集ワークフローで使用する方法について説明します。
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Exporting PSD files
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: PSD ファイルの書き出し
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 7e53313d3c368803a95ebb1f9eee712ae2a05817
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: fd0ab84ad4728e2c84c240df531fd6269e4c991e
 workflow-type: tm+mt
 source-wordcount: '471'
 ht-degree: 1%
-
 ---
-
 
 # PSD ファイルの書き出し
 
@@ -32,7 +30,7 @@ PSD書き出しダイアログは、1つの方法でのみ開くことができ�
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-![PSD エクスポーターユーザーインターフェイス](exporting-psd-files.resources/psd-dialog.png "PSD エクスポーターユーザーインターフェイス")
+![PSD エクスポーターユーザーインターフェイス](exporting-psd-files.resources/psd-dialog.png "PSD エクスポーターユーザーインターフェイス"){zoomable="yes"}
 
 </td>
 <td style="border: 0;" valign="top">

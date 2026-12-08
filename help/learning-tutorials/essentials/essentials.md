@@ -1,8 +1,7 @@
 ---
 title: 必須知識
 description: Designer/Learning Hub/エッセンシャルナレッジ
-hold: true
-source-git-commit: 3e030048b00779c5f22145a39924613d51747b83
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '121'
 ht-degree: 0%
@@ -42,7 +41,7 @@ Designerでの作業に関連する用語と定義の集まり。
 </td>
 <td style="border: 0;" valign="top">
 
-[![PBRガイド](essentials.resources/essentials-pbr-guide-card.png)](https://www.adobe.com/jp/learn/substance-3d-designer/web/the-pbr-guide-part-1)
+[![PBRガイド](essentials.resources/essentials-pbr-guide-card.png)](https://www.adobe.com/learn/substance-3d-designer/web/the-pbr-guide-part-1)
 
 Physically Based Rendering(PBR)の概要と、マテリアルをオーサリングする際にPBRの原則を適用する方法について理解します。
 
