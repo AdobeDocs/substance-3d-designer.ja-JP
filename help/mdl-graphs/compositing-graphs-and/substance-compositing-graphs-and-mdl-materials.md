@@ -50,7 +50,7 @@ Substance グラフの個々のテクスチャは、識別子に関係なく、S
 
 
 
-MDL グラフ&#x200B;*の[Substance 3Dファイル](../../before-you-start/overview/overview.md) (SBS)の*[ Substance グラフ](../../compositing-graphs/substance-compositing-graphs.md)インスタンス
+MDL グラフ&#x200B;*の[Substance 3Dファイル](../../before-you-start/overview/overview.md) (SBS)の*[&#x200B; Substance グラフ](../../compositing-graphs/substance-compositing-graphs.md)インスタンス
 
 +++
 

@@ -152,7 +152,7 @@ ht-degree: 0%
 
 +++ ライブラリから
 
-<b>ライブラリビュー</b>からグラフビューに縮小版をドラッグします。 このメソッドは、ノードインスタンス](../../compositing-graphs/nodes-reference-for-com/node-library/node-library.md)を含む[すべての種類のノードに対して機能します。
+<b>ライブラリビュー</b>からグラフビューに縮小版をドラッグします。 このメソッドは、ノードインスタンス[&#128279;](../../compositing-graphs/nodes-reference-for-com/node-library/node-library.md)を含むすべての種類のノードに対して機能します。
 
 ![ライブラリからノードを作成しています](the-graph-view.resources/node-creation-library.gif "ライブラリからノードを作成しています"){width="512px" zoomable="yes"}
 
@@ -279,7 +279,7 @@ ht-degree: 0%
 | **情報をクリップボードにコピー** | ノードの一意の識別子(UID)をクリップボードにコピーします。 |
 | **パラメーターの表示** | このノードの[ノードパラメーターの表示](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)ダイアログを表示します。 |
 | **作成** | このノードの入力および/または出力ごとに入力および/または出力ノードを作成します。<br><br>[グラフインスタンス](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md)ノードで使用可能です。 |
-| **参照を開く** | このノード](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md)によって参照されているグラフ [を別のグラフビュータブとして読み込みます。<br><br>[グラフインスタンス](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md)ノードで使用可能です。 |
+| **参照を開く** | このノード[&#128279;](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md)によって参照されているグラフ を別のグラフビュータブとして読み込みます。<br><br>[グラフインスタンス](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md)ノードで使用可能です。 |
 | **コンテキスト内の参照を開く** | 現在のグラフのコンテキストで、このグラフで参照されている[ノード](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md)を既存のグラフビュータブのブレッドクラムとして読み込みます。<br><br>[環境設定](../../interface/preferences-window/preferences-window.md)で「**コンテキスト内編集を有効にする**」がオンになっている場合は、[グラフインスタンス](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md)ノードで使用できます。 |
 | **選択範囲からグラフを作成** | 選択したノードを新しいグラフにコピーします。 |
 | **選択範囲をコピー** | 選択したノード、接続、およびパラメータ値をクリップボードにコピーします。 |
