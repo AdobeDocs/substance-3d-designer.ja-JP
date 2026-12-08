@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/resources/axf-appearance-exchange-format.html"
+helpx_url: "https://helpx.adobe.com/jp/substance-3d-designer/resources/axf-appearance-exchange-format.html"
 breadcrumb-title: ""
 description: Substance 3D DesignerでAxFアピアランス交換フォーマットのリソースを読み込んで使用する方法と、マテリアルの読み込み方法について説明します。
 helpx_creative_field: ""
@@ -142,7 +142,7 @@ AxF ファイルの読み込みワークフローは、次の2つの方法のい
 グラフテンプレートには、次の2種類があります。
 
 <b>AxFからメタリックラフネス</b>へ、および<b>AxFからSpecularへの光沢度</b>は、*変換*&#x200B;テンプレートであり、AxF マテリアルを標準のPBRモデルにマップできます。\
-その後、これらのシェーダをデフォルトの3D ビューシェーダと組み合わせて使用したり、Designer、[Sampler](https://www.adobe.com/products/substance3d-sampler.html)で作成された他のPBR マテリアルや、[3Dアセット](https://substance3d.adobe.com/assets/)ライブラリから取得した他のPBRアセットと組み合わせたりすることができます。
+その後、これらのシェーダをデフォルトの3D ビューシェーダと組み合わせて使用したり、Designer、[Sampler](https://www.adobe.com/jp/products/substance3d-sampler.html)で作成された他のPBR マテリアルや、[3Dアセット](https://substance3d.adobe.com/assets/)ライブラリから取得した他のPBRアセットと組み合わせたりすることができます。
 
 <b>AxFからAxF</b>は、*パススルー*&#x200B;のテンプレートです。このテンプレートを使用すると、AxF マテリアルを設定した状態で編集し、これらの変更内容を既存のAxF ファイルの新しいレイヤーとしてエクスポートできます。 詳しくは、以下のAxF ファイルの書き出しを参照してください。
 

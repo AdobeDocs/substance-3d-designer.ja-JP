@@ -20,7 +20,7 @@ ht-degree: 0%
 
 ![3D シーンの操作](working-with-3d-scenes.resources/workingWith3DScenes.png "3D シーンの操作"){zoomable="yes"}
 
-Designerでは、[3D シーン](../../essentials/glossary/glossary.md#0-9)を読み込んで、コンテキスト内のマテリアルで作業できます。 3D シーンでサポートされているファイル形式の一覧は、[こちら](https://experienceleague.adobe.com/en/docs/substance-3d/general-knowledge/ecosystem/import-and-export-formats)から確認できます。
+Designerでは、[3D シーン](../../essentials/glossary/glossary.md#0-9)を読み込んで、コンテキスト内のマテリアルで作業できます。 3D シーンでサポートされているファイル形式の一覧は、[こちら](https://experienceleague.adobe.com/ja/docs/substance-3d/general-knowledge/ecosystem/import-and-export-formats)から確認できます。
 
 コンテキストで作業するには、シーンの[マテリアル](../../essentials/glossary/glossary.md#m)の1つを[上書き](overriding-scene-materials/overriding-scene-materials.md)して、Designerで作成されたマテリアルに置き換える必要があります。\
 最初から、Designerで利用できる任意のSubstanceグラフテンプレートを使用するか、または3D シーンのマテリアルから[値とテクスチャを抽出](extracting-materials/extracting-materials.md)して、ゼロから作成することができます。

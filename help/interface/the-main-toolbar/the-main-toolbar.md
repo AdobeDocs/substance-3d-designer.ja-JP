@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/the-main-toolbar.html"
+helpx_url: "https://helpx.adobe.com/jp/substance-3d-designer/interface/the-main-toolbar.html"
 breadcrumb-title: ""
 description: Substance 3D Designerのメインツールバーについて説明します。このメインツールバーから、一般的なワークフローのツールやコマンドにアクセスできます。
 helpx_creative_field: ""
@@ -112,8 +112,8 @@ ht-degree: 3%
 | **サインイン/サインアウト** \* | Adobeアカウントにログイン/ログアウトできます。 |
 | **ホーム画面** | [ホーム画面](../../interface/home-screen/home-screen.md)ダイアログを表示します。 |
 | **新機能** | Designerの最新リリースに追加された機能がハイライトされた画面が表示されます |
-| **ようこそ画面** \* | Designerの目的と[Substance 3Dエコシステム](https://helpx.adobe.com/substance-3d.html)での役割を案内する画面が表示されます |
+| **ようこそ画面** \* | Designerの目的と[Substance 3Dエコシステム](https://helpx.adobe.com/jp/substance-3d.html)での役割を案内する画面が表示されます |
 | **パートナー** | Designerのアドビパートナーが提供するサードパーティ統合に関する免責事項および通知にアクセスできます。 |
 | **Substance 3D Designerについて** | バージョン番号など、アプリケーションとそのコンポーネントに関する情報が表示されます。 |
 
-\*：これらのオプションは、[Adobe Creative Cloudデスクトップ](https://creativecloud.adobe.com/en/apps/download/creative-cloud)からインストールされたバージョンのDesignerでのみ使用できます。この場合、[Substance 3Dサブスクリプション](https://www.adobe.com/creativecloud/plans.html?amp%3Bplan=individual#filter=3dar)が必要です。
+\*：これらのオプションは、[Adobe Creative Cloudデスクトップ](https://creativecloud.adobe.com/en/apps/download/creative-cloud)からインストールされたバージョンのDesignerでのみ使用できます。この場合、[Substance 3Dサブスクリプション](https://www.adobe.com/jp/creativecloud/plans.html?amp%3Bplan=individual#filter=3dar)が必要です。

@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/the-graph-view/node-alignment-tools.html"
+helpx_url: "https://helpx.adobe.com/jp/substance-3d-designer/interface/the-graph-view/node-alignment-tools.html"
 breadcrumb-title: ""
 description: よりクリーンで読みやすいグラフを作成するには、ノードアラインメントツールを使用して、グラフビュー内のノードを整理し、位置合わせします。
 helpx_creative_field: ""

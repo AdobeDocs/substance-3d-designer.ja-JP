@@ -88,7 +88,7 @@ ht-degree: 0%
 - [X]公開したり、ToCに含めたりすることなく、ページをライブテストする方法を理解します。
   - ページ： `hold: true`を前付に追加
   - ToC: ToC項目に`{hide-from-toc}`タグを追加します
-- [X]サンプルの一覧のフィルタリングオプションを表示：マイクロサイト？ （[例](https://experienceleague.adobe.com/en/tools/campaign-error-codes)）
+- [X]サンプルの一覧のフィルタリングオプションを表示：マイクロサイト？ （[例](https://experienceleague.adobe.com/ja/tools/campaign-error-codes)）
   - アプリ内ライブラリの有無を確認する
 - [ ]サンプル項目の作成を自動化
   - [ ]ファイル(JSON、YAML、...)からのインジェストメタデータ —> SBS情報を使用（グラフ属性とメタデータが存在する場合はそれを使用）

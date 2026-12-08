@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/exporting-bitmaps.html"
+helpx_url: "https://helpx.adobe.com/jp/substance-3d-designer/substance-compositing-graphs/exporting-bitmaps.html"
 breadcrumb-title: ""
 description: Substance合成グラフからテクスチャとビットマップを書き出し、外部のアプリケーションやワークフローで使用する方法について説明します。
 helpx_creative_field: ""
