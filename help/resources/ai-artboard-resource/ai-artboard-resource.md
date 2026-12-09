@@ -20,7 +20,7 @@ ht-degree: 0%
 
 Designerでは、Adobe Illustratorファイル(`.ai`)のアートボードを[ビットマップリソース](../../resources/bitmap-resource/bitmap-resource.md)に抽出できます。
 
-[アートボード](https://helpx.adobe.com/illustrator/desktop/create-manage-artboards/add-edit-artboards/introduction-to-artboards.html)は、Illustratorファイル内の個々のカンバスです。 各アートボードは、個別のビットマップリソースに抽出されます。
+[アートボード](https://helpx.adobe.com/jp/illustrator/desktop/create-manage-artboards/add-edit-artboards/introduction-to-artboards.html)は、Illustratorファイル内の個々のカンバスです。 各アートボードは、個別のビットマップリソースに抽出されます。
 
 </td>
 </tr>
