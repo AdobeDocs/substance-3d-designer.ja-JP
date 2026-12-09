@@ -1,10 +1,9 @@
 ---
-hold: true
 title: Photoshopファイルの読み込み
 description: Designer/リソース/Photoshopファイルの読み込み
-source-git-commit: 2b17a030b82d3a96f02aa4c0c1bef76c6526df65
+source-git-commit: 9df21860b983579a237f73a2de3cf3cec43f02e5
 workflow-type: tm+mt
-source-wordcount: '641'
+source-wordcount: '640'
 ht-degree: 0%
 ---
 
@@ -14,14 +13,14 @@ ht-degree: 0%
 <tr style="border: 0;">
 <td width="15%" style="border: 0;" valign="top">
 
-<img src="psd-resource.resources/psd-filetype-icon.png" alt="Adobe Illustratorファイルアイコン">
+![Photoshopファイルアイコン](psd-resource.resources/psd-filetype-icon.png){width="128"}
 
 </td>
 <td width="85%" style="border: 0;" valign="top">
 
 Designerでは、Adobe Photoshopファイル(`.psd`)のカンバスとレイヤーを[ビットマップリソース](../../resources/bitmap-resource/bitmap-resource.md)に抽出できます。
 
-[レイヤー](https://helpx.adobe.com/jp/photoshop/desktop/create-manage-layers/get-started-layers/layers-overview.html)は、Photoshopファイル内のアートワークの個々のコンポーネントです。 各レイヤーは、個別のビットマップリソースに抽出されます。
+[レイヤー](https://helpx.adobe.com/photoshop/desktop/create-manage-layers/get-started-layers/layers-overview.html)は、Photoshopファイル内のアートワークの個々のコンポーネントです。 各レイヤーは、個別のビットマップリソースに抽出されます。
 
 </td>
 </tr>

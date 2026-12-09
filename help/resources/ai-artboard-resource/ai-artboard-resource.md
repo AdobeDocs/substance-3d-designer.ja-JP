@@ -1,10 +1,9 @@
 ---
-hold: true
 title: Illustratorファイルの読み込み
 description: Designer/リソース/Illustratorファイルの読み込み
-source-git-commit: 2b17a030b82d3a96f02aa4c0c1bef76c6526df65
+source-git-commit: 9df21860b983579a237f73a2de3cf3cec43f02e5
 workflow-type: tm+mt
-source-wordcount: '604'
+source-wordcount: '603'
 ht-degree: 0%
 ---
 
@@ -14,14 +13,14 @@ ht-degree: 0%
 <tr style="border: 0;">
 <td width="15%" style="border: 0;" valign="top">
 
-<img src="ai-artboard-resource.resources/ai-filetype-icon.png" alt="Adobe Illustratorファイルアイコン">
+![Illustratorファイルアイコン](ai-artboard-resource.resources/ai-filetype-icon.png){width="128"}
 
 </td>
 <td width="85%" style="border: 0;" valign="top">
 
 Designerでは、Adobe Illustratorファイル(`.ai`)のアートボードを[ビットマップリソース](../../resources/bitmap-resource/bitmap-resource.md)に抽出できます。
 
-[アートボード](https://helpx.adobe.com/jp/illustrator/desktop/create-manage-artboards/add-edit-artboards/introduction-to-artboards.html)は、Illustratorファイル内の個々のカンバスです。 各アートボードは、個別のビットマップリソースに抽出されます。
+[アートボード](https://helpx.adobe.com/illustrator/desktop/create-manage-artboards/add-edit-artboards/introduction-to-artboards.html)は、Illustratorファイル内の個々のカンバスです。 各アートボードは、個別のビットマップリソースに抽出されます。
 
 </td>
 </tr>
