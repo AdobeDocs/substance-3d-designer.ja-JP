@@ -88,13 +88,13 @@ FX-Mapは、画像やパターン入力を繰り返し複製したり再分割�
 ## サンプルプロジェクト
 
 <table style="border: 0">
-{{sample-fx-maps-グリッド}}
-{{sample-fx-maps-ノイズ}}
+{{sample-fx-maps-grid}}
+{{sample-fx-maps-noise}}
 </table>
 
 ## サンプルプロジェクト
 
 <table style="border: 0">
-{{sample-fx-maps-グリッド}}
-{{sample-fx-maps-ノイズ}}
+{{sample-fx-maps-grid}}
+{{sample-fx-maps-noise}}
 </table>
