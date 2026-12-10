@@ -10,7 +10,7 @@ helpx_tags: ""
 title: AxF（Appearance eXchange Format）
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c460f605a97021efd2143941c28a977e12452299
+source-git-commit: 4ca3aaa4c93c8923641a521ebb09d596e59a7b7c
 workflow-type: tm+mt
 source-wordcount: '2140'
 ht-degree: 0%
@@ -25,7 +25,7 @@ ht-degree: 0%
 [![AxF ファイルアイコン](axf-appearance-exchange-format.resources/axf-file-icon.png)](https://www.xrite.com/axf)
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="75.00%" style="border: 0;" valign="top">
 
 Substance 3D Designerでは、[X-RiteのアピアランスeXchange形式がサポートされています。](https://www.xrite.com/axf) 書式の作成者は、この書式を次のように記述します。
 
@@ -37,12 +37,12 @@ AxF ファイルは、デジタルデザインワークフロー全体を通じ�
 
 簡単に言えば、AxF ファイルはX-RiteのTAC7スキャナーハードウェアによって抽出された多くのテクスチャと、マテリアルの付加的なプロパティを記述するメタデータをホストします。 つまり、AxFは単なるテクスチャ・データではなく、シェーディング・プロパティも保持します。
 
-AxF ファイルはパッケージ[resource](../../resources/resources.md)としてインポートされていません&#x200B;*1&rbrace;。*&#x200B;代わりに、[インポートプロセス](#import)では、AxF ファイルからテクスチャとメタデータを抽出し、それらを使用して[専用のテンプレート](#graph-templates)から作成されたグラフを準備します。
+AxF ファイルはパッケージ[resource](../../resources/resources.md)としてインポートされていません&#x200B;*1&rbrace;。*&#x200B;代わりに、[インポートプロセス](#importing-axf-files)では、AxF ファイルからテクスチャとメタデータを抽出し、それらを使用して[専用のテンプレート](#graph-templates)から作成されたグラフを準備します。
 
 使用可能なテンプレートは、次の2つのAxFワークフロー向けです。
 
 * AxF ファイル内のSVBRDF マテリアルを<b>PBR マテリアルに</b>変換しています。
-* SVBRDF マテリアルを所定の位置で<b>編集</b>し、新しいレイヤーとして既存のAxF ファイルに[書き出し](#export)します。
+* SVBRDF マテリアルを所定の位置で<b>編集</b>し、新しいレイヤーとして既存のAxF ファイルに[書き出し](#exporting-axf-files)します。
 
 >[!NOTE]
 >
@@ -68,42 +68,42 @@ AxF ファイルの読み込みワークフローは、次の2つの方法のい
 
 +++エクスプローラー
 
-[エクスプローラー](../../interface/the-explorer-window/the-explorer-window.md)でパッケージの[RMB]をクリックし、パッケージのコンテキストメニューの<b>インポート/AxF</b>に移動します。
+[エクスプローラー](../../interface/the-explorer-window/the-explorer-window.md)のパッケージで[人民元]をクリックし、パッケージのコンテキストメニューの<b>インポート/AxF</b>に移動します。
 
-![AxF:エクスプローラーからのインポートを開始](axf-appearance-exchange-format.resources/axf_explorer.png "AxF:エクスプローラーからのインポートを開始"){width="600px"}
+![AxF: エクスプローラーからのインポートを開始します](axf-appearance-exchange-format.resources/axf_explorer.png "AxF: エクスプローラーからのインポートを開始します"){width="600px"}
 
 +++
 
 ### 読み込みダイアログ
 
-<b>AxFインポート</b>ダイアログでは、選択したAxFファイルから読み込まれたデータを確認し、意図した編集または変換を実行するために必要なグラフテンプレートを設定できます。
+<b>AxFインポート</b>ダイアログでは、選択したAxF ファイルから読み込まれたデータを確認し、意図した編集や変換を行うために必要なグラフテンプレートを設定できます。
 
 4つのセクションで構成されています。
 
-<b>ヘッダー</b>には、AxFファイルで検出されたマテリアルの名前とその表現（現在、常にSVBRDF）が表示されます。 ファイルに埋め込まれたプレビューサムネイルも表示されます。
+<b>ヘッダー</b>には、AxF ファイルで検出されたマテリアルの名前とその表現（現在は常にSVBRDF）が表示されます。 ファイルに埋め込まれたプレビューサムネイルも表示されます。
 
-「<b>テンプレート</b>」セクションでは、[Substanceグラフ](../../compositing-graphs/substance-compositing-graphs.md)テンプレートを設定して、素材の作業を開始できます。 これらのテンプレートの詳細と設定については、以下の[グラフテンプレート](#graph-templates)のセクションを参照してください。
+「<b>テンプレート</b>」セクションでは、[グラフ](../../compositing-graphs/substance-compositing-graphs.md)テンプレートを設定して、マテリアルの操作を開始できます。 テンプレートと設定の詳細については、以下の[グラフテンプレート](#graph-templates)のセクションを参照してください。
 
-<b>テクスチャ</b>は、検出されたマテリアルに含まれるAxFファイルから抽出されたすべてのテクスチャを一覧表示します。 各テクスチャの名前、ネイティブ解像度、データフォーマット、物理サイズが表示されます。
+<b>テクスチャ</b>は、検出されたマテリアルに関係するAxF ファイルから抽出されたすべてのテクスチャを一覧表示します。 各テクスチャの名前、ネイティブ解像度、データ・フォーマット、物理サイズが表示されます。
 
-<b>メタデータ</b>と<b>プロパティ</b>には、AxFファイルのマテリアルから抽出されたデータが一覧表示されます。 これらは、一部のSubstanceグラフテンプレートのプロパティの構成方法に影響を与えます（以下の[グラフテンプレート](#graph-templates)セクションを参照）。
+<b>メタデータ</b>と<b>プロパティ</b>には、AxF ファイルのマテリアルから抽出されたデータが一覧表示されます。 これらは、一部のグラフテンプレートのプロパティが構成される方法に影響を与えます（以下の[グラフテンプレート](#graph-templates)のセクションを参照）。
 
 ![AxF:ダイアログのインポート](axf-appearance-exchange-format.resources/axf_import.png "AxF:ダイアログのインポート")
 
 ### 結果
 
-[<b>OK</b>]ボタンをクリックすると、[エクスプローラー](../../interface/the-explorer-window/the-explorer-window.md)にパッケージが作成されます。 このパッケージには、次のリソースが含まれています。
+「<b>OK</b>」ボタンをクリックすると、[エクスプローラー](../../interface/the-explorer-window/the-explorer-window.md)にパッケージが作成されます。 このパッケージには、次のリソースが含まれています。
 
 <table>
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-<b>Resources</b>フォルダーは、AxFファイルからインポートされたマテリアルごとに&#x200B;*サブフォルダー*&#x200B;をホストします。
+<b>Resources</b>フォルダーは、AxF ファイルからインポートされた各マテリアルの&#x200B;*サブフォルダー*&#x200B;をホストします。
 
-各サブフォルダーには、そのマテリアルのAxFファイルから抽出された&#x200B;*テクスチャ*&#x200B;を含む別のサブフォルダーが含まれています。 この最後のサブフォルダーの名前は、テクスチャによって使用されるマテリアル&#x200B;*表現*&#x200B;にちなんで付けられています（現在は<b>SVBRDF</b>のみ）。
+各サブフォルダーには、そのフォルダーのAxF ファイルーから抽出された&#x200B;*テクスチャ*&#x200B;を含む別のサブマテリアルーが含まれています。 この最後のサブフォルダーの名前は、テクスチャによって使用されるマテリアル *表現*&#x200B;にちなんで付けられています（現在は<b>SVBRDF</b>のみ）。
 
 インポートダイアログの<b>テンプレート</b>セクションで設定された各テンプレートのグラフです。\
-[Substanceグラフ](../../compositing-graphs/substance-compositing-graphs.md)の場合、AxFファイルから抽出されたテクスチャとデータ、および選択したテンプレート設定で事前に構成されます（以下のグラフテンプレートセクションを参照）。
+[グラフ](../../compositing-graphs/substance-compositing-graphs.md)の場合、AxF ファイルから抽出されたテクスチャとデータ、および選択したテンプレート設定で事前に構成されます（以下の「グラフテンプレート」セクションを参照）。
 
 </td>
 <td style="border: 0;" valign="top">
@@ -120,7 +120,7 @@ AxF ファイルの読み込みワークフローは、次の2つの方法のい
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-[Substanceグラフ](../../compositing-graphs/substance-compositing-graphs.md)には、AxFワークフロー専用のグラフテンプレートがあります。
+[Substance グラフ](../../compositing-graphs/substance-compositing-graphs.md)のAxFワークフロー専用のグラフテンプレートがあります。
 
 「<b>テンプレートを追加</b>」ボタンをクリックし、ドロップダウンメニューで目的のグラフの種類を選択します。
 
@@ -133,23 +133,23 @@ AxF ファイルの読み込みワークフローは、次の2つの方法のい
 </tr>
 </table>
 
-### Substanceグラフテンプレート
+### グラフテンプレート
 
 <table>
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-Substanceグラフテンプレートには、次の2種類があります。
+グラフテンプレートには、次の2種類があります。
 
-<b>AxFからメタリックへの粗さ</b>および<b>AxFからSpecularへの光沢</b>は、*変換*&#x200B;テンプレートであり、AxFマテリアルを標準のPBRモデルにマップできます。\
-これらのマテリアルは、デフォルトの3Dビューシェーダーで使用したり、Designerの[Sampler](https://www.adobe.com/jp/products/substance3d-sampler.html)で作成された他のPBRマテリアルや、[3Dアセット](https://substance3d.adobe.com/assets/)ライブラリから取得した他のPBRマテリアルと組み合わせたりできます。
+<b>AxFからメタリックラフネス</b>へ、および<b>AxFからSpecularへの光沢度</b>は、*変換*&#x200B;テンプレートであり、AxF マテリアルを標準のPBRモデルにマップできます。\
+その後、これらのシェーダをデフォルトの3D ビューシェーダと組み合わせて使用したり、Designer、[Sampler](https://www.adobe.com/jp/products/substance3d-sampler.html)で作成された他のPBR マテリアルや、[3Dアセット](https://substance3d.adobe.com/assets/)ライブラリから取得した他のPBRアセットと組み合わせたりすることができます。
 
-<b>AxFからAxF</b>は、*パススルー*&#x200B;のテンプレートです。このテンプレートを使用すると、AxFマテリアルを所定の位置で編集し、これらの変更を既存のAxFファイル内の新しいレイヤーとしてエクスポートできます。 詳しくは、以下のAxFファイルのエクスポートを参照してください。
+<b>AxFからAxF</b>は、*パススルー*&#x200B;のテンプレートです。このテンプレートを使用すると、AxF マテリアルを設定した状態で編集し、これらの変更内容を既存のAxF ファイルの新しいレイヤーとしてエクスポートできます。 詳しくは、以下のAxF ファイルの書き出しを参照してください。
 
 </td>
 <td style="border: 0;" valign="top">
 
-![AxF: Substanceグラフテンプレート](axf-appearance-exchange-format.resources/axf-templates.png "AxF: Substanceグラフテンプレート")
+![AxF: Substance グラフテンプレート](axf-appearance-exchange-format.resources/axf-templates.png "AxF: Substance グラフテンプレート")
 
 </td>
 </tr>
@@ -159,70 +159,70 @@ Substanceグラフテンプレートには、次の2種類があります。
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-<b>テンプレート</b>の一覧に追加されたすべてのSubstanceグラフテンプレートに対して、次の操作が実行されます。
+<b>テンプレート</b>リストに追加されたすべてのグラフテンプレートに対して、次の操作が実行されます。
 
 AxF ファイルから抽出されたテクスチャの&#x200B;*識別子*&#x200B;に&#x200B;*usage*&#x200B;が一致する[Input](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/input-color/input-color.md)ノードの場合、そのノードは、その入力ノードを参照している[ビットマップ](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md) テクスチャに置き換えられます。
 
-グラフの<b>Resolution</b>プロパティ（つまり出力サイズ）は、抽出された&#x200B;*最大*&#x200B;テクスチャの解像度以上の2の累乗に自動的に設定されます。
+グラフの<b>Resolution</b>プロパティ（つまり、出力サイズ）は、抽出された&#x200B;*最大*&#x200B;テクスチャの解像度以上の2の累乗に自動的に設定されます。
 
-[Bitmap](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md)ノード&#39; <b>Resolution</b>プロパティ（つまり、出力サイズ）は、前の操作が適用された後、グラフと一致するように自動的に設定されます。
+[Bitmap](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md) nodes&#39; <b>Resolution</b>プロパティ（つまり、出力サイズ）は、前の処理が適用された後、グラフと一致するように自動的に設定されます。
 
-グラフの<b>物理サイズ</b>プロパティは、*最初*&#x200B;に抽出されたテクスチャの物理サイズに設定されています。
+グラフの<b>物理サイズ</b>プロパティは、抽出された&#x200B;*最初*&#x200B;のテクスチャの物理サイズに設定されています。
 
-グラフのパラメーターの&#x200B;*既定値*&#x200B;は、AxFファイル内のデータと一致するように設定されています。
+AxF ファイルのパラメーターの&#x200B;*既定値*&#x200B;は、グラフ内のデータと一致するように設定されています。
 
-AxFファイルのマテリアルから抽出された&#x200B;*メタデータ*&#x200B;は、グラフの<b>説明</b>プロパティにコピーされます。
+AxF ファイルのマテリアルから抽出された&#x200B;*メタデータ*&#x200B;は、グラフの<b>Description</b>プロパティにコピーされます。
 
 >[!IMPORTANT]
 >
-> グラフのパラメータのデフォルト値は、この初期設定後は変更しないでください。
+> この初期設定後は、グラフのパラメーターのデフォルト値を変更しないでください。
 > 
-> テクスチャの値を正しく解釈するために必要なシェーディングプロパティを指定します。
+> これらのプロパティは、テクスチャ内の値を正しく解釈するために必要なシェーディングプロパティを指定します。
 > 
-> そのため、これらの設定を変更すると、[3Dビュー](../../interface/3d-view/3d-view.md)でマテリアルを表示するときに正しくレンダリングされません。
+> そのため、これらの設定を変更すると、[3D ビュー](../../interface/3d-view/3d-view.md)でマテリアルを視覚化するときに正しくレンダリングされません。
 
 </td>
 <td style="border: 0;" valign="top">
 
-![AxF: Substanceグラフパラメーター](axf-appearance-exchange-format.resources/axf_graph-props.png "AxF: Substanceグラフパラメーター")
+![AxF: グラフパラメーター](axf-appearance-exchange-format.resources/axf_graph-props.png "AxF: Substanceグラフパラメーター")
 
 </td>
 </tr>
 </table>
 
-## AxFファイルのエクスポート
+## AxF ファイルの書き出し
 
-既存のAxFファイルは、Designerから適切な場所で編集できます。[Substanceグラフ](../../compositing-graphs/substance-compositing-graphs.md)の[出力](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md)を使用して、そのリソースが更新されます。
+既存のAxF ファイルはDesignerから同じ場所で編集できます。[Substanceグラフ](../../compositing-graphs/substance-compositing-graphs.md)の[出力](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md)を使用して、リソースが更新されます。
 
-グラフ出力をAxFファイルに書き出す機能を使用すると、Designerの一般的なAxFワークフローは次のようになります。
+グラフ出力をAxF ファイルに書き出す機能により、Designerの一般的なAxFワークフローは次のようになります。
 
-1. AxFファイルのインポート
-1. [AxFからAxF]Substanceグラフテンプレートを使用する
-1. Substanceグラフで使用可能なフィーチャとノードを使用して、抽出されたテクスチャを編集します
-1. グラフ出力を同じAxFファイルにエクスポートします
+1. 読み込みAxF ファイル
+1. &#39;AxF to AxF&#39; グラフテンプレートを使用します
+1. 抽出されたテクスチャは、Substanceグラフで使用可能なフィーチャとノードを使用して編集します
+1. グラフ出力を同じAxF ファイルーに書き出す
 
-グラフの<b>物理サイズ</b>プロパティを使用して、編集したAxFファイルの更新されたテクスチャの<b>物理サイズ</b>属性を設定します。
+グラフの<b>物理サイズ</b>プロパティを使用して、編集されたAxF ファイルの更新されたテクスチャの<b>物理サイズ</b>属性を設定します。
 
 >[!NOTE]
 >
-> ファイル内のリソースへの変更は、*新しいレイヤー*&#x200B;として追加されます。 つまり、Designerから同じAxFファイルに書き出すたびに、そのファイルのサイズが大きくなります。
+> ファイル内のリソースへの変更は、*新しいレイヤー*&#x200B;として追加されます。 つまり、Designerから同じAxF ファイルに書き出すたびに、そのファイルのサイズが大きくなります。
 
 ![AxFのエクスポート](axf-appearance-exchange-format.resources/exportaxf.gif)
 
 <table>
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="40.00%" style="border: 0;" valign="top">
 
 ### 書き出しダイアログ
 
 <b>AxF</b>書き出しダイアログは、<b>出力の書き出し</b>ダイアログで専用タブとして使用できます。
 
-[グラフビュー](../../interface/the-graph-view/the-graph-view.md)ツールバーで、![](axf-appearance-exchange-format.resources/tools.jpg) <b>ツール</b>メニューを開き、[<b>出力のエクスポート…</b>]オプションを選択してダイアログを表示し、[<b>AxF</b>]タブを選択します。
+[グラフビュー](../../interface/the-graph-view/the-graph-view.md)ツールバーで、![](axf-appearance-exchange-format.resources/tools.jpg) <b>ツール</b>メニューを開き、[<b>出力のエクスポート…</b>]オプションをクリックしてダイアログボックスを表示し、[<b>AxF</b>]タブをクリックします。
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="60.00%" style="border: 0;" valign="top">
 
-![AxF:グラフビューのツールバーの[エクスポート]オプション](axf-appearance-exchange-format.resources/axf_graph-export.png "AxF:グラフビューのツールバーの[エクスポート]オプション")
+![AxF: グラフビューツールバーの[エクスポート]オプション](axf-appearance-exchange-format.resources/axf_graph-export.png "AxF: グラフビューツールバーの[エクスポート]オプション"){zoomable="yes"}
 
 </td>
 </tr>
@@ -230,19 +230,19 @@ AxFファイルのマテリアルから抽出された&#x200B;*メタデータ*&
 
 このダイアログには、次の3つの主要なセクションがあります。
 
-<b>ファイル</b>入力フィールドでは、編集する必要があるターゲットAxFファイルを選択できます。 このファイルが読み込まれ、チェックされます。有効な場合は、そのデータを使用して以下の「AxFリソース」列にデータが入力されます。
+<b>ファイル</b>入力フィールドでは、編集する対象AxF ファイルを選択できます。 このファイルが読み込まれ、チェックされます。有効な場合は、そのデータを使用して以下の「AxFリソース」列にデータが入力されます。
 
-<b>マップされた出力</b>は、出力列のグラフ出力を一覧表示し、それらの&#x200B;*使用方法*&#x200B;を、同じ&#x200B;*識別子*&#x200B;を共有する対象ファイル内のAxFリソースと一致させます。 検出された問題は、警告（黄色）またはエラー（参照番号）として「Notes」列に表示されます。
+<b>マップされた出力</b>は、出力列のグラフ出力を一覧表示し、それらの&#x200B;*使用方法*&#x200B;と、同じ&#x200B;*識別子*&#x200B;を共有する対象ファイル内のAxFリソースを一致させます。 検出された問題は、警告（黄色）またはエラー（参照番号）として「Notes」列に表示されます。
 
-<b>マップされていない出力</b>は、マップできなかったグラフ出力とターゲットファイル内のAxFリソースを一覧表示します。 これらの出力は無視され、これらのAxFリソースは変更されません。
+<b>マップされていない出力</b>は、マップできなかった対象ファイル内のグラフ出力とAxFリソースを一覧表示します。 これらの出力は無視され、これらのAxFリソースは変更されません。
 
 >[!NOTE]
 >
-> グラフ出力をこのダイアログに一覧表示するには、グラフ出力の<b>Group</b>プロパティを&#39;AxF&#39;に設定する必要があります。
+> このダイアログにグラフ出力を一覧表示するには、その<b>Group</b>プロパティを&#39;AxF&#39;に設定する必要があります。
 
 ![AxF：書き出しダイアログ](axf-appearance-exchange-format.resources/axf_export.png "AxF：書き出しダイアログ")
 
-<b>書き出しの開始</b>をクリックして、マップされた出力の変更を含む新しいレイヤーでターゲットAxFファイルを編集します。
+<b>書き出し開始</b>をクリックして、マップされた出力の変更内容を含む新しいレイヤーでターゲットAxF ファイルを編集します。
 
 結果は、ダイアログのステータスバーのプログレスバーの横にメッセージとして表示されます。
 
@@ -274,7 +274,7 @@ AxFファイルのマテリアルから抽出された&#x200B;*メタデータ*&
 
 ## 3D ビュー内のAxF ファイルの表示
 
-[3D ビュー](../../interface/3d-view/3d-view.md)のAxF SVBRDFマテリアルをレンダリングする方式は、[インポート設定](#import)によって異なります。
+[3D ビュー](../../interface/3d-view/3d-view.md)のAxF SVBRDFマテリアルをレンダリングする方式は、[インポート設定](#importing-axf-files)によって異なります。
 
 +++PBRに変換
 

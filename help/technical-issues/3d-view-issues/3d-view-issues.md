@@ -10,9 +10,9 @@ helpx_tags: ""
 title: 3D ビュー問題
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 8c00de634e31b4f71866b51f65904f33d032fe70
 workflow-type: tm+mt
-source-wordcount: '1723'
+source-wordcount: '1727'
 ht-degree: 0%
 ---
 
@@ -41,13 +41,13 @@ Substance 3D Designerは、システムの&#x200B;*discrete* GPU (<b>dGPU</b>)�
 
 >[!WARNING]
 >
-> 統合GPU (iGPU)は&#x200B;*サポートされていません*。 詳しくは、[必要システム構成](../../getting-started/system-requirements/system-requirements.md)ページをご覧ください。
+> 統合GPU (iGPU)は&#x200B;*サポートされていません*。 詳しくは、[必要システム構成](../../before-you-start/system-requirements/system-requirements.md)ページをご覧ください。
 
 ## 低パフォーマンス：高ポリゴンメッシュでのディスプレイスメント
 
 ![（エラー）](3d-view-issues.resources/error.svg) **問題**
 
-新しい3Dレンダラー（ラスタライザーとGPU パストレーサー）を使用すると、高ポリゴンメッシュでディスプレイスメントを使用するときに、3Dビューのパフォーマンスが低下することがあります。
+新しい3Dレンダラー（ラスタライザーとGPUパストレーサー）を使用すると、高ポリゴンメッシュでディスプレイスメントを使用するときに3Dビューのパフォーマンスが低下することがあります。
 
 ![（ティック）](3d-view-issues.resources/check.svg) **推奨される手順**
 
@@ -102,7 +102,7 @@ Substance 3D Designerは、システムの&#x200B;*discrete* GPU (<b>dGPU</b>)�
 
 Designer [15.0.0](../../release-notes/version-15-0/version-15-0.md)では、最新のテクノロジーを使用しているため古いGPUではサポートされていない新しい社内の[3Dレンダラー](../../interface/3d-view/3d-renderers/3d-renderers.md)を導入しました。
 
-サポートされているGPUには、Designerの[必要システム構成](../../getting-started/system-requirements/system-requirements.md)に従って、NVIDIA RTX 20シリーズ(Turing)以降が含まれています。
+サポートされているGPUには、Designerの[必要システム構成](../../before-you-start/system-requirements/system-requirements.md)に従って、NVIDIA RTX 20シリーズ(Turing)以降が含まれています。
 
 プロジェクト設定の[新しいオプション](../../interface/preferences-window/project-settings/project-settings.md)を使用すると、既定でOpenGLレンダラーを引き続き使用できます。
 
@@ -132,7 +132,7 @@ Designer [15.0.0](../../release-notes/version-15-0/version-15-0.md)では、最�
 
 Designer [15.0.0](../../release-notes/version-15-0/version-15-0.md)では、最新のテクノロジーを使用しているため古いGPUではサポートされていない新しい社内の[3Dレンダラー](../../interface/3d-view/3d-renderers/3d-renderers.md)を導入しました。
 
-サポートされているGPUには、Designerの[必要システム構成](../../getting-started/system-requirements/system-requirements.md)に従って、NVIDIA RTX 20シリーズ(Turing)以降が含まれています。
+サポートされているGPUには、Designerの[必要システム構成](../../before-you-start/system-requirements/system-requirements.md)に従って、NVIDIA RTX 20シリーズ(Turing)以降が含まれています。
 
 [プロジェクトの設定](../../interface/preferences-window/project-settings/project-settings.md)で[既定のレンダラー]オプションが[既定（定義済みのレンダラー）]に設定されている場合、既定の設定では、3D ビューはOpenGLレンダラーに自動的にフォールバックされます。
 
@@ -213,13 +213,13 @@ Designerをバージョン15.0.0にアップグレードした後、以前のマ
 
 ![（ティック）](3d-view-issues.resources/check.svg) **推奨される手順**
 
-新しいレンダラー（ラスタライザーとGPU パストレーサー）を使用する場合、「テセレーション率」はこれらのレンダラーのプロパティにあります。 3D ビューで、<b>レンダラー/設定の編集</b>に移動します。 プロパティは、プロパティドックに表示されます。
+新しいレンダラー（ラスタライザーおよびGPUパストレーサー）を使用する場合、「テセレーション率」がこれらのレンダラーのプロパティにあります。 3D ビューで、<b>レンダラー/設定の編集</b>に移動します。 プロパティは、プロパティドックに表示されます。
 
 >[!NOTE]
 >
 > テセレーションの範囲は、レンダラーによって異なります。
 > 
-> * ラスタライザ/GPU パストレーサー:シーン全体にグローバルに適用される一意の値です。
+> * ラスタライザ/GPUパストレーサ：シーン全体にグローバルに適用される一意の値です。
 > * OpenGL:マテリアルごとに1つの値です。
 > * Iray:メッシュごとに1つの値。
 
@@ -231,7 +231,7 @@ Designerをバージョン15.0.0にアップグレードした後、以前のマ
 
 たとえば、スケール2とバイアス–1は、x値を`[0, 1]`から`[-1, 1]`に強制的に適用します： `x * 2 - 1`。
 
-Designerでは、3D メッシュで指定されていない限り、標準尺度とバイアスは適用されません。 その情報が不足している場合、[マテリアルのいずれかを上書き](../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md)すると、コンソールで警告が発生します：
+Designerでは、3D メッシュで指定されていない限り、標準尺度とバイアスは適用されません。 その情報が不足している場合、[マテリアルのいずれかを上書き](../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md)すると、コンソールで警告が発生します：
 
 ```
 [SceneGraph]No 'scale' or 'bias' defined on the UsdUVTexture shader '/root/material/<materialName>' (the rendering may be incorrect)
@@ -242,7 +242,7 @@ Designerでは、3D メッシュで指定されていない限り、標準尺度
 
 少し前にUSDフォーマットに書き出したシーンの場合：最新バージョンのUSDを使用してシーンを再書き出しします。これには必要なデータが含まれます。 シーンの書き出しに使用するソフトウェアによって異なりますが、通常のスケールとバイアスに関連するプロパティがある場合は、それに注意してください。
 
-[マテリアルをオーバーライド](../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md)すると、Designerはメッシュを処理し、その法線、正接、および従法線に関連する欠落データを計算します。 Designerのデフォルトのスケールとバイアスがメッシュに必要な値と一致した場合は、オーバーライドされるとメッシュが正しく表示されます。
+[マテリアルをオーバーライド](../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md)すると、Designerはメッシュを処理し、その法線、正接、および従法線に関連する欠落データを計算します。 Designerのデフォルトのスケールとバイアスがメッシュに必要な値と一致した場合は、オーバーライドされるとメッシュが正しく表示されます。
 
 ## 3D ビュー開始時のクラッシュ
 
@@ -252,7 +252,7 @@ Designerでは、3D メッシュで指定されていない限り、標準尺度
 
 ![（ティック）](3d-view-issues.resources/check.svg) **推奨される手順**
 
-まず、ご使用のシステムがDesignerの[必要システム構成](../../getting-started/system-requirements/system-requirements.md)を満たしていることを確認してください。
+まず、ご使用のシステムがDesignerの[必要システム構成](../../before-you-start/system-requirements/system-requirements.md)を満たしていることを確認してください。
 
 次に、グラフィックドライバーを更新します。 次のリンクを参照して、GPUの最新ドライバーを確認できます。[NVIDIA](https://www.nvidia.com/Download/index.aspx?lang=en-us)  | [AMD](https://www.amd.com/en/support)  | [インテル](https://downloadcenter.intel.com/product/80939/Graphics-Drivers)
 

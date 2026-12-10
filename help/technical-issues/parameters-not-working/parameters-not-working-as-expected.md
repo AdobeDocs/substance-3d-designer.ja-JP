@@ -10,7 +10,7 @@ helpx_tags: ""
 title: パラメーターが予期したとおりに機能しない
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: e704973ca22166966ce2b9036f60f7770be4dbed
 workflow-type: tm+mt
 source-wordcount: '295'
 ht-degree: 6%
@@ -28,7 +28,7 @@ ht-degree: 6%
 
 ![（ティック）](parameters-not-working-as-expected.resources/check.svg) <b>推奨される手順</b>
 
-不足しているパラメーターは可能性が高い[静的パラメーター](../../glossary/glossary.md)です。アルゴリズムを迅速かつ効率的に実行するために、グラフを&#x200B;*cooked*&#x200B;した後に&#x200B;*その場で編集*&#x200B;することはできません。 グラフが&#x200B;*編集*&#x200B;または&#x200B;*公開*&#x200B;されるたびに、Designerで料理が行われます。 このような制限の影響を受けるパラメーターは、このドキュメントの「[パラメーターの表示](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)」ページの「[制限](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)」セクションに記載されています。
+不足しているパラメーターは可能性が高い[静的パラメーター](../../learning-tutorials/essentials/glossary/glossary.md#s)です。アルゴリズムを迅速かつ効率的に実行するために、グラフを&#x200B;*cooked*&#x200B;した後に&#x200B;*その場で編集*&#x200B;することはできません。 グラフが&#x200B;*編集*&#x200B;または&#x200B;*公開*&#x200B;されるたびに、Designerで料理が行われます。 このような制限の影響を受けるパラメーターは、このドキュメントの「[パラメーターの表示](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)」ページの「[制限](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)」セクションに記載されています。
 
 そのため、静的パラメーターはDesignerでは表示および編集できますが、公開されたSubstance 3Dアセットでは&#x200B;*非表示*&#x200B;になります。 Substance 3Dアセットに公開する前に、[プレビューモード](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)を使用して、これらの制限が有効であることを確認できます。
 

@@ -10,7 +10,7 @@ helpx_tags: ""
 title: 関数ノードライブラリ
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
 source-wordcount: '689'
 ht-degree: 6%
@@ -22,17 +22,15 @@ Designerでは、[アトミックノード](../../../function-graphs/nodes-refer
 
 これらのツールは、いくつかのカテゴリに分類されています。
 
-<a name="sdf-functions"></a>
-
 ## SDF 関数
 
 これらのノードでは、専用の&#x200B;**SDF 関数**&#x200B;パラメーターを使用して、[Shape splatter v2](../../../compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/shape-splatter-v2/shape-splatter-v2.md)および[3dビューア](../../../compositing-graphs/nodes-reference-for-com/node-library/filters/effects/3d-viewer/3d-viewer.md)ノードで3Dシェイプを作成するために使用できるSDF 関数を作成できます。
 
 >[!INFO]
 > 
-> SDF 関数に関する概念やワークフローについて詳しくは、専用ページ（[SDF 関数の操作](function-nodes-sdf-functions/working-with-sdf-functions.md)）を参照してください
+> SDF 関数に関する概念やワークフローについて詳しくは、専用ページ（[SDF 関数の操作](../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)）を参照してください
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -148,14 +146,14 @@ Designerでは、[アトミックノード](../../../function-graphs/nodes-refer
 [ラフネスを設定](function-nodes-sdf-functions/sdf-functions-material/set-roughness/set-roughness.md)
 
 </td>
+<td style="border: 0;" valign="top">
+</td>
 </tr>
 </table>
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
-
-<a name="comparison"></a>
 
 ## 比較
 
@@ -177,8 +175,6 @@ float4と等しくない
 
 </td>
 <td style="border: 0;" valign="top">
-
-<a name="conversion"></a>
 
 ## 変換
 
@@ -209,15 +205,11 @@ Height平衡
 </td>
 <td style="border: 0;" valign="top">
 
-<a name="constant"></a>
-
 ## 定数
 
 2 Pi
 
 円周率
-
-<a name="parity"></a>
 
 ## パリティ
 
@@ -228,14 +220,14 @@ Height平衡
 出産回数テスト
 
 </td>
+<td style="border: 0;" valign="top">
+</td>
 </tr>
 </table>
 
-<a name="maths"></a>
-
 ## 数学
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -312,14 +304,14 @@ float2を飽和
 浮動小数点数を切り捨てる
 
 </td>
+<td style="border: 0;" valign="top">
+</td>
 </tr>
 </table>
 
-<a name="color"></a>
-
 ## カラー
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -398,14 +390,14 @@ Agxトネマッパー（約）
 ヘイルトネマッパー
 
 </td>
+<td style="border: 0;" valign="top">
+</td>
 </tr>
 </table>
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
-
-<a name="transformation"></a>
+<td style="border: 0;" valign="top">
 
 ## 変形
 
@@ -430,13 +422,11 @@ Vec2 （ラジアン）を回転
 タイル行列
 
 </td>
-<td width="66.67%" style="border: 0;" valign="top">
-
-<a name="random"></a>
+<td style="border: 0;" valign="top">
 
 ## ランダム
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -478,14 +468,14 @@ Random uniform float4 &lbrack;a, b&lbrack;
 </table>
 
 </td>
+<td style="border: 0;" valign="top">
+</td>
 </tr>
 </table>
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
-
-<a name="easings"></a>
+<td style="border: 0;" valign="top">
 
 ## イージング
 
@@ -532,13 +522,11 @@ Random uniform float4 &lbrack;a, b&lbrack;
 イーズアウト（正弦）
 
 </td>
-<td width="66.67%" style="border: 0;" valign="top">
-
-<a name="various"></a>
+<td style="border: 0;" valign="top">
 
 ## 各種
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -603,6 +591,8 @@ float4 8入力の切り替え
 </tr>
 </table>
 
+</td>
+<td style="border: 0;" valign="top">
 </td>
 </tr>
 </table>

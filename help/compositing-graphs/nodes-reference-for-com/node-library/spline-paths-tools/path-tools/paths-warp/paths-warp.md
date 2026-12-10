@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/jp/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/path-tools/paths-warp.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: パスワープノードを使用して、曲線の自然なパターンを作成するためにテクスチャカーブに沿ってパスをワープします。
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Node library > Spline  Path Tools > Path Tools > Paths Warp
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: パスワープ
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: f9ae596767e754b5c0f62ed6bdb6f16dd33bb799
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 7226507e2d8cca84ec61fb479e77ad998e3d27d9
 workflow-type: tm+mt
 source-wordcount: '215'
 ht-degree: 2%
-
 ---
-
 
 # パスワープ
 
@@ -54,7 +52,7 @@ ht-degree: 2%
 
 |  |  |
 |:---|:---|
-| <b>パス</b> <i>色</i> | 変形したパス。 [パスのプレビュー](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md)を使用して、結果がどんな結果になるかを把握したり、別のパス処理ノードを使用したり、[スプラインへのパス](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-to-spline/paths-to-spline.md)に入力して、さらにスプラインとして処理したりすることができます。 |
+| <b>パス</b> <i>色</i> | 変形したパス。 [パスのプレビュー](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md)を使用して、結果がどのようなものかを把握したり、別のパス処理ノードを使用したり、[スプラインへのパス](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-to-spline/paths-to-spline.md)に入力して、さらにスプラインとして処理したりすることができます。 |
 
 <a name="parameters"></a>
 
@@ -62,7 +60,7 @@ ht-degree: 2%
 
 |  |  |
 |:---|:---|
-| <b>適用度</b> <i>フロート</i> | <b>強度</b>パラメーターは、ワープの強度を設定します。 |
+| <b>適用度</b> <i>浮動小数</i> | <b>強度</b>パラメーターは、ワープの強度を設定します。 |
 | <b>ステップ数</b> <i>整数</i> | 入力パスを複数の小さな増分でワープするには、大きい値を使用します。<br>これにより、特に高い<b>強度</b>値を使用している場合、パスが交差するのを防ぐことができます。 |
 
 ## 例

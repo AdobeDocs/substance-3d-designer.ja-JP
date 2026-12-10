@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/jp/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/path-tools/paths-select.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: パス選択ノードを使用して、条件に基づいてパスリストから特定のパスを選択し、フィルタリングします。
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Node library > Spline  Path Tools > Path Tools > Paths Select
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: パスの選択
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: f9ae596767e754b5c0f62ed6bdb6f16dd33bb799
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 7226507e2d8cca84ec61fb479e77ad998e3d27d9
 workflow-type: tm+mt
 source-wordcount: '266'
 ht-degree: 1%
-
 ---
-
 
 # パスの選択
 
@@ -53,7 +51,7 @@ ht-degree: 1%
 
 |  |  |
 |:---|:---|
-| <b>パス</b> <i>色</i> | パスは1つのパスでのみ入力されます。 [パスのプレビュー](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md)を使用して、結果がどんな結果になるかを把握したり、別のパス処理ノードを使用したり、[スプラインへのパス](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-to-spline/paths-to-spline.md)に入力して、さらにスプラインとして処理したりすることができます。 |
+| <b>パス</b> <i>色</i> | パスは1つのパスでのみ入力されます。 [パスのプレビュー](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md)を使用して、結果がどのようなものかを把握したり、別のパス処理ノードを使用したり、[スプラインへのパス](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-to-spline/paths-to-spline.md)に入力して、さらにスプラインとして処理したりすることができます。 |
 
 <a name="parameters"></a>
 
@@ -62,8 +60,8 @@ ht-degree: 1%
 |  |  |
 |:---|:---|
 | <b>選択モード</b> <i>整数</i> | パスの選択に使用されたメソッド： <br>*- ID別：* <b>パスID</b>で指定されたインデックスと一致するパスを一覧から選択します。<br>*– 長さ別：*&#x200B;長さが<b>ターゲットの長さ</b>で指定されたしきい値を上回るか、下回るパスを選択します。 |
-| <b>パスID</b> <i>Integer</i> （<b>選択モード</b>が&#x200B;*ID別*&#x200B;に設定されている場合に使用可能） | 選択したパスのインデックスです。<br><b>パス&#x200B;*のパス数を超える値を指定すると、空白の出力が*</b>&#x200B;になります。 |
-| <b>長さ以下？</b> <i>ブール値</i> （<b>選択モード</b>が&#x200B;*長さ指定*&#x200B;に設定されている場合に使用可能） | 選択範囲に<b>ターゲットの長さ</b>を含めるか、含めるのかを制御します。 |
+| <b>パスID</b> <i>整数</i> （<b>Selection Mode</b>が&#x200B;*By ID*&#x200B;に設定されている場合に利用可能） | 選択したパスのインデックスです。<br><b>パス&#x200B;*のパス数を超える値を指定すると、空白の出力が*</b>&#x200B;になります。 |
+| <b>長さ以下？</b> <i>ブーリアン</i> （<b>Selection Mode</b>が&#x200B;*By Length*&#x200B;に設定されている場合に使用可能） | 選択範囲に<b>ターゲットの長さ</b>を含めるか、含めるのかを制御します。 |
 | <b>ターゲットの長さ</b> <i>浮動小数</i> （<b>Selection Mode</b>が&#x200B;*By Length*&#x200B;に設定されている場合に使用可能） | スプラインの選択に使用する長さのしきい値。 |
 
 ## 例

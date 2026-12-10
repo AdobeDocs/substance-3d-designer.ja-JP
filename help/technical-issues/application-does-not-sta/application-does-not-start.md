@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/jp/substance-3d-designer/technical-issues/application-does-not-start.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Substance 3D Designerを起動できない問題のトラブルシューティングを行い、アプリケーションを起動する方法を確認します。
 helpx_creative_field: ""
 helpx_description: Designer > Technical issues > Application does not start
@@ -8,25 +8,23 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: アプリケーションが起動しない
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 734525cdd187aac666168f8a9e1f9e49f3dad03e
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 4ca3aaa4c93c8923641a521ebb09d596e59a7b7c
 workflow-type: tm+mt
 source-wordcount: '828'
 ht-degree: 1%
-
 ---
-
 
 # アプリケーションが起動しない
 
 このページでは、Substance 3D Designerが正常に起動しない一般的な原因の一覧を示し、各トラブルシューティング手順をオペレーティングシステム別に分類しています。
 
-[Designer 15.0以降](#version-15-0)
+[Designer 15.0以降](#designer-150-and-higher)
 
-[Windows 10/11](#windows-10-11)
+[Windows 10/11](#windows-1011)
 
-[Windows 7/8/8.1](#windows-7-8)
+[Windows 7/8/8.1](#windows-7881)
 
 [Linux](#linux)
 
@@ -61,7 +59,7 @@ Windows 10またはWindows 11を使用しているシステムでSubstance 3D De
 >
 > サポートされていない設定
 > 
-> Windows 10はサポートされていません。 詳しくは、[必要システム構成](../../getting-started/system-requirements/system-requirements.md)ページをご覧ください。
+> Windows 10はサポートされていません。 詳しくは、[必要システム構成](../../before-you-start/system-requirements/system-requirements.md)ページをご覧ください。
 > 
 > メンテナンス期間が終了しているバージョンのDesignerはサポートされていません。 これらのバージョンは、OSのアップグレードなど、システムに対して大幅な変更が行われた場合、確実に実行できなくなる可能性があります。
 
@@ -82,7 +80,7 @@ Windows 10にアップグレードできない場合は、Designer *過去*&#x20
 >
 > サポートされていない設定
 > 
-> 注意： Windows 7、Windows 8、およびWindows 8.1は&#x200B;*正式にはサポートされていません*。 詳しくは、[必要システム構成](../../getting-started/system-requirements/system-requirements.md)ページをご覧ください。
+> 注意： Windows 7、Windows 8、およびWindows 8.1は&#x200B;*正式にはサポートされていません*。 詳しくは、[必要システム構成](../../before-you-start/system-requirements/system-requirements.md)ページをご覧ください。
 
 ## Linux
 
@@ -210,4 +208,4 @@ progl <designer-application-path>
 
 >[!WARNING]
 >
-> ArchベースのLinuxディストリビューションは&#x200B;*サポートされていません*&#x200B;ことに注意してください。 詳しくは、[必要システム構成](../../getting-started/system-requirements/system-requirements.md)ページをご覧ください。
+> ArchベースのLinuxディストリビューションは&#x200B;*サポートされていません*&#x200B;ことに注意してください。 詳しくは、[必要システム構成](../../before-you-start/system-requirements/system-requirements.md)ページをご覧ください。

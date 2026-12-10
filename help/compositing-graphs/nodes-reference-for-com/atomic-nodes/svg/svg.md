@@ -10,8 +10,7 @@ helpx_tags: ""
 title: SVG
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '425'
 ht-degree: 0%
@@ -75,7 +74,7 @@ ht-degree: 0%
 |  |  |
 | --- | --- |
 | <b>カラーモード</b> *ブーリアン* | カラーまたはグレースケールで返すノードの出力タイプを指定します。 |
-| <b>背景色</b> *カラー/グレースケール* | ベクターシェイプで覆われていない領域で使用する出力画像の背景色を設定します。   *入力が接続されている場合は、&#39;[Background](#inputs)&#39;入力によって上書きされます。* |
+| <b>背景色</b> *カラー/グレースケール* | ベクターシェイプで覆われていない領域で使用する出力画像の背景色を設定します。   *入力が接続されている場合は、&#39;[Background](#input-connectors)&#39;入力によって上書きされます。* |
 | <b>PKGリソースパス</b> *文字列* | ノードによって参照されている[SVGリソース](../../../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md)へのパスです。   手動で入力するのではなく、エクスプローラーからリソースをコピーしてパラメーターテキストフィールドに貼り付けるか、[エクスプローラー](../../../../interface/the-explorer-window/the-explorer-window.md)からビットマップリソースを直接グラフのSVGノードにドラッグアンドドロップすることをお勧めします。 |
 
 ## ベクター編集ツール

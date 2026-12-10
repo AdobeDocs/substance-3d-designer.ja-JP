@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/jp/substance-3d-designer/interface.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: ビュー、パネル、カスタマイズオプションを含むSubstance 3D Designerワークスペースのインターフェイスについて説明します。
 helpx_creative_field: ""
 helpx_description: Designer > Workspace
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Workspace
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 65a0ec6dc38e7595406c0c531be72ad1670dfb86
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 68f4e265ed6bfff47965698b9cee1dfe444bc5b6
 workflow-type: tm+mt
-source-wordcount: '504'
+source-wordcount: '528'
 ht-degree: 1%
-
 ---
-
 
 # Workspace
 
@@ -24,35 +22,7 @@ ht-degree: 1%
 
 Designerの初期設定のドックのレイアウトは次のとおりです。
 
-![Substance 3D Designerのメインウィンドウ](interface.resources/interface-overview.jpg "Substance 3D Designerのメインウィンドウ")
-
-<table>
-<tr style="border: 0;">
-<td style="border: 0;" valign="top">
-
-<b>1</b>メインメニューとツールバー
-
-<b>2</b>エクスプローラー
-
-<b>3</b>グラフビュー
-
-</td>
-<td style="border: 0;" valign="top">
-
-<b>4</b>のプロパティ
-
-<b>5</b> 2Dビュー
-
-</td>
-<td style="border: 0;" valign="top">
-
-<b>6</b> 3Dビュー
-
-<b>7</b>ライブラリ
-
-</td>
-</tr>
-</table>
+![Substance 3D Designerのメインウィンドウ](interface.resources/interface-main-window.jpg "Substance 3D Designerのメインウィンドウ")
 
 >[!NOTE]
 >
@@ -60,7 +30,7 @@ Designerの初期設定のドックのレイアウトは次のとおりです。
 > 
 > Designerは、特定の規模のユーザーインターフェイス要素&#x200B;*をOSから取得します*。 したがって、ユーザーインターフェイスの拡大・縮小に対する調整は、OSの表示設定で行う必要があります。
 > 
-> Designerでディスプレイの設定が正しく適用されるように、OSユーザーセッションの&#x200B;*ログアウト*&#x200B;し、これらの設定を変更した後で、再度ログインしてください。
+> Windowsシステムの場合： Designerでディスプレイの設定が正しく適用されていることを確認するには、OSユーザーセッションの&#x200B;*ログアウト*&#x200B;し、これらの設定を変更した後で再度ログインします。
 
 <table>
 <tr style="border: 0;">
@@ -68,12 +38,12 @@ Designerの初期設定のドックのレイアウトは次のとおりです。
 
 ## メインメニューとツールバー
 
-メインツールバーからは、[環境設定ウィンドウ](../interface/preferences-window/preferences-window.md)などの追加メニューにアクセスできます。また、新しいSubstanceグラフやパッケージをすばやく作成するためのいくつかのボタンも使用できます。
+メインツールバーからは、[環境設定ウィンドウ](../interface/preferences-window/preferences-window.md)などの追加のメニューにアクセスできます。また、新しいSubstance グラフやパッケージをすばやく作成するためのボタンも用意されています。
 
 </td>
 <td style="border: 0;" valign="top">
 
-![メインメニューとツールバー](interface.resources/mainmenu-1.png "メインメニューとツールバー")
+![メインメニューとツールバー](interface.resources/interface-main-toolbar.png "メインメニューとツールバー")
 
 </td>
 </tr>
@@ -85,38 +55,100 @@ Designerの初期設定のドックのレイアウトは次のとおりです。
 * <b>ウィンドウ：</b>任意のウィンドウの表示と非表示を切り替えたり（一部のウィンドウは既定で非表示になります）、ウィンドウレイアウトを既定に戻すことができます。
 * <b>ヘルプ： </b>SubstanceアカデミーやこのドキュメントWebサイトなど、その他の情報やオンラインリソースにアクセスできます。
 
+## メインメニューとツールバー
+
+![メインメニューとツールバー](interface.resources/interface-main-toolbar.png "メインメニューとツールバー")
+
+メインツールバーは、[環境設定](../interface/preferences-window/preferences-window.md)などのいくつかの機能、設定、および情報のアクセスポイントです。
+
+また、基本機能にいくつかのボタンが用意されています。
+* 新しいグラフを作成
+* パッケージの読み込み
+* すべてのパッケージを保存
+* ドロップダウン履歴スタックを使用した取り消しとやり直し
+
+>[!NOTE]
+>
+>**macOS**&#x200B;で、メインメニューがmacOSのメニューバーに移動します。
+
+<table style="border: 0; table-layout: fixed">
+<tr style="border: 0;">
+<td width="50%" style="border: 0;" valign="top">
+
 ## エクスプローラー
 
-[エクスプローラーウィンドウ](the-explorer-window/the-explorer-window.md)は、あらゆる種類のファイルやリソースを操作するための主要な手段です。 メインツールバーのファイルメニューよりも多くのオプションを提供します。ここで、すべての作業セッションの開始と終了が行われます。
+![エクスプローラー](interface.resources/interface-explorer.png "エクスプローラー"){zoomable="yes"}
 
-![エクスプローラー](interface.resources/explorer-4.png "エクスプローラー")
+エクスプローラーウィンドウは、[パッケージ](../before-you-start/overview/what-is-a-3d-file/what-is-a-substance-3d-file.md)とその[リソース](../resources/resources.md)を管理するための主要な手段です。 ここで、すべての作業セッションの開始と終了が行われます。
 
-## グラフビュー
+[詳細情報→](the-explorer-window/the-explorer-window.md)
 
-[グラフビュードック](../interface/the-graph-view/the-graph-view.md)は、Substance 3D Designerで最も重要なウィンドウです。 Designerで利用できるあらゆる種類のグラフ（[Substanceグラフ](../compositing-graphs/substance-compositing-graphs.md)、[Substance関数グラフ](../function-graphs/function-graphs.md)、[FX-Mapグラフ](../function-graphs/fxmaps/fxmaps.md)）のノードネットワークが表示され、作成および編集できます。
-
-![グラフビュー](interface.resources/graph-6.png "グラフビュー")
-
-## プロパティ
-
-[プロパティドック](properties/properties.md)は、最も技術的なウィンドウです。 これは常に状況依存であり、選択したリソースまたはノードの動作を変更するスライダー、ドロップダウン、およびその他の要素を表示します。
-
-![プロパティ](interface.resources/properties-15.jpg "プロパティ")
-
-## 2D ビュー
-
-[2D ビュー](../interface/2d-view/2d-view.md)は最も簡単なプレビューツールです。 この機能は、グラフと密接に連携しています。グラフビューの任意のノードをダブルクリックすると、視覚的な結果が2D ビューに表示されます。
-
-![2D ビュー](interface.resources/2d-view-1.jpg "2D ビュー")
-
-## 3D ビュー
-
-[3D ビュー](../interface/3d-view/3d-view.md)は、最もインタラクティブで高度なプレビューウィンドウです。 2D ビューとは異なり、フルマテリアルをレンダリングするには、さまざまな出力マップを使用します。 つまり、ベースカラー、標準、ラフネスなどのすべてのチャンネルが表示されます。
-
-![3D ビュー](interface.resources/3dview-3.jpg "3D ビュー")
+</td>
+<td width="50%" style="border: 0;" valign="top">
 
 ## ライブラリ
 
-[ライブラリドック](../interface/the-library/the-library.md)では、Designerのライブラリに含まれているすべてのコンテンツと[カスタムコンテンツ](../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md)に既定でアクセスできます。
+![ライブラリ](interface.resources/interface-library.png "ライブラリ"){zoomable="yes"}
 
-![ライブラリ](interface.resources/library-3.jpg "ライブラリ")
+ライブラリDockを使用すると、Designerのライブラリに含まれるすべてのコンテンツと[カスタムコンテンツ](../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md)にデフォルトでアクセスできます。
+
+[詳細情報→](the-library/the-library.md)
+
+</td>
+</tr>
+</table>
+
+
+## グラフビュー
+
+グラフビュードックは、Substance 3D Designerで最も重要なウィンドウです。 Designerで利用できるあらゆる種類のグラフ（[Substanceグラフ](../compositing-graphs/substance-compositing-graphs.md)、[Substance関数グラフ](../function-graphs/function-graphs.md)、[FX-Mapグラフ](../function-graphs/fxmaps/fxmaps.md)）のノードネットワークが表示され、作成および編集できます。
+
+[詳細情報→](the-graph-view/the-graph-view.md)
+
+![グラフビュー](interface.resources/interface-graph-view.png "グラフビュー")
+
+<table style="border: 0; table-layout: fixed">
+<tr style="border: 0;">
+<td width="50%" style="border: 0;" valign="top">
+
+## 2D ビュー
+
+2D ビューは、ノードおよびビットマップリソースの出力を表示するためのビューポートです。 複数の表示モードと検査ツールが用意されています。
+
+[詳細情報→](2d-view/2d-view.md)
+
+![2D ビュー](interface.resources/interface-2d-view.png "2D ビュー"){zoomable="yes"}
+
+</td>
+<td width="50%" style="border: 0;" valign="top">
+
+## 3D ビュー
+
+3Dビューは、マテリアルをプレビューするための3D シーンのビジュアライゼーションを行い、異なる照明条件に合わせてスワップ可能です。 このパネルには、社内の3Dレンダラーが用意されています。
+
+[詳細情報→](3d-view/3d-view.md)
+
+![3D ビュー](interface.resources/interface-3d-view.png "3D ビュー"){zoomable="yes"}
+
+</td>
+</tr>
+</table>
+
+<table style="border: 0">
+<tr style="border: 0;">
+<td width="70%" style="border: 0;" valign="top">
+
+## プロパティ
+
+プロパティドックは、コンテキストに応じた属性、調整可能なパラメーター、および生データのリストです。このリストで、エクスプローラー、グラフビュー、および3Dビュー全体のコンテンツのプロパティを確認および編集できます。
+
+[詳細情報→](properties/properties.md)
+
+</td>
+<td width="30%" style="border: 0;" valign="top">
+
+![プロパティ](interface.resources/interface-properties.png "プロパティ"){zoomable="yes"}
+
+</td>
+</tr>
+</table>

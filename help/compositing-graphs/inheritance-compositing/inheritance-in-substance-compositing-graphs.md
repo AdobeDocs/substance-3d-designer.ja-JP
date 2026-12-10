@@ -10,25 +10,21 @@ helpx_tags: ""
 title: Substance グラフの継承
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 8822ab86999c970650785988f1fb7464fba9ae21
 workflow-type: tm+mt
-source-wordcount: '1681'
-ht-degree: 0%
+source-wordcount: '1668'
+ht-degree: 1%
 ---
 
 # Substance グラフの継承
 
 [Substance 3D Designer](https://www.adobe.com/jp/products/substance3d-designer.html)内の[Substanceグラフ](../../compositing-graphs/substance-compositing-graphs.md)で継承がどのように適用され、グラフの出力に与える影響について説明します。
 
-![継承方式](inheritance-in-substance-compositing-graphs.resources/inheritance-overview-1.jpg "継承方式"){width="1400px"}
+![継承方式](inheritance-in-substance-compositing-graphs.resources/inheritance-overview-1.png "継承方式"){zoomable="yes"}
 
 ## 概要
 
 グラフ内のすべてのノードは、ソースから一部のパラメーターの値を&#x200B;*継承*&#x200B;できます。 継承とは、ソース内の値を変更すると、ソースを継承するすべてのノードで&#x200B;*その変更を実行*&#x200B;することを意味します。 これは、Substance 3D Designerがパラメトリックアセットを作成する際の基本的な土台となる概念の1つです。
-
->[!NOTE]
->
-> 継承を説明する注釈付きのプロジェクトファイルは、このドキュメントの[サンプルSubstanceグラフ](../../compositing-graphs/sample-compositing-graphs/sample-substance-compositing-graphs.md)セクションにあります。
 
 ### 継承方式
 
@@ -36,7 +32,7 @@ ht-degree: 0%
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-![&#39;Absolute&#39; 継承メソッドのアイコン](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-absolute.png "&#39;Absolute&#39; 継承メソッドのアイコン"){width="128px"}
+![&#39;Absolute&#39; 継承メソッドのアイコン](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-absolute.png "&#39;Absolute&#39; 継承メソッドのアイコン"){width="128"}
 
 <b>絶対</b>
 
@@ -45,7 +41,7 @@ ht-degree: 0%
 </td>
 <td style="border: 0;" valign="top">
 
-![&#39;入力に対する相対&#39; 継承方式のアイコン](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-input.png "&#39;入力に対する相対&#39; 継承方式のアイコン"){width="128px"}
+![&#39;入力に対する相対&#39; 継承方式のアイコン](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-input.png "&#39;入力に対する相対&#39; 継承方式のアイコン"){width="128"}
 
 <b>入力に対する相対</b>
 
@@ -54,7 +50,7 @@ ht-degree: 0%
 </td>
 <td style="border: 0;" valign="top">
 
-![&#39;親に相対的&#39; 継承方式のアイコン](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-parent.png "&#39;親に相対的&#39; 継承方式のアイコン"){width="128px"}
+![&#39;親に相対的&#39; 継承方式のアイコン](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-parent.png "&#39;親に相対的&#39; 継承方式のアイコン"){width="128"}
 
 <b>親に相対的</b>
 
@@ -64,7 +60,7 @@ ht-degree: 0%
 </tr>
 </table>
 
-![継承方式のデモンストレーション](inheritance-in-substance-compositing-graphs.resources/inheritance-overview.gif "継承方式のデモンストレーション")
+![継承方式のデモンストレーション](inheritance-in-substance-compositing-graphs.resources/inheritance-overview.gif "継承方式のデモンストレーション"){zoomable="yes"}
 
 継承メソッドは、ノードの[基本パラメーター](../../compositing-graphs/graph-parameters/graph-parameters.md)に適用されます。これは、すべてのノードのビヘイビアーの&#x200B;*基本的な側面*&#x200B;を制御する共通パラメーターのセットです。 次のパラメーターがあります。
 
@@ -128,7 +124,7 @@ ht-degree: 0%
 >[!WARNING]
 >
 > パッケージをSubstance 3Dアセットファイル(SBSAR)に公開する際に、親が&#x200B;*そのまま*&#x200B;適用されます。 つまり、パラメーターを&#x200B;*Absolute*&#x200B;継承メソッドに設定すると、そのパラメーターは公開されたアセット内の現在の値に&#x200B;*ロック*&#x200B;されます。\
-> これは、たとえば、[ビットマップ](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md)のノードや[最適化の目的](../../best-practices/performance-optimization/performance-optimization-guidelines.md)には望ましいことですが、グラフで作業する場合は、その他の方法で&#x200B;*明確で意図的な目的*&#x200B;がない限り、*相対値…*&#x200B;継承方式を使用することを&#x200B;*強く*&#x200B;お勧めします。
+> これは、たとえば、[ビットマップ](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md)のノードや[最適化の目的](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md)には望ましいことですが、グラフで作業する場合は、その他の方法で&#x200B;*明確で意図的な目的*&#x200B;がない限り、*相対値…*&#x200B;継承方式を使用することを&#x200B;*強く*&#x200B;お勧めします。
 
 ### コンテキスト内編集
 
@@ -144,7 +140,7 @@ ht-degree: 0%
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-![&#39;入力に対する相対&#39; 継承方式のアイコン](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-input.png "&#39;入力に対する相対&#39; 継承方式のアイコン"){width="128px"}
+![&#39;入力に対する相対&#39; 継承方式のアイコン](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-input.png "&#39;入力に対する相対&#39; 継承方式のアイコン"){width="128"}
 
 <b>入力に対する相対</b>
 
@@ -153,7 +149,7 @@ ht-degree: 0%
 </td>
 <td style="border: 0;" valign="top">
 
-![&#39;親に相対的&#39; 継承方式のアイコン](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-parent.png "&#39;親に相対的&#39; 継承方式のアイコン"){width="128px"}
+![&#39;親に相対的&#39; 継承方式のアイコン](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-parent.png "&#39;親に相対的&#39; 継承方式のアイコン"){width="128"}
 
 <b>親に相対的</b>
 
@@ -172,24 +168,26 @@ ht-degree: 0%
 
 <table>
 <tr style="border: 0;">
-<td style="border: 0;" valign="top">
+<td width="60%" style="border: 0;" valign="top">
 
 <table>
 <tr style="border: 0;">
-<td style="border: 0;" valign="top">
+<td width="25%" style="border: 0;" valign="top">
 
-![プライマリ入力カラー/グレースケール](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input-both.png){width="48px"}
-
-</td>
-<td style="border: 0;" valign="top">
-
-![基本入力カラー](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input-color.png){width="48px"}
+![プライマリ入力カラー/グレースケール](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input-both.png){width="64"}
 
 </td>
-<td style="border: 0;" valign="top">
+<td width="25%" style="border: 0;" valign="top">
 
-![プライマリ入力グレースケール](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input-grayscale.png){width="48px"}
+![基本入力カラー](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input-color.png){width="64"}
 
+</td>
+<td width="25%" style="border: 0;" valign="top">
+
+![プライマリ入力グレースケール](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input-grayscale.png){width="64"}
+
+</td>
+<td width="25%" style="border: 0;" valign="top">
 </td>
 </tr>
 </table>
@@ -197,9 +195,9 @@ ht-degree: 0%
 入力の1つをグラフの&#x200B;**プライマリ入力**&#x200B;として設定するには、[入力](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/input-color/input-color.md)ノードで&#x200B;**RMB**&#x200B;をクリックし、コンテキストメニューの&#x200B;**プライマリ入力として設定**&#x200B;オプションを選択します。
 
 </td>
-<td style="border: 0;" valign="top">
+<td width="40%" style="border: 0;" valign="top">
 
-![入力コネクターの種類](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input.jpg "入力コネクターの種類")
+![入力コネクターの種類](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input.png "入力コネクターの種類"){zoomable="yes"}
 
 </td>
 </tr>
@@ -216,51 +214,43 @@ ht-degree: 0%
 以下では、さまざまな継承事例と、次のアクターで設定された継承方式の相互運用について、上から下に示します。
 
 1. アプリケーション
-1. 宿主グラフ
-1. 宿主グラフのインスタンス化
-1. サブグラフ - インスタンス化が参照するグラフ
-1. サブグラフ内のノード
+2. 宿主グラフ
+3. 宿主グラフのインスタンス化
+4. サブグラフ - インスタンス化が参照するグラフ
+5. サブグラフ内のノード
 
 アクターに対して設定された&#x200B;*継承法*&#x200B;は、その真上にオレンジ色で表示されます。 ソースへの&#x200B;*継承の流れ*&#x200B;は、オレンジ色の線で表示されます。
 
 文字は、基本パラメーターの&#x200B;*個別のセット*&#x200B;を表し、どのアクターによってどのデータが継承されるかに従う必要があります。
 
-<table>
-<tr style="border: 0;">
-<td style="border: 0;" valign="top">
++++ 例A
 
-**例A**
+![継承図A](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-a.png "継承図A"){zoomable="yes" align="center" width="60%"}
 
-![継承図A](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-a.png "継承図A"){zoomable="yes"}
++++
 
-</td>
-<td style="border: 0;" valign="top">
++++ 例B
 
-**例B**
+![継承ダイアグラムB](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-b.png "継承ダイアグラムB"){zoomable="yes" align="center" width="60%"}
 
-![継承ダイアグラムB](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-b.png "継承ダイアグラムB"){zoomable="yes"}
++++
 
-</td>
-</tr>
-</table>
++++ 例C
 
-<table>
-<tr style="border: 0;">
-<td style="border: 0;" valign="top">
+![継承図C](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-c.png "継承図C"){zoomable="yes" align="center" width="60%"}
 
-**C**&#x200B;の例
++++
 
-![継承図C](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-c.png "継承図C"){zoomable="yes"}
++++ 例D
 
-</td>
-<td style="border: 0;" valign="top">
+![継承図D](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-d.png "継承図D"){zoomable="yes" align="center" width="60%"}
 
-**例D**
++++
 
-![継承図D](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-d.png "継承図D"){zoomable="yes"}
+## サンプルプロジェクト
 
-</td>
-</tr>
+<table style="border: 0">
+{{sample-inheritance}}
 </table>
 
 ## 継承の問題のトラブルシューティング
@@ -293,6 +283,6 @@ ht-degree: 0%
 
 [ブレンド](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blend.md)ノードは非常に頻繁に使用されているため、この影響を受けやすくなっています。 <b>Background</b>入力はプライマリ入力です。
 
-![出力サイズ継承](inheritance-in-substance-compositing-graphs.resources/inheritance-blend.jpg "出力サイズ継承"){width="512px"}
+![出力サイズ継承](inheritance-in-substance-compositing-graphs.resources/inheritance-blend.png "出力サイズ継承"){width="512px" zoomable="yes"}
 
 2つの入力をブレンドする順序に注意する必要があります。グラフ度を下げておきたい入力は、背景入力にコネクトする必要があります。必要なブレンドモードが可能な場合です。 そうでない場合は、ブレンドノードのベースパラメータとその継承方式を調整して補正する必要があります。

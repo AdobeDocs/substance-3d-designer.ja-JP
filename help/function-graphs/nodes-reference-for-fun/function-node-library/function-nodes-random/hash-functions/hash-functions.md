@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/jp/substance-3d-designer/function-graphs/nodes-reference-for-function-graphs/function-node-library/function-nodes-random/hash-functions.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: 関数グラフでハッシュ関数を使用すると、入力座標に基づいて確定的なランダム値を生成できます。
 helpx_creative_field: ""
 helpx_description: Designer > Function graphs > Nodes reference for function graphs > Function node library > Random > Hash
@@ -8,28 +8,26 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: ハッシュ関数
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 81c39001686736d41614fd59247d53e6d8438def
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '154'
-ht-degree: 1%
-
+source-wordcount: '156'
+ht-degree: 2%
 ---
-
 
 # ハッシュ関数
 
 <table>
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![ハッシュノード：アイコン](hash-functions.resources/hash-icon.png "ハッシュノード：アイコン"){width="200px"}
 
 <b>In:</b>関数>ランダム
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## 説明
 
@@ -45,7 +43,7 @@ ht-degree: 1%
 
 使用可能なバージョン（入力タイプと出力タイプ付き）:
 
-<table>
+<table style="border: 0">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -70,22 +68,23 @@ ht-degree: 1%
 </tr>
 </table>
 
-## 入力コネクタ
+## 入力コネクター
 
-|  |  |
-| --- | --- |
-| <b>入力</b> | 疑似ランダム出力を計算するためのシードとして使用される値。 |
+| 名前 | 説明 |
+| :-- | :-- |
+| **入力** | 疑似ランダム出力を計算するためのシードとして使用される値。 |
 
 ## 例
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
-<td style="border: 0;" valign="top">
+<td width="50%" style="border: 0;" valign="top">
 
 ![ハッシュ14の例](hash-functions.resources/hash14-example.png "ハッシュ14の例"){zoomable="yes"}
 
 </td>
-<td style="border: 0;" valign="top">
+<td width="50%" style="border: 0;" valign="top">
+
 
 ![ハッシュ32の例](hash-functions.resources/hash32-example.png "ハッシュ32の例"){zoomable="yes"}
 

@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/jp/substance-3d-designer/interface/the-main-toolbar.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Substance 3D Designerのメインツールバーについて説明します。このメインツールバーから、一般的なワークフローのツールやコマンドにアクセスできます。
 helpx_creative_field: ""
 helpx_description: Designer > Interface > Main toolbar
@@ -8,125 +8,86 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: メインツールバー
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 2a6e26cc03e887569a518cadd171ae1b51ae6abd
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: dc5c3de1463b822490c6c4270642b7f6fcbbafd3
 workflow-type: tm+mt
-source-wordcount: '929'
-ht-degree: 2%
-
+source-wordcount: '876'
+ht-degree: 3%
 ---
-
 
 # メインツールバー
 
-<table>
-<tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+![interface-main-toolbar.png](the-main-toolbar.resources/interface-main-toolbar.png)
 
-メインウィンドウの左上に表示される[Substance 3D Designer](https://www.adobe.com/jp/products/substance3d-designer.html)のメインツールバーとメニューについて説明します。ドロップダウンメインメニューとクイックアクセスボタンの2つの部分で構成されています。 すべてのクイックアクセスボタン機能には、<b>ファイル</b>および<b>編集</b>メニューからもアクセスできます。
-
-</td>
-<td width="41.67%" style="border: 0;" valign="top">
-
-![メインツールバー](the-main-toolbar.resources/mainmenu.png "メインツールバー")
-
-</td>
-</tr>
-</table>
-
-## クイックアクセスボタン
-
-![](the-main-toolbar.resources/newsubstance.png) <b>新しいSubstanceグラフ…:</b> (Ctrl + N) [新しいグラフ](../../compositing-graphs/creating-compositing-gra/creating-a-substance-compositing-graph.md)ウィンドウを表示し、[Substanceグラフ](../../compositing-graphs/substance-compositing-graphs.md)で新しいパッケージを作成します。
-
-![](the-main-toolbar.resources/open.png) <b>開く…:</b> (Ctrl+O)既存の[Substanceパッケージ(.SBS、.SBSAR、.SBSASM)](../../getting-started/overview/overview.md)を開きます。
-
-![](the-main-toolbar.resources/saveall.png) <b>すべて保存：</b> (Ctrl+⇧+S) [エクスプローラー](../../interface/the-explorer-window/the-explorer-window.md)に一覧表示されているすべてのパッケージを保存します。
-
-![](the-main-toolbar.resources/undo.png) <b>取り消し：</b> (Ctrl+Z)最後に行った操作を取り消します。
-
-![](the-main-toolbar.resources/redo.png) <b>やり直し：</b> (Ctrl + Y)最後に取り消した操作をやり直します。
-
-## ファイル
-
-<b>新規：</b>は、グラフまたはパッケージを作成するためのサブメニューを開きます。
-
-* <b>新しいグラフ...:</b>(Ctrl+N) [新しいグラフ](../../compositing-graphs/creating-compositing-gra/creating-a-substance-compositing-graph.md)ウィンドウが表示され、新しい[Substanceグラフ](../../compositing-graphs/substance-compositing-graphs.md)を設定できます。
-* <b>新しいSubstance関数グラフ:</b> [Substance関数グラフ](../../function-graphs/function-graphs.md)を使用して新しいパッケージを作成します；
-* <b>空：</b>空のパッケージを作成します。
-
-<b>開く…:</b> (Ctrl+O)既存の[Substanceパッケージ(.SBS、.SBSAR、.SBSASM)](../../getting-started/overview/overview.md)を開きます。
-
-<b>最近使用したパッケージ：</b>最近使用したパッケージの一覧を表示します。 エントリをクリックして開きます。
-
-<b>最後のセッションパッケージ(#)を開く</b>：最後のセッションが終了したとき、または終了したときに開いていたすべてのパッケージを開きます。
-
-<b>すべてを保存：</b> (Ctrl + ⇧ + S)バックグラウンドで読み込まれたパッケージを含め、開いているすべてのパッケージを保存します。
-
-<b>すべて閉じる：</b>開いているすべてのパッケージを閉じます。
-
-<b>リソースの再読み込み：</b> Designerで[ビットマップやSVGデータを含むすべてのリソースを強制的に再読み込みします](../../resources/importing-linking-and-new/importing-linking-and-new-resources.md)。
-
-<b>Exit:</b> (Ctrl+Q) - Substance 3D Designerを閉じます。
-
-## 編集
-
-<b>取り消し：</b> (Ctrl+Z)最後の操作を取り消します。
-
-<b>やり直し：</b> (Ctrl + Y)最後に取り消した操作をやり直します。
-
-<b>環境設定…:</b>環境設定ウィンドウを開きます。
+メインウィンドウの上部にあるDesignerのメインツールバーは、メインメニューとクイックアクセスボタンの2つの部分で構成されています。 すべてのクイックアクセスボタン機能には、**ファイル**&#x200B;および&#x200B;**編集**&#x200B;メニューからもアクセスできます。
 
 >[!NOTE]
 >
-> このダイアログには、macOSのタスクバーのSubstance 3D Designerメニューからアクセスできます。
+> *macOS*&#x200B;で、メインメニューがmacOSのメニューバーに移動します。
+
+
+## クイックアクセスボタン
+
+| アイコン | アクション | 説明 |
+|:--|:--|:--|
+| ![](the-main-toolbar.resources/newsubstance.png) | **新しいグラフ** | [新しいグラフ](../../compositing-graphs/creating-compositing-gra/creating-a-substance-compositing-graph.md)ウィンドウを開きます。 |
+| ![](the-main-toolbar.resources/open.png) | **開く** | 既存の[Substanceパッケージ(.SBS、.SBSAR、.SBSASM)](../../before-you-start/overview/overview.md)を開きます。 |
+| ![](the-main-toolbar.resources/saveall.png) | **すべて保存** | [エクスプローラー](../../interface/the-explorer-window/the-explorer-window.md)に一覧表示されているすべてのパッケージを保存します。 |
+| ![](the-main-toolbar.resources/undo.png) | **取り消し** | 直前の操作を元に戻します。 |
+| ![](the-main-toolbar.resources/redo.png) | **やり直し** | 最後に取り消した操作をやり直します。 |
+
+## ファイル
+
+| アクション | 説明 |
+|:--|:--|
+| **新規** | サブメニューを開いて、グラフまたはパッケージを作成します。 <ul><li><b>新しいグラフ:</b>では、新しい<a href="../../compositing-graphs/substance-compositing-graphs.md">Substanceグラフ</a>を設定できる<a href="../../compositing-graphs/creating-compositing-gra/creating-a-substance-compositing-graph.md">新しいグラフ</a>ウィンドウが表示されます</li><li><b>新しいSubstance関数グラフ:</b> <a href="../../function-graphs/function-graphs.md">関数グラフ</a>を使用して新しいパッケージを作成します</li><li><b>空：</b>空のパッケージを作成します。</li></ul> |
+| **開く** | 既存の[Substanceパッケージ(.SBS、.SBSAR、.SBSASM)](../../before-you-start/overview/overview.md)を開きます。 |
+| **最近のパッケージ** | 最近開いたパッケージの一覧を表示します。 エントリをクリックして開きます。 |
+| **最後のセッションパッケージを開く** | 最後のセッションが終了したとき、または終了したときに開いていたすべてのパッケージを開きます。 |
+| **すべて保存** | 開いているすべてのパッケージ（バックグラウンドでロードされたパッケージを含む）を保存します。 |
+| **すべて閉じる** | 開いているすべてのパッケージを閉じます。 |
+| **リソースの再読み込み** | Designerで、[ビットマップ、SVGデータを含むすべてのリソース](../../resources/importing-linking-and-new/importing-linking-and-new-resources.md)を強制的に再読み込みします。 |
+| **終了** | Substance 3D Designerを閉じます。 |
+
+## 編集
+
+| アクション | 説明 |
+|:--|:--|
+| **取り消し** | 最後の操作を元に戻します。 |
+| **やり直し** | 最後に取り消した操作をやり直します。 |
+| **環境設定** | [環境設定](../preferences-window/preferences-window.md)を開きます。 |
 
 ## ツール
 
-<b>レンダリングのキャンセル：</b> (Esc) Substance engineの現在の処理を停止します。 不要で負荷の高いオペレーションを中断するために使用できます。
+| アクション | 説明 |
+|:--|:--|
+| **レンダリングを取り消す** | エンジンの現在の処理を停止します。 不要で負荷の高い操作を中止する場合に使用します。 |
+| **エンジンの中断** | エンジンを一時停止します。 これにより、複雑な[グラフ](../../compositing-graphs/substance-compositing-graphs.md)の編集を高速化できます。 |
+| **エンジンの切り替え** | レンダリングエンジンを選択するためのウィンドウを開きます。 次のオプションがあります。<ul><li><b>GPU エンジン:</b> DirectX (Windows) / OpenGL (macOS、Linux)。</li><li><b>CPU エンジン:</b> NEON (Apple Silicon) / SSE （その他）</li></ul> |
+| **Substance Player** | DesignerとSubstance Playerの連携を管理： <ul><li><b>プレーヤーの場所を特定：</b>プレーヤーがインストールされている場所をDesignerに知らせます。</li><li><b>Playerをダウンロード：</b> PlayerをダウンロードできるSubstance Playerドキュメントの<a href="https://helpx.adobe.com/substance-3d-player/home.html">ページ</a>を開きます。</li></ul> |
+| **プラグインマネージャー** | [プラグインマネージャー](../../scripting/plugin-manager/plugin-manager.md)ウィンドウを開きます。このウィンドウでは、Substance 3D Designer用の[Pythonプラグインのインストール、読み込み、および読み込み解除を行うことができます。](../../scripting/scripting.md) |
 
-<b>エンジンの中断：</b> (⇧+Esc)レンダリングエンジンを中断します。 これにより、複雑な[Substanceグラフ](../../compositing-graphs/substance-compositing-graphs.md)の編集を高速化できます。
-
-<b>スイッチエンジン…: </b>(F9) GPUエンジン（Windowsの&#39;DirectX&#39;、macOSの&#39;OpenGL&#39;）およびCPUエンジン（Appleシリコンの&#39;NEON&#39;、その他すべての&#39;SSE&#39;）を含むレンダリングエンジンを選択できます。
-
-<b>Substance Player:</b> DesignerとSubstance Playerの連携を管理する：
-
-* <b>Locate Player...:</b> Playerがインストールされている場所をDesignerに知らせます。
-* <b>Playerをダウンロード…:</b> Substance Playerドキュメントの[ランディングページ](https://helpx.adobe.com/substance-3d-player/home.html)を開きます。このページでは、Playerをダウンロードできます。
-
-<b>Plugin Manager...</b>: [Plugin Manager]ウィンドウを開きます。このウィンドウでは、Substance 3D Designer用の[Pythonプラグインをインストール、ロード、およびアンロードできます。](../../scripting/scripting.md)
 
 ## Windows
 
-<b>新しいエクスプローラ：</b>新しいエクスプローラドックを開きます。 複数のエクスプローラドックを開くことができます。
-
-<b>新しい3Dビュー：</b>新しい3Dビューのドックを開きます。 複数の3Dビューのドックを開くことができます。
-
-<b>新しいライブラリビュー：</b>新しいライブラリドックを開きます。 複数のライブラリドックを開くことができます。
-
-<b>Python Editor:</b>スクリプトの評価と作成[に使用するPython Editorを開きます。](../../scripting/scripting.md)
-
-<b>レイアウトのリセット：</b>ワークスペースを既定のレイアウトにリセットします。 すべてのウィンドウが再配置され、一部のウィンドウが再び非表示になる可能性があります。 プログラムレイアウトに問題がある場合に使用します。
-
-<b>ウィンドウの最大化を解除：</b>任意のパネルが&#x200B;*最大化*&#x200B;されている場合、このオプションはウィンドウの最大化を解除し、レイアウトを&#x200B;*最大化の前*&#x200B;と同じ状態に復元します
-
-<b>エクスプローラー:</b> [エクスプローラー](../the-explorer-window/the-explorer-window.md)を表示/非表示にします。
-
-<b>グラフ：</b> [グラフウィンドウ](../../interface/the-graph-view/the-graph-view.md)の表示/非表示を切り替えます。
-
-<b>パラメーター：</b> [プロパティ](../properties/properties.md)を表示/非表示にします。
-
-<b>コンソール：</b>コンソールウィンドウの表示/非表示を切り替えます。
-
-<b>3Dビュー：</b> [3Dビュー](../../interface/3d-view/3d-view.md)を表示/非表示にします。
-
-<b>依存関係マネージャー：</b> [依存関係マネージャー](../../interface/dependency-manager/dependency-manager.md)の表示/非表示を切り替えます。
-
-<b>2Dビュー：</b> [2D ビュー](../2d-view/2d-view.md)を表示/非表示にします。
-
-<b>ライブラリ：</b> [ライブラリウィンドウの表示/非表示を切り替えます。](../../interface/the-library/the-library.md)
-
-<b>メインツールバー：</b>メインツールバーの表示/非表示を切り替えます（クイックアクセスボタンのみ）。
+| アクション | 説明 |
+|:--|:--|
+| **新しいエクスプローラー** | 新しいエクスプローラードックを開きます。 複数のエクスプローラーのドックを開くことができます。 |
+| **新しい3D ビュー** | 新しい3D ビュードックを開きます。 複数の3D ビュードックを開くことができます。 |
+| **新しいライブラリビュー** | 新しいライブラリドックを開きます。 複数のライブラリドックを開くことができます。 |
+| **Pythonエディター** | [スクリプトの評価と作成](../../scripting/scripting.md)に使用するPython Editorを開きます。 |
+| **レイアウトのリセット** | ワークスペースを既定のレイアウトにリセットします。 すべてのウィンドウが再配置され、一部のウィンドウが再び非表示になる可能性があります。 プログラムレイアウトに問題がある場合に使用します。 |
+| **ウィンドウの最大化を解除** | 任意のパネルが&#x200B;*最大化*&#x200B;されている場合、このオプションは最大化を解除し、ウィンドウが最大化される&#x200B;*前*&#x200B;と同じようにレイアウトを復元します |
+| **エクスプローラー** | [エクスプローラー](../the-explorer-window/the-explorer-window.md)を表示/非表示にします。 |
+| **グラフ** | [グラフウィンドウ](../../interface/the-graph-view/the-graph-view.md)の表示/非表示を切り替えます。 |
+| **パラメーター** | [プロパティ](../properties/properties.md)を表示/非表示にします。 |
+| **コンソール** | コンソールウィンドウの表示/非表示を切り替えます。 |
+| **3D ビュー** | [3D ビュー](../../interface/3d-view/3d-view.md)の表示/非表示を切り替えます。 |
+| **依存関係マネージャー** | [依存関係マネージャー](../../interface/dependency-manager/dependency-manager.md)の表示/非表示を切り替えます。 |
+| **2Dビュー** | [2D ビュー](../2d-view/2d-view.md)の表示/非表示を切り替えます。 |
+| **ライブラリ** | [ライブラリウィンドウの表示/非表示](../../interface/the-library/the-library.md) |
+| **メインツールバー** | メインツールバーの表示/非表示を切り替えます（クイックアクセスボタンのみ）。 |
 
 >[!NOTE]
 >
@@ -134,41 +95,25 @@ ht-degree: 2%
 
 ## ヘルプ
 
-<b>Tutorials:</b> [Substance 3Dチュートリアル](https://substance3d.adobe.com/tutorials/)のWebサイト（以前のSubstanceアカデミー）を開きます。<b>\
-</b>
-
-<b>リリースノート：</b>最新バージョンの更新履歴ログを表示するウィンドウを開きます。
-
-<b>技術要件：</b>アプリケーションを実行するための技術要件を表示します。
-
-<b>ドキュメント：</b> [このドキュメント](https://www.adobe.com/go/Substance-3D-doc-Designer_jp)で既定のWebブラウザーを開きます。
-
-<b>スクリプトドキュメント：</b> WebブラウザーをローカルのPython APIドキュメントで開きます。
-
-<b>フォーラム…:</b> Webブラウザーを[サポートコミュニティ](https://forum.substance3d.com/)フォーラムで開き、コミュニティに連絡して質問します。
-
-<b>バグの報告…:</b>バグレポートウィンドウを開きます。
-
-<b>ログのエクスポート…:</b>現在のログファイルを圧縮(.zip)ファイルにエクスポートし、テクニカルサポートに提供します。
-
-<b>フィードバックを送信…:</b> Adobeの[サポートコミュニティ](https://www.adobe.com/go/Substance-3D-feedback-Designer_jp)のホームページでWebブラウザーを開きます。
-
-<b>Substance 3Dアセット：</b>サブスクライバー（以前のSubstance Source）は、[プレミアム3Dコンテンツ](https://substance3d.adobe.com/assets)を参照してください。
-
-<b>Substance 3Dコミュニティアセット:</b> [無料のコミュニティアセット](https://substance3d.adobe.com/community-assets/) （以前のSubstance share）を参照できます。
-
-<b>アカウントの管理\*:</b> AdobeアカウントのWebページを開きます。
-
-<b>サインイン/サインアウト…\*:</b> Adobeアカウントにサインインまたはサインアウトできます。
-
-<b>ホーム画面…:</b> [ホーム画面](../../interface/home-screen/home-screen.md)ダイアログを表示します。
-
-<b>新機能…:</b> Designerの最新リリースに追加された機能を示す画面が表示されます
-
-<b>ようこそ画面…\*:</b>新しいユーザーにDesignerの目的と[Substance 3Dエコシステム](https://helpx.adobe.com/jp/substance-3d.html)での場所を案内する画面を表示します
-
-<b>パートナー：</b> Designerのパートナーが提供するサードパーティ統合に関する免責事項および通知にアクセスできます。
-
-<b>Substance 3D Designerについて…:</b>アプリケーションとそのコンポーネントに関するバージョン番号などの情報を表示します。
+| アクション | 説明 |
+|:--|:--|
+| **Tutorials** | [Substance 3Dチュートリアル](https://substance3d.adobe.com/tutorials/)のWebサイト（以前のSubstanceアカデミー）を開きます。 |
+| **リリースノート** | 最新バージョンの変更ログを含むウィンドウが開きます。 |
+| **技術要件** | アプリケーションを実行するための技術要件が表示されます。 |
+| **ドキュメント** | [このドキュメント](https://www.adobe.com/go/Substance-3D-doc-Designer_jp)で既定のWebブラウザーを開きます。 |
+| **スクリプトドキュメント** | ローカルのPython APIドキュメント上でWebブラウザを開きます。 |
+| **フォーラム** | Webブラウザーを[サポートコミュニティ](https://forum.substance3d.com/)フォーラムで開き、コミュニティに連絡して質問します。 |
+| **バグの報告** | バグ報告ウィンドウを開きます。 |
+| **ログのエクスポート** | 現在のログファイルを圧縮(.zip)ファイルに書き出して、テクニカルサポートに提供します。 |
+| **フィードバックを送信** | Adobeの[サポートコミュニティ](https://www.adobe.com/go/Substance-3D-feedback-Designer_jp)ホームページでWebブラウザーを開きます。 |
+| **Substance 3Dアセット** | サブスクライバー（以前のSubstance Source）の[プレミアム3Dコンテンツ](https://substance3d.adobe.com/assets)を参照します。 |
+| **Substance 3Dコミュニティアセット** | [無料のコミュニティアセット](https://substance3d.adobe.com/community-assets/) （以前のSubstance share）を参照できます。 |
+| **アカウントの管理** \* | AdobeアカウントのWebページを開きます。 |
+| **サインイン/サインアウト** \* | Adobeアカウントにログイン/ログアウトできます。 |
+| **ホーム画面** | [ホーム画面](../../interface/home-screen/home-screen.md)ダイアログを表示します。 |
+| **新機能** | Designerの最新リリースに追加された機能がハイライトされた画面が表示されます |
+| **ようこそ画面** \* | Designerの目的と[Substance 3Dエコシステム](https://helpx.adobe.com/jp/substance-3d.html)での役割を案内する画面が表示されます |
+| **パートナー** | Designerのアドビパートナーが提供するサードパーティ統合に関する免責事項および通知にアクセスできます。 |
+| **Substance 3D Designerについて** | バージョン番号など、アプリケーションとそのコンポーネントに関する情報が表示されます。 |
 
 \*：これらのオプションは、[Adobe Creative Cloudデスクトップ](https://creativecloud.adobe.com/en/apps/download/creative-cloud)からインストールされたバージョンのDesignerでのみ使用できます。この場合、[Substance 3Dサブスクリプション](https://www.adobe.com/jp/creativecloud/plans.html?amp%3Bplan=individual#filter=3dar)が必要です。

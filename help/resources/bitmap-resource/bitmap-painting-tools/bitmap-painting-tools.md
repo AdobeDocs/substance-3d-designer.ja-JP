@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/jp/substance-3d-designer/resources/bitmap-resource/bitmap-painting-tools.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Substance 3D Designerのビットマップペイントツールを使用すると、テクスチャ編集用にビットマップリソースに直接ペイントできます。
 helpx_creative_field: ""
 helpx_description: Designer > Resources > Bitmap resource > Bitmap painting tools
@@ -8,53 +8,51 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: ビットマップペイントツール
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 9b772dfaab124991f6c6420f451179304d2731cd
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 4ca3aaa4c93c8923641a521ebb09d596e59a7b7c
 workflow-type: tm+mt
 source-wordcount: '1964'
 ht-degree: 0%
-
 ---
-
 
 # ビットマップペイントツール
 
-このページでは、互換性のあるビットマップの[2Dビュー](../../../interface/2d-view/2d-view.md)パネルで使用できるペイントツールについて説明します。
+互換性のあるビットマップの[2D ビュー](../../../interface/2d-view/2d-view.md)パネルで使用できるペイントツールについて説明します。
 
-![2D表示のビットマップペイントツール](bitmap-painting-tools.resources/2dview-paintingtools-main_1.png "2D表示のビットマップペイントツール"){width="512px"}
+![2D ビューのビットマップペイントツール](bitmap-painting-tools.resources/2dview-paintingtools-main_1.png "2D ビューのビットマップペイントツール"){width="512px"}
 
 ## 概要
 
-[2Dビュー](../../../interface/2d-view/2d-view.md)パネルには、基本的なビットマップペイントツールが用意されており、アプリケーション内で直接画像&#x200B;*手動*&#x200B;で画像を作成または編集できます。 これらのツールは、*マスク*&#x200B;をすばやくペイントする場合などに特に便利です。
+[2D ビュー](../../../interface/2d-view/2d-view.md)パネルには基本的なビットマップペイントツールが用意されており、アプリケーション内で直接&#x200B;*手動*&#x200B;で画像を作成または編集できます。 これらのツールは、*マスク*&#x200B;をすばやくペイントする場合などに特に便利です。
 
-これらのツールは、*筆圧*&#x200B;などのペン入力をサポートしています。 ペンディスプレイを利用するには、[2Dビュー](../../../interface/2d-view/2d-view.md)パネルのドッキングを[解除](../../../interface/customizing-your-wor/customizing-your-workspace.md)し、配置して、ペイントに適した任意の構成にサイズ変更します。
+これらのツールは、*ペン圧力*&#x200B;を含むペン入力をサポートしています。 ペンディスプレイを利用するには、[2D ビュー](../../../interface/2d-view/2d-view.md)パネルのドッキングを[解除](../../../interface/customizing-your-wor/customizing-your-workspace.md)し、配置して、ペイントに適した任意の構成にサイズ変更します。
 
-編集は、*個別に取り消し*&#x200B;できます。画像を編集している間、[ヒストグラム](../../../interface/2d-view/2d-view.md)パネル、[タイル表示](../../../interface/2d-view/2d-view.md)、[背景画像](../../../interface/2d-view/2d-view.md)など、2Dビューパネルのその他すべての機能は&#x200B;*利用*&#x200B;できます。
+編集内容は、*個別に取り消し*&#x200B;できます。画像を編集している間も、[ヒストグラム](../../../interface/2d-view/2d-view.md)パネル、[タイル表示](../../../interface/2d-view/2d-view.md)、[背景画像](../../../interface/2d-view/2d-view.md)など、2D ビューパネルの他のすべての機能が&#x200B;*利用*&#x200B;できます。
 
 >[!IMPORTANT]
 >
-> *のみ*&#x200B;を[新規または読み込み](../../../resources/importing-linking-and-new/importing-linking-and-new-resources.md)の&#x200B;*8ビット* [ビットマップリソース](../../../resources/bitmap-resource/bitmap-resource.md)にペイントできます。
+> [新規またはインポート](../../../resources/importing-linking-and-new/importing-linking-and-new-resources.md)の&#x200B;*8ビット* [ビットマップリソース](../../../resources/bitmap-resource/bitmap-resource.md)で&#x200B;*のみ*&#x200B;をペイントできます。
 
 >[!WARNING]
 >
 > **Windowsのみ**
 > 
-> タブレットユーザーは、最も信頼性の高いエクスペリエンスを実現するために、次のページで説明されている設定を適用する必要があります： [ペンとタブレットの構成](https://docs.substance3d.com/display/SPDOC/Configuring+Pens+and+Tablets)
+> タブレットユーザーは、最も信頼性の高い操作を行うために、次のページに記載されている設定を適用する必要があります： [ペンとタブレットの構成](https://docs.substance3d.com/display/SPDOC/Configuring+Pens+and+Tablets)
 
 ![新しいビットマップダイアログ](bitmap-painting-tools.resources/2dview-paintingtools-new-bitmap.png "新しいビットマップダイアログ"){width="512px"}
 
 ## ペイントツールの有効化
 
-ビットマップに関する次の条件が満たされると、[2Dビュー](../../../interface/2d-view/2d-view.md)パネルでペイントツールが自動的に有効になります。
+ビットマップに関する次の条件が満たされると、[2D ビュー](../../../interface/2d-view/2d-view.md)パネルでペイントツールが自動的に有効になります。
 
 * ビットマップは[新規またはインポートされた](../../../resources/importing-linking-and-new/importing-linking-and-new-resources.md)リソースです
 * ビットマップは&#x200B;*8ビット*&#x200B;精度です
-* ビットマップが[2Dビュー](../../../interface/2d-view/2d-view.md)パネルに表示されます
+* ビットマップが[2D ビュー](../../../interface/2d-view/2d-view.md)パネルに表示されます
 
 *新しい*&#x200B;ビットマップは、次の方法で作成できます：
 
-* [エクスプローラー](../../../interface/the-explorer-window/the-explorer-window.md)パネルで、*SBSパッケージ*&#x200B;のRMBまたはパッケージ内の&#x200B;*フォルダー*&#x200B;をクリックしてコンテキストメニューを開き、<b>新規</b>サブメニューを開いて、<b>ビットマップ</b>オプションを選択します
+* [エクスプローラー](../../../interface/the-explorer-window/the-explorer-window.md)パネルで、*SBSパッケージ*&#x200B;のRMBまたはパッケージ内の&#x200B;*フォルダー*&#x200B;をクリックしてコンテキストメニューを開き、<b>新規</b>サブメニューを開いて、「<b>ビットマップ</b>」オプションを選択します
 * [グラフ](../../../interface/the-graph-view/the-graph-view.md)で、[ビットマップノード](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md)を作成し、コンテキストメニューの<b>新しいリソースから…</b>オプションを選択します
 
 <b>新しいビットマップ</b>ウィンドウが開き、新しいビットマップリソースの&#x200B;*名前*、*解像度*&#x200B;および&#x200B;*背景色*&#x200B;を設定できます。
@@ -69,9 +67,9 @@ ht-degree: 0%
 
 ## ツールバー
 
-ペイントツールとオプションは、[2Dビュー](../../../interface/2d-view/2d-view.md)パネルの&#x200B;*ツールバー*&#x200B;に配置されています。 これらのツールバーは、*ハンドル*&#x200B;を<b>LMB</b>でクリックして押したままにすると、*パネルの任意の側*&#x200B;に移動したり、*フローティングツールバー*&#x200B;として移動したりできます（3行で表示）。次に、目的の場所で<b>LMB</b>を離します。
+ペイントツールとオプションは、[2D ビュー](../../../interface/2d-view/2d-view.md)パネルの&#x200B;*ツールバー*&#x200B;に配置されています。 これらのツールバーは、*ハンドル*&#x200B;を<b>LMB</b>でクリックして押したままにすると、*パネルの任意の側*&#x200B;に再配置したり、*フローティングツールバー*&#x200B;として表示したりできます（3行で表示）。その後、目的の場所で<b>LMB</b>を離します。
 
-ペイントツールが有効になっている場合、[ツール選択ツールバー](#bitmappaintingtools-toolselectiontoolbar)とツールオプションツールバーの2つのツールバーが表示されます。これらのツールバーについて以下に説明します。
+ペイントツールが有効になっている場合、[ツール選択ツールバー](#tool-selection-toolbar)とツールオプションツールバーの2つのツールバーが表示されます。これらのツールバーについて以下に説明します。
 
 ## ツール選択ツールバー
 
@@ -89,7 +87,7 @@ ht-degree: 0%
 
 ## ツールオプションツールバー
 
-[ツール選択ツールバー](#bitmappaintingtools-toolselectiontoolbar)で使用可能なツールのオプションは、[2D ビュー](../../../interface/2d-view/2d-view.md)パネルの&#x200B;*上面*&#x200B;に既定で配置されているツールオプションツールバーにあります。
+[ツール選択ツールバー](#tool-selection-toolbar)で使用可能なツールのオプションは、[2D ビュー](../../../interface/2d-view/2d-view.md)パネルの&#x200B;*上面*&#x200B;に既定で配置されているツールオプションツールバーにあります。
 
 <table>
 <tr style="border: 0;">
@@ -99,7 +97,7 @@ ht-degree: 0%
 
 ![](bitmap-painting-tools.resources/2dview-paintingtools-brush-thumb.png) <b>ブラシ選択</b>を使用すると、使用可能なブラシ&#x200B;*プリセット*&#x200B;から&#x200B;*事前設定済み*&#x200B;のブラシを選択し、<b>サイズ</b>と<b>硬さ</b> *（*&#x200B;ブラシエディターの<b>シェイプ</b>セクションを参照）を設定して、ブラシストロークの*プレビュー*を表示できます。
 
-ブラシプリセットは、ブラシエディターで作成および編集し、*ライブラリ*&#x200B;に配置できます。 このパネルに表示されるブラシプリセットは、読み込まれたすべてのブラシプリセットライブラリの&#x200B;*合計*&#x200B;です。 これらのライブラリは、![](bitmap-painting-tools.resources/2dview-paintingtools-brushpresets-library.png) <b>ブラシライブラリ</b>メニューにアクセスして管理できます（ブラシエディターの<b>プリセット</b>セクションを参照）
+ブラシプリセットは、ブラシエディタで作成および編集し、*ライブラリ*&#x200B;に配置できます。 このパネルに表示されるブラシプリセットは、読み込まれているすべてのブラシプリセットライブラリの&#x200B;*合計*&#x200B;です。 これらのライブラリは、![](bitmap-painting-tools.resources/2dview-paintingtools-brushpresets-library.png) <b>ブラシライブラリ</b>メニューにアクセスして管理できます（ブラシエディターの<b>プリセット</b>セクションを参照）
 
 ![](bitmap-painting-tools.resources/2dview-paintingtools-brushpresets-previewbkgd.png) <b>背景色を選択</b>ボタンを使用すると、*ブラシストロークプレビュー*&#x200B;の背景色を変更できます。
 
@@ -124,7 +122,7 @@ ht-degree: 0%
 
 ブラシをカスタマイズして<b>ブラシプリセット</b>として保存すると、![](bitmap-painting-tools.resources/2dview-paintingtools-editor-currentpreset.png) <b>ブラシプリセットリスト</b>と![](bitmap-painting-tools.resources/2dview-paintingtools-brush-thumb.png) <b>ブラシ選択</b>パネルで使用できます。
 
-プリセットを作成するには、以下のプロパティを好みに合わせて設定し、![](bitmap-painting-tools.resources/2dview-paintingtools-editor-addpreset.png) <b>「ブラシプリセットを追加」 </b>ボタンをクリックして、<b>プリセット名</b>ウィンドウでブラシ名を設定します。 新しいプリセットは、<b>ブラシプリセットリスト</b>で自動的に選択されるようになり、現在の新しい設定でいつでも![](bitmap-painting-tools.resources/2dview-paintingtools-editor-updatepreset.png) <b>更新</b>したり、![](bitmap-painting-tools.resources/2dview-paintingtools-editor-deletepreset.png) <b>削除</b>したりできます。
+プリセットを作成するには、以下のプロパティを設定し、![](bitmap-painting-tools.resources/2dview-paintingtools-editor-addpreset.png) <b>「ブラシプリセットを追加」 </b>ボタンをクリックして、<b>プリセット名</b>ウィンドウでブラシ名を設定します。 新しいプリセットは、<b>ブラシプリセットリスト</b>で自動的に選択されるようになり、現在の新しい設定でいつでも![](bitmap-painting-tools.resources/2dview-paintingtools-editor-updatepreset.png) <b>更新</b>したり、![](bitmap-painting-tools.resources/2dview-paintingtools-editor-deletepreset.png) <b>削除</b>したりできます。
 
 プリセットは、*ライブラリ*&#x200B;に整理されて保存されます。このライブラリは、![](bitmap-painting-tools.resources/2dview-paintingtools-editor-presetlibrary.png) <b>ブラシライブラリ</b>メニューで管理できます。
 
@@ -158,9 +156,9 @@ ht-degree: 0%
 
 * *多角形*: *カスタマイズ可能*&#x200B;な数の稜線と角度を持つ直線シェイプです
 
-<b>エッジ数</b>（*ポリゴン*&#x200B;図形のみ）：多角形の&#x200B;*面*&#x200B;の数を選択できます
+<b>エッジの数</b>（*ポリゴン*&#x200B;図形のみ）：多角形の&#x200B;*面*&#x200B;の数を選択できます
 
-<b>内半径</b>（*多角形*&#x200B;図形のみ）：面&#x200B;*中点*&#x200B;と図形の中心の間の距離を制御し、*星*&#x200B;パターンを効果的に作成します
+<b>内半径</b>（*多角形*&#x200B;図形のみ）:面&#x200B;*中点*&#x200B;と図形の中心との間隔を制御し、*星*&#x200B;のパターンを効果的に作成します
 
 <b>硬さ</b>：図形の&#x200B;*フェード半径*&#x200B;を定義します
 

@@ -1,41 +1,39 @@
 ---
 helpx_url: "https://helpx.adobe.com/jp/substance-3d-designer/interface/2d-view/color-sampler.html"
-breadcrumb-title: ''
-description: 2DビューのカラーSamplerツールを使用して、テクスチャから色をサンプリングし、正確に色をマッチングします。
+breadcrumb-title: ""
+description: 2D ビューでカラーSamplerツールを使用して、テクスチャからカラーをサンプリングし、正確にカラーマッチングを行います。
 helpx_creative_field: ""
 helpx_description: Designer > Interface > 2D view > Color sampler tool
 helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: カラーサンプラーツール
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: c7bf2522b15bef308d1471ca234c6619091f95fc
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: d570940b578528008f7924aa66dc339fb468e76a
 workflow-type: tm+mt
 source-wordcount: '406'
 ht-degree: 0%
-
 ---
-
 
 # カラーサンプラーツール
 
 ![カラーサンプラーツール](color-sampler.resources/color-sampler-demo.png "カラーサンプラーツール"){zoomable="yes"}
 
-カラーSamplerツールを使用すると、パラメーターを微調整したり、ノードを切り替えたりしながら、[2Dビュー](../../../interface/2d-view/2d-view.md)で<b>指定のピクセルの値をトラッキング</b>できます。
+カラーSamplerツールを使用すると、パラメーターを微調整したり、ノードを切り替えたりするときに、[2D ビュー](../../../interface/2d-view/2d-view.md)の<b>特定のピクセルの値</b>を追跡できます。
 
-ビューポートにピンを配置し、その位置のピクセルのカラーと位置をサンプリングします。
+ビューポートにピンを配置し、その場所にあるピクセルのカラーと位置をサンプリングします。
 
 ## ツールの使用
 
 ツールにアクセスして使用するには、次の手順に従います。
 
-1. 2Dビューツールバーの![](color-sampler.resources/color-sampler-information-button.png) <b>情報</b>ボタンをクリックして、情報ドックとツールバーを開きます
+1. 2D ビューツールバーの![](color-sampler.resources/color-sampler-information-button.png) <b>情報</b>ボタンをクリックして、情報ドックとツールバーを開きます
 1. 情報ツールバーの![](color-sampler.resources/color-sampler-tool-icon.png) <b>カラーSamplerツール</b>をクリックします
-1. ビューポートで、サンプルする特定のピクセルをクリックして![](color-sampler.resources/color-sampler-pin-icon.png) <b>ピン</b>を配置します
+1. ビューポートで、サンプルするピクセルをクリックして![](color-sampler.resources/color-sampler-pin-icon.png) <b>ピン</b>を配置します
 1. 情報ドックの専用セクションでサンプル値を確認します
 1. ツールの操作が完了したら、![](color-sampler.resources/color-sampler-remove-pin.png) <b>削除</b>ボタンをクリックして、ビューポートからピンを削除します。\
-   ピンを削除するには、ピンのRMBをクリックして、コンテキストメニューで「削除」アクションを選択します。
+   ピンを削除するには、RMBをクリックしてコンテキストメニューから「削除」アクションを選択します。
 
 以下に、このツールの動作を示します。
 
@@ -44,7 +42,7 @@ ht-degree: 0%
 *クリックして拡大*
 
 +++サンプルされたRGBA値のコピー
-サンプリングした値をコピーするには、ピンのRMBをクリックし、コンテキストメニューで「RGBA値をコピー」アクションを選択します。
+サンプルした値をコピーするには、ピンの「RMB」をクリックし、コンテキストメニューで「RGBA値をコピー」を選択します。
 
 コピーされた値は、カラーサムネイルを使用して<b>パラメーターに貼り付けることができます</b>。
 
@@ -62,7 +60,7 @@ ht-degree: 0%
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70.00%" style="border: 0;" valign="top">
 
 情報は3種類の形式と2種類の形式にグループ化されています。
 
@@ -74,7 +72,7 @@ ht-degree: 0%
   整数/浮動小数点
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30.00%" style="border: 0;" valign="top">
 
 ![サンプル情報](color-sampler.resources/color-sampler-information.png "サンプル情報"){zoomable="yes"}
 

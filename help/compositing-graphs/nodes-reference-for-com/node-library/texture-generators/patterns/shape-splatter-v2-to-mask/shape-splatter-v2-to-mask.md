@@ -1,7 +1,7 @@
 ---
 title: スプラッタv2をマスクにシェイプ
 description: Designer > Substance合成グラフ >ノードリファレンスSubstance合成のグラフ > Node library > Generator > Pattern > Shape splatter v2 to mask
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: c430e734c4e1174e6e2be3d59d2eca894de84264
 workflow-type: tm+mt
 source-wordcount: '621'
 ht-degree: 0%
@@ -38,9 +38,9 @@ ht-degree: 0%
 
 >[!TIP]
 > 
-> [**&#39;ラスティボルト&#39;** マテリアルサンプル](../../../../../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/working-with-sdf-functions.md#material-sample)は、Shape splatter v2ノードの使用を開始するために使用できます。
+> [**&#39;ラスティボルト&#39;** マテリアルサンプル](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md#material-sample)は、Shape splatter v2ノードの使用を開始するために使用できます。
 > 
-> SDF 関数に関する概念やワークフローについて詳しくは、専用ページ（[SDF 関数の操作](../../../../../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/working-with-sdf-functions.md)）を参照してください
+> SDF 関数に関する概念やワークフローについて詳しくは、専用ページ（[SDF 関数の操作](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)）を参照してください
 
 <a name="inputs"></a>
 

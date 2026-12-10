@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/jp/substance-3d-designer/interface/the-library/managing-custom-content-and-filters.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Substance 3D Designerライブラリでカスタムコンテンツとフィルターを管理し、整理されたアセットにアクセスする方法について説明します。
 helpx_creative_field: ""
 helpx_description: Designer > Interface > The Library > Managing custom content and filters
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: カスタムコンテンツとフィルターの管理
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 2a6e26cc03e887569a518cadd171ae1b51ae6abd
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 6fd5e0c050832186f4395b8b2e99b252b47d6c4b
 workflow-type: tm+mt
 source-wordcount: '912'
 ht-degree: 0%
-
 ---
-
 
 # カスタムコンテンツとフィルターの管理
 
@@ -26,7 +24,7 @@ ht-degree: 0%
 
 [カスタムコンテンツをライブラリに追加](../../../interface/preferences-window/project-settings/project-settings.md)した後、*検出可能*&#x200B;にする必要があります。
 
-このライブラリでは、コンテンツをフィルター処理したり、検索で見つけたりするために、コンテンツを識別するために多数の&#x200B;*データポイント*&#x200B;が使用されます。 これらの計測項目には、次のものがあります。
+このライブラリでは、コンテンツを識別し、検索でフィルタリングを表示するために、多数の&#x200B;*データポイント*&#x200B;を使用します。 これらの計測項目には、次のものがあります。
 
 * 名前
 * 拡張子
@@ -42,7 +40,7 @@ ht-degree: 0%
 
 ## グラフ属性
 
-グラフのプロパティの[属性](../../../compositing-graphs/graph-parameters/graph-parameters.md)セクションにあるデータセットを使用して、[SBS](../../../getting-started/overview/overview.md)および[SBSAR](../../../getting-started/overview/overview.md)ファイルに含まれているグラフをライブラリで&#x200B;*フィルターおよび検索*&#x200B;できます。 これらの属性の一部は、他の[リソースの種類](../../../resources/resources.md)でも設定できます。
+ライブラリのプロパティの[属性](../../../compositing-graphs/graph-parameters/graph-parameters.md)セクションにあるデータセットを使用して、[SBS](../../../before-you-start/overview/overview.md)ファイルと[SBSAR](../../../before-you-start/overview/overview.md)ファイルに含まれているグラフを&#x200B;*フィルターしてグラフ内で検索*&#x200B;できます。 これらの属性の一部は、他の[リソースの種類](../../../resources/resources.md)でも設定できます。
 
 ## カスタムフィルターとフォルダー
 
@@ -78,9 +76,9 @@ ht-degree: 0%
 
 ![カスタムフィルターエディション](managing-custom-content-and-filters.resources/library-filters-edit.png "カスタムフィルターエディション")
 
-通常、**フィルター**&#x200B;は、フィルターの目的を達成するために&#x200B;*条件*&#x200B;が設定されている必要があります。 これらの条件は、次の条件を使用して設定されます。
+通常、**フィルター**&#x200B;には、フィルタリング目的を達成するための&#x200B;*条件*&#x200B;を設定する必要があります。 これらの条件は、次の条件を使用して設定されます。
 
-* **リソースの種類**: [グラフ](../../../compositing-graphs/substance-compositing-graphs.md)など、特定の[リソースの種類](../../../resources/resources.md)を設定します
+* **リソースの種類**: [リソース](../../../compositing-graphs/substance-compositing-graphs.md)など、固有の[グラフの種類](../../../resources/resources.md)を設定します
 * 条件を適用する&#x200B;**属性** – 上の一覧を参照
 * **条件ロジック**：正、負、部分、および全体の一致を含む結果をフィルターに含めることができます
 * **条件キーワード：** **属性**&#x200B;および&#x200B;**条件ロジック**&#x200B;の条件がテストされる文字列です。 空白のままにすると、この2つの条件に一致するすべてのリソースが含まれます
@@ -97,9 +95,9 @@ ht-degree: 0%
 
 * 既定のライブラリの一般的な規則は、<b>Folder</b>が<b>Category</b>属性に一覧表示され、<b>Filter</b>の名前は<b>Tag</b>属性によって決定されます
 * 既定のライブラリと混在するカスタムノードは、*明示的に*&#x200B;する場合以外は作成しないでください。 一致する場合、ノード&#x200B;*は既定のフィルターの下に表示されます*&#x200B;このため、これを回避するには、*別のタグ付け/名前付けシステム*&#x200B;を使用する必要があります
-* *一意*&#x200B;の&#x200B;*プロジェクト単位*&#x200B;の識別子を使用します。 すべてのプロジェクトで&#x200B;*一貫*&#x200B;している限り、これらは任意の場所（例： <b>説明</b>、<b>カテゴリ</b>、<b>ユーザーデータ</b>）に配置できます。 これにより、コンテンツ&#x200B;*をプロジェクト別*&#x200B;で簡単に検索およびフィルターできます
-* <b>Author</b>属性を使用すると、バージョン管理レコードを掘り下げることなく、コンテンツの最初の責任者を追跡できます
-* <b>アイコン</b>を効率的に作成するには、[アイコン](../../../compositing-graphs/graph-parameters/graph-parameters.md)グラフ属性の<b>生成</b>オプションを使用するか、グラフ[テンプレート](../../../interface/preferences-window/project-settings/project-settings.md)を作成して生成します。 これにより、一貫性を確保し、作成作業を節約できます。 すべてのデフォルトのライブラリアイコンは、このようにしてDesigner内で作成されました。
+* *一意*&#x200B;の&#x200B;*プロジェクトごと*&#x200B;の識別子を使用します。 すべてのプロジェクトで&#x200B;*一貫*&#x200B;している限り、これらは任意の場所（例： <b>説明</b>、<b>カテゴリ</b>、<b>ユーザーデータ</b>）に配置できます。 これにより、*プロジェクト別*&#x200B;のコンテンツを検索し、フィルタリングを取得することがより簡単になります
+* <b>Author</b>属性を使用すると、バージョン管理レコードを掘り下げることなく、コンテンツの最初の責任者を管理できます
+* <b>アイコン</b>を効率的に作成するには、[Icon](../../../compositing-graphs/graph-parameters/graph-parameters.md) グラフ属性の<b>Generate</b>オプションを使用するか、グラフ [template](../../../interface/preferences-window/project-settings/project-settings.md)を作成してアイコンを生成します。 これにより、一貫性を確保し、作成作業を節約できます。 すべてのデフォルトのライブラリアイコンは、このようにしてDesigner内で作成されました。
 
 ### 様々な範囲のコンテンツの管理
 

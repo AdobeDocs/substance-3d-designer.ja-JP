@@ -10,9 +10,9 @@ helpx_tags: ""
 title: 環境設定
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 8822ab86999c970650785988f1fb7464fba9ae21
 workflow-type: tm+mt
-source-wordcount: '1973'
+source-wordcount: '1987'
 ht-degree: 1%
 ---
 
@@ -47,19 +47,19 @@ ht-degree: 1%
 
 |  |  |
 | --- | --- |
-| **アプリケーションの言語を選択してください** *既定：システム* | この設定は、アプリケーションインターフェイスで使用される言語を定義します。 &#39;*System*&#39;オプションは、システム言語設定から言語を自動検出します。 利用可能な言語は、[必要システム構成](../../getting-started/system-requirements/system-requirements.md)に記載されています。  **注意：**&#x200B;この設定の変更は、アプリケーションの再起動後にのみ有効になります。 |
+| **アプリケーションの言語を選択してください** *既定：システム* | この設定は、アプリケーションインターフェイスで使用される言語を定義します。 &#39;*System*&#39;オプションは、システム言語設定から言語を自動検出します。 利用可能な言語は、[必要システム構成](../../before-you-start/system-requirements/system-requirements.md)に記載されています。  **注意：**&#x200B;この設定の変更は、アプリケーションの再起動後にのみ有効になります。 |
 
 ### ビュー
 
 |  |  |
 | --- | --- |
-| <b>ビューのズームを反転する</b>  *既定：未確認* | オンにすると、[2D ビュー](../../interface/2d-view/2d-view.md)、[3D ビュー](../../interface/3d-view/3d-view.md)および[グラフ](../../interface/the-graph-view/the-graph-view.md)のズームコントロールが反転されます。 |
+| <b>ビューでズームを反転する</b><br>既定：選択しない | オンにすると、[2D ビュー](../../interface/2d-view/2d-view.md)、[3D ビュー](../../interface/3d-view/3d-view.md)および[グラフ](../../interface/the-graph-view/the-graph-view.md)のズームコントロールが反転されます。 |
 
 ### パス
 
 |  |  |
 | --- | --- |
-| <b>パスの保存/書き出し</b>  *既定：最後のパス* | 提案された保存/書き出しパスが最後に選択したパスであるか、[SBSパッケージ](../../getting-started/overview/overview.md)のパスであるかを確認します。 最後に選択したパスは、セッション間で保存されます。 |
+| <b>パスの保存/書き出し</b>  *既定：最後のパス* | 提案された保存/書き出しパスが最後に選択したパスであるか、[SBSパッケージ](../../before-you-start/overview/overview.md)のパスであるかを確認します。 最後に選択したパスは、セッション間で保存されます。 |
 | <b>一時フォルダー</b>  *既定：システムOSによって異なるパス* | グラフのイメージデータが割り当てられたメモリプール（<b>メモリ>イメージキャッシュ</b>を参照）を超えると、オーバーフローしたデータがディスクに書き込まれます。 この設定では、オーバーフローしたイメージキャッシュデータが書き込まれる場所を定義できます。   この場所は、現在開いているSBSパッケージのコピーを、最後に手動で保存した後に行われた最新の更新内容と共に保存するためにも使用されます。 |
 
 ### メモリ
@@ -73,10 +73,10 @@ ht-degree: 1%
 
 |  |  |
 | --- | --- |
-| <b>メモリ予算</b>  *既定：自動* | この割り当ては、システムメモリプール全体の約75 %に対して自動的に計算されます。 この値を手動で設定するには、&#39;*カスタム*&#39;オプションを選択し、隣接する入力フィールドに値を設定します。 |
+| <b>メモリの予算</b><br>既定：自動 | この割り当ては、システムメモリプール全体の約75 %に対して自動的に計算されます。 この値を手動で設定するには、&#39;*カスタム*&#39;オプションを選択し、隣接する入力フィールドに値を設定します。 |
 
 ディスクへの書き込みは、システムメモリへの書き込みよりも&#x200B;*桁遅く*&#x200B;なります。 そのため、オーバーフローしたデータを一時フォルダーに書き込む必要があるため、グラフのレンダリング時間は&#x200B;*指数関数的に増加*&#x200B;します。\
-これを防ぐために、グラフのメモリ使用量を減らすための推奨事項についてドキュメントの「[Performance Optimization Guidelines](../../best-practices/performance-optimization/performance-optimization-guidelines.md)」セクションを参照することをお勧めします。
+これを防ぐために、グラフのメモリ使用量を減らすための推奨事項についてドキュメントの「[Performance Optimization Guidelines](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md)」セクションを参照することをお勧めします。
 
 #### ジョブスケジューラー
 
@@ -85,7 +85,7 @@ ht-degree: 1%
 
 |  |  |
 | --- | --- |
-| <b>メモリ予算</b>  *既定：自動* | この割り当ては、システムメモリプール全体の約10%に対して自動的に計算されます。 この値を手動で設定するには、&#39;*カスタム*&#39;オプションを選択し、隣接する入力フィールドに値を設定します。 |
+| <b>メモリの予算</b><br>既定：自動 | この割り当ては、システムメモリプール全体の約10%に対して自動的に計算されます。 この値を手動で設定するには、&#39;*カスタム*&#39;オプションを選択し、隣接する入力フィールドに値を設定します。 |
 
 ### ユーザーインターフェイス
 
@@ -109,7 +109,7 @@ ht-degree: 1%
 
 |  |  |
 | --- | --- |
-| <b>.sbsarに公開したり、別のアプリケーションに送信したりするときに、常に.sbsファイルを保存する</b>  *既定： True* | [公開時](../../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)または別のアプリケーションへの送信時に、SBSパッケージの自動保存を制御します。 |
+| <b>.sbsarに発行したり、別のアプリケーションに送信したりするときに、.sbsファイルを常に保存する</b><br>既定： True | [公開時](../../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)または別のアプリケーションへの送信時に、SBSパッケージの自動保存を制御します。 |
 
 ### クッカー
 
@@ -125,7 +125,7 @@ ht-degree: 1%
 
 >[!NOTE]
 >
-> グラフのメモリ使用量を減らすための推奨事項については、ドキュメントの「[Performance Optimization Guidelines](../../best-practices/performance-optimization/performance-optimization-guidelines.md)」セクションを参照することをお勧めします。
+> グラフのメモリ使用量を減らすための推奨事項については、ドキュメントの「[Performance Optimization Guidelines](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md)」セクションを参照することをお勧めします。
 
 ## プロジェクト
 
@@ -137,32 +137,33 @@ ht-degree: 1%
 
 |  |  |
 | --- | --- |
-| <b>Tabキーでノードメニューを表示</b>  *既定：確認済み* | オンにすると、&#39;Tab&#39;キーは<b>ノードメニュー</b>を開き、&#39;Space&#39;キーの機能を複製します。 |
-| <b>コネクターをクリックしてドラッグすることでノードの作成を有効にする</b>  *既定：確認済み* | オンにした場合、任意のコネクターをクリックしたときに、カーソルをドラッグしてグラフの空き領域で作成されたリンクを離すと、<b>ノードメニュー</b>が表示されます。   メニューは、クリックされたコネクターの種類に応じて&#x200B;*フィルター処理*&#x200B;されます。 つまり、クリックしたノードと互換性のあるコネクターのみが表示されます。 |
-| <b>グラフを開くときに3Dビューで出力を表示する</b>  *既定：確認済み* | オンにすると、グラフを開いたときに、すべてのグラフ出力が[3D ビュー](../../interface/3d-view/3d-view.md)に自動的に適用されます。   また、[Output](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md)ノードに至るストリームの一部であるすべてのノードをレンダリングする効果もあります。 |
+| <b>Tabキーでノードメニューを表示</b><br>既定：オン | オンにすると、&#39;Tab&#39;キーは<b>ノードメニュー</b>を開き、&#39;Space&#39;キーの機能を複製します。 |
+| <b>ノードをクリックしてドラッグすることでコネクターの作成を有効にする</b><br>既定：オン | オンにした場合、任意のコネクターをクリックしたときに、カーソルをドラッグしてグラフの空き領域で作成されたリンクを離すと、<b>ノードメニュー</b>が表示されます。   メニューは、クリックされたコネクターの種類に応じて&#x200B;*フィルター処理*&#x200B;されます。 つまり、クリックしたノードと互換性のあるコネクターのみが表示されます。 |
+| <b>グラフを開くときに3Dビューで出力を表示する</b><br>既定：オン | オンにすると、グラフを開いたときに、すべてのグラフ出力が[3D ビュー](../../interface/3d-view/3d-view.md)に自動的に適用されます。   また、[Output](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md)ノードに至るストリームの一部であるすべてのノードをレンダリングする効果もあります。 |
+| <b>新しいフレームを作成するときにランダムな色を使用する</b><br>既定：オン | オンにすると、任意のグラフの新しいフレームでランダムな色相が使用されます。 オフにすると、デフォルトの青い色相が使用されます。 |
 
 ### Substance 合成グラフ
 
 |  |  |
 | --- | --- |
-| <b>グラフを開くときに、すべてのノードのサムネイルを自動的に計算する</b>  *既定：確認済み* | オンにすると、グラフの読み込み時にすべてのノードサムネールが自動的にレンダリングされます。 |
-| <b>グラフを開くときに2D ビューの出力を表示する</b>  *既定：確認済み* | オンにすると、最初のグラフ出力を開いたときに、そのグラフが[2D ビュー](../../interface/2d-view/2d-view.md)に自動的に表示されます。 これには、[Output](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md)ノードに至るストリームの一部であるすべてのノードをレンダリングする効果もあります。 |
-| <b>新しく作成された合成ノードを自動的に表示します</b>  *既定：確認済み* | オンにすると、[2D ビュー](../../interface/2d-view/2d-view.md)が自動的に更新され、新しく作成されたノードの出力が表示されます。 |
-| <b>カラー/グレースケール変換ノードを自動的に挿入する</b>  *既定：未確認* | オンにすると、*特定のノードを配置*&#x200B;して適切な変換を実行することで、カラー/グレースケール接続の種類の不一致を自動的に解決します。   *グレースケール*&#x200B;出力（グレーコネクター）が&#x200B;*Color*&#x200B;入力（イエローコネクター）に接続されている場合、[グラデーションマップ](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/gradient-map/gradient-map.md)ノードが2つのコネクターの間に自動的に配置されます。   *カラー*&#x200B;出力（イエローのコネクター）が&#x200B;*グレースケール*&#x200B;入力（グレーのコネクター）に接続されている場合、[グレースケール変換](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/grayscale-conversion/grayscale-conversion.md) コネクターが2つのノードの間に自動的に配置されます。 |
-| <b>コンテキストでグラフの編集を有効にする</b>  *既定：未確認* | 既定では、[ノード](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md)で参照されているグラフを右クリックして[<b>参照を開く</b>]をクリックすると、そのインスタンス化が読み込まれ、*編集されています。*   オンにすると、現在のグラフによってインスタンス&#x200B;*に渡されたグラフを使用して、インスタンス*&#x200B;によって参照される情報を編集できます。 これを行うには、インスタンス化を右クリックして<b>[参照をコンテキストで開く]</b>を選択するか、Ctrl+Eキーを押します。   つまり、インスタンス化されたグラフは、そのインスタンス化されたグラフのコンテキストで編集できます。 これは、編集がグラフに与える影響を確認する場合に非常に便利です。 以下の例を参照してください。  **注意：**&#x200B;コンテキスト内で編集を使用している場合、[グラフプロパティ](../../compositing-graphs/graph-parameters/graph-parameters.md)の<b>プレビュー</b>と<b>プリセット</b>のタブは&#x200B;*無効*&#x200B;です。 |
+| <b>グラフを開くときに、すべてのノードのサムネイルを自動的に計算する</b><br>既定：オン | オンにすると、グラフの読み込み時にすべてのノードサムネールが自動的にレンダリングされます。 |
+| <b>グラフを開くときに2D ビューの出力を表示する</b><br>既定：オン | オンにすると、最初のグラフ出力を開いたときに、そのグラフが[2D ビュー](../../interface/2d-view/2d-view.md)に自動的に表示されます。 これには、[Output](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md)ノードに至るストリームの一部であるすべてのノードをレンダリングする効果もあります。 |
+| <b>新しく作成した合成ノードを自動的に表示</b><br>既定：オン | オンにすると、[2D ビュー](../../interface/2d-view/2d-view.md)が自動的に更新され、新しく作成されたノードの出力が表示されます。 |
+| <b>カラー/グレースケール変換ノードを自動的に挿入する</b><br>既定：選択しない | オンにすると、*特定のノードを配置*&#x200B;して適切な変換を実行することで、カラー/グレースケール接続の種類の不一致を自動的に解決します。   *グレースケール*&#x200B;出力（グレーコネクター）が&#x200B;*Color*&#x200B;入力（イエローコネクター）に接続されている場合、[グラデーションマップ](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/gradient-map/gradient-map.md)ノードが2つのコネクターの間に自動的に配置されます。   *カラー*&#x200B;出力（イエローのコネクター）が&#x200B;*グレースケール*&#x200B;入力（グレーのコネクター）に接続されている場合、[グレースケール変換](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/grayscale-conversion/grayscale-conversion.md) コネクターが2つのノードの間に自動的に配置されます。 |
+| <b>コンテキストでグラフの編集を有効にする</b><br>既定：選択なし | 既定では、[ノード](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md)で参照されているグラフを右クリックして[<b>参照を開く</b>]をクリックすると、そのインスタンス化が読み込まれ、*編集されています。*   オンにすると、現在のグラフによってインスタンス&#x200B;*に渡されたグラフを使用して、インスタンス*&#x200B;によって参照される情報を編集できます。 これを行うには、インスタンス化を右クリックして<b>[参照をコンテキストで開く]</b>を選択するか、Ctrl+Eキーを押します。   つまり、インスタンス化されたグラフは、そのインスタンス化されたグラフのコンテキストで編集できます。 これは、編集がグラフに与える影響を確認する場合に非常に便利です。 以下の例を参照してください。  **注意：**&#x200B;コンテキスト内で編集を使用している場合、[グラフプロパティ](../../compositing-graphs/graph-parameters/graph-parameters.md)の<b>プレビュー</b>と<b>プリセット</b>のタブは&#x200B;*無効*&#x200B;です。 |
 
 <table>
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-![コンテキスト内の編集が無効になりました](preferences-window.resources/substance3ddesigner_incontext_no.gif "コンテキスト内の編集が無効になりました")
+![コンテキスト内の編集が無効になりました](preferences-window.resources/in-context-editing-disabled.gif "コンテキスト内の編集が無効になりました")
 
 *参照を開く*
 
 </td>
 <td style="border: 0;" valign="top">
 
-![コンテキスト内の編集が有効になりました](preferences-window.resources/substance3ddesigner_incontext_yes.gif "コンテキスト内の編集が有効になりました")
+![コンテキスト内の編集が有効になりました](preferences-window.resources/in-context-editing-enabled.gif "コンテキスト内の編集が有効になりました")
 
 *コンテキスト内の参照を開く*
 
@@ -176,8 +177,8 @@ ht-degree: 1%
 
 |  |  |
 | --- | --- |
-| <b>既定で非表示になっている環境</b>  *既定：確認済み* | [環境](../../interface/3d-view/3d-view.md)の既定の表示設定を決定します。 非表示にすると、3D ビューの背景が&#x200B;*単色*&#x200B;に置き換えられます。 |
-| <b>ビューポートの拡大/縮小</b>  *既定：自動* | ディスプレイの拡大・縮小が使用される際の3D ビューのレンダリング解像度の拡大・縮小を制御します。<ul data-preserve-html="true"> <li data-preserve-html="true"><i>自動</i>:レンダリング解像度は<i>拡大縮小</i>の表示解像度に基づいています</li> <li data-preserve-html="true"><i>なし</i>:レンダリング解像度は<i>ネイティブ</i>の表示解像度に基づいています</li> </ul> |
+| <b>既定で環境が非表示になっています</b><br>既定：オン | [環境](../../interface/3d-view/3d-view.md)の既定の表示設定を決定します。 非表示にすると、3D ビューの背景が&#x200B;*単色*&#x200B;に置き換えられます。 |
+| <b>ビューポートの拡大/縮小</b><br>既定：自動 | ディスプレイの拡大・縮小が使用される際の3D ビューのレンダリング解像度の拡大・縮小を制御します。<ul data-preserve-html="true"> <li data-preserve-html="true"><i>自動</i>:レンダリング解像度は<i>拡大縮小</i>の表示解像度に基づいています</li> <li data-preserve-html="true"><i>なし</i>:レンダリング解像度は<i>ネイティブ</i>の表示解像度に基づいています</li> </ul> |
 
 ### OpenGL
 
@@ -189,7 +190,7 @@ ht-degree: 1%
 
 |  |  |
 | --- | --- |
-| <b>GPU レイトレーシング</b>  *既定：確認済み* | オンにすると、[互換性のあるベイカー](https://experienceleague.adobe.com/ja/docs/substance-3d/bakers/features/gpu-raytracing)のレイトレーシングがGPUで実行されます。   NVIDIA GPUアーキテクチャに応じて、次のGPU レイトレーシングバックエンドがデフォルトになります。<ul data-preserve-html="true"> <li data-preserve-html="true"><i>DXR</i>:チューリング以降</li> <li data-preserve-html="true"><i>Optix</i>:パスカルとマックスウェル</li> </ul>  **注意：** GPUを利用したベイカーについて詳しくは、[Substance Bakers](https://experienceleague.adobe.com/ja/docs/substance-3d/bakers/home)ドキュメントの[GPU レイトレーシング](https://experienceleague.adobe.com/ja/docs/substance-3d/bakers/features/gpu-raytracing)セクションを参照してください。  **ヒント：**&#x200B;アプリケーションを開始して&#x200B;*強制的に*&#x200B;別のGPU レイトレーシングバックエンドを使用する場合は、次の&#x200B;*コマンドライン引数*&#x200B;を使用できます： <ul data-preserve-html="true"> <li data-preserve-html="true"><code>—force-optix</code> :Nvidia Turing以降のGPUでOptixを強制的に使用</li> <li data-preserve-html="true"><code>—force-dxr</code> :Nvidia Pascal GPUでDXRを強制的に使用</li> </ul> |
+| <b>GPU レイトレーシング</b><br>既定：オン | オンにすると、[互換性のあるベイカー](https://experienceleague.adobe.com/ja/docs/substance-3d/bakers/features/gpu-raytracing)のレイトレーシングがGPUで実行されます。   NVIDIA GPUアーキテクチャに応じて、次のGPU レイトレーシングバックエンドがデフォルトになります。<ul data-preserve-html="true"> <li data-preserve-html="true"><i>DXR</i>:チューリング以降</li> <li data-preserve-html="true"><i>Optix</i>:パスカルとマックスウェル</li> </ul>  **注意：** GPUを利用したベイカーについて詳しくは、[Substance Bakers](https://experienceleague.adobe.com/ja/docs/substance-3d/bakers/home)ドキュメントの[GPU レイトレーシング](https://experienceleague.adobe.com/ja/docs/substance-3d/bakers/features/gpu-raytracing)セクションを参照してください。  **ヒント：**&#x200B;アプリケーションを開始して&#x200B;*強制的に*&#x200B;別のGPU レイトレーシングバックエンドを使用する場合は、次の&#x200B;*コマンドライン引数*&#x200B;を使用できます： <ul data-preserve-html="true"> <li data-preserve-html="true"><code>—force-optix</code> :Nvidia Turing以降のGPUでOptixを強制的に使用</li> <li data-preserve-html="true"><code>—force-dxr</code> :Nvidia Pascal GPUでDXRを強制的に使用</li> </ul> |
 
 ## ライブラリ
 

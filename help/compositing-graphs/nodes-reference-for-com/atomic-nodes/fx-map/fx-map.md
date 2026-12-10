@@ -10,10 +10,9 @@ helpx_tags: ""
 title: FX-Map
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
-source-wordcount: '331'
+source-wordcount: '341'
 ht-degree: 1%
 ---
 
@@ -84,7 +83,14 @@ FX-Mapは、画像やパターン入力を繰り返し複製したり再分割�
 
 ## 例
 
-![](fx-map.resources/image2015-9-10-17-28-32.png)
+![](fx-map.resources/fxmap_example.png)
+
+## サンプルプロジェクト
+
+<table style="border: 0">
+{{sample-fx-maps-grid}}
+{{sample-fx-maps-noise}}
+</table>
 
 ## サンプルプロジェクト
 

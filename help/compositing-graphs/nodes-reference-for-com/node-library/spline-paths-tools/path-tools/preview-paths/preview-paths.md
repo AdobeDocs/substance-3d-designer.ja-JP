@@ -1,24 +1,22 @@
 ---
 helpx_url: "https://helpx.adobe.com/jp/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/path-tools/preview-paths.html"
-breadcrumb-title: ''
-description: 「パスのプレビュー」ノードを使用して、デバッグおよび検証用に2D ビュー内のパスデータを表示します。
+breadcrumb-title: ""
+description: 「パス」プレビューノードを使用して、デバッグおよび検証用に2D ビュー内のパスデータを表示します。
 helpx_creative_field: ""
-helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Node library > Spline  Path Tools > Path Tools > Preview Paths
+helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Node library > Spline  Path Tools > Path Tools > Paths preview
 helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
-title: パスをプレビュー
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: f9ae596767e754b5c0f62ed6bdb6f16dd33bb799
+title: パスのプレビュー
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 7226507e2d8cca84ec61fb479e77ad998e3d27d9
 workflow-type: tm+mt
 source-wordcount: '169'
 ht-degree: 2%
-
 ---
 
-
-# パスをプレビュー
+# パスのプレビュー
 
 <table>
 <tr style="border: 0;">

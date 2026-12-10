@@ -1,24 +1,24 @@
 ---
 title: 減算
 description: Designer/Substance合成グラフ/ノード合成の参照グラフ/Substanceライブラリ/SDF 関数/演算子/減算
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '80'
-ht-degree: 5%
+source-wordcount: '82'
+ht-degree: 7%
 ---
 
 # 減算
 
 <table>
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![減算アイコン](./3d-sdf-op-subtraction.png "減算")
 
-<b>イン：</b> SDF 関数 >演算子
+**イン：** SDF 関数 >演算子
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## 説明
 
@@ -28,15 +28,13 @@ SDF 1のシェイプの体積をSDF 2のシェイプから差し引きます。
 </tr>
 </table>
 
-<a name='inputs'></a>
-
 >[!INFO]
 > 
-> SDF 関数に関する概念やワークフローについて詳しくは、専用ページ（[SDF 関数の操作](../../working-with-sdf-functions.md)）を参照してください
+> SDF 関数に関する概念やワークフローについて詳しくは、専用ページ（[SDF 関数の操作](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)）を参照してください
 
 ## 入力
 
-|  |  |
+| 名前 | 説明 |
 | :--- | :--- |
-| <b>SDF 1</b> *浮動小数* | から差し引かれるSDFシェイプ。 |
-| <b>SDF 2</b> *浮動小数* | SDF 1形状から差し引かれるSDF形状。 |
+| **SDF 1** *浮動小数* | から差し引かれるSDFシェイプ。 |
+| **SDF 2** *浮動小数* | SDF 1形状から差し引かれるSDF形状。 |

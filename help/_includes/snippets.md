@@ -1,5 +1,5 @@
 ---
-source-git-commit: 6327072f1c7ba5ef620b4feacd7df766f133adff
+source-git-commit: 4ca3aaa4c93c8923641a521ebb09d596e59a7b7c
 workflow-type: tm+mt
 source-wordcount: '813'
 ht-degree: 1%
@@ -63,7 +63,7 @@ ht-degree: 1%
     </td>
     <td style="border: 0">
         <h3>華やかな生地</h3>
-        <p><a href="../getting-started/getting-started.md">「はじめに」チュートリアルシリーズ</a>で使用されるこのプロジェクトでは、様々な手法を使用して、華やかなパターンのファブリックマテリアルを作成する方法を示します。<br>パターンは<a href="/help/learning-tutorials/essentials/glossary/glossary.md#s">サブグラフ</a>で作成されます。</p>
+        <p><a href="/help/learning-tutorials/getting-started/getting-started.md">「はじめに」チュートリアルシリーズ</a>で使用されるこのプロジェクトでは、様々な手法を使用して、華やかなパターンのファブリックマテリアルを作成する方法を示します。<br>パターンは<a href="/help/learning-tutorials/essentials/glossary/glossary.md#s">サブグラフ</a>で作成されます。</p>
         <p><i>最小バージョン： 13.0.0</i></p>
     </td>
     <td style="border: 0; vertical-align: top; padding-top: 30px" width="92">

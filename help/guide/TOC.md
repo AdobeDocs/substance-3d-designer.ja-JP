@@ -3,16 +3,16 @@ user-guide-title: Substance 3D Designer
 breadcrumb-title: Substance 3D Designer
 user-guide-description: Substance 3D Designer
 nudge: true
-source-git-commit: 3e030048b00779c5f22145a39924613d51747b83
+source-git-commit: fe331e1b99159b82d9a0acfb1690e63576a54960
 workflow-type: tm+mt
-source-wordcount: '1993'
+source-wordcount: '1926'
 ht-degree: 22%
 ---
 
 # Substance 3D Designer {#using}
 
 + [ユーザーガイド](/help/home/home.md)
-+ {hide-from-toc}ラーニングとチュートリアル{#learning-tutorials}
++ ラーニングとチュートリアル{#learning-tutorials}
   + [学習ハブ](/help/learning-tutorials/learning-hub.md)
   + [はじめに](/help/learning-tutorials/getting-started/getting-started.md)
   + 基本{#essentials}
@@ -35,8 +35,7 @@ ht-degree: 22%
       + [シーンの書き出し](/help/learning-tutorials/workflows/working-with-3d-scenes/exporting-scenes/exporting-scenes.md)
     + [スプラインの操作](/help/learning-tutorials/workflows/working-with-path-and-splines/working-with-path-and-spline-tools.md)
     + [SDF 関数の操作](/help/learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
-+ [用語集](/help/glossary/glossary.md)
-+ {hide-from-toc}開始する前に{#before-you-start}
++ 始める前に{#before-you-start}
   + [始める前に](/help/before-you-start/before-you-start.md)
   + [ライセンス認証とライセンス](/help/before-you-start/activation-and-licenses/activation-and-licenses.md)
   + [必要システム構成](/help/before-you-start/system-requirements/system-requirements.md)
@@ -44,16 +43,6 @@ ht-degree: 22%
     + [概要](/help/before-you-start/overview/overview.md)
     + [パッケージとは （.sbsファイル）](/help/before-you-start/overview/what-is-a-3d-file/what-is-a-substance-3d-file.md)
   + [ワークフローの概要](/help/before-you-start/workflow-overview/workflow-overview.md)
-+ はじめに{#getting-started}
-  + [はじめに](/help/getting-started/getting-started.md)
-  + [ライセンス認証とライセンス](/help/getting-started/activation-and-licenses/activation-and-licenses.md)
-  + [必要システム構成](/help/getting-started/system-requirements/system-requirements.md)
-  + 概要{#overview}
-    + [概要](/help/getting-started/overview/overview.md)
-    + [Substance 3Dファイルとは](/help/getting-started/overview/what-is-a-3d-file/what-is-a-substance-3d-file.md)
-  + [ワークフローの概要](/help/getting-started/workflow-overview/workflow-overview.md)
-  + [ショートカット](/help/getting-started/shortcuts/shortcuts.md)
-  + [Tutorials学習](/help/getting-started/tutorials-learning/tutorials-learning.md)
 + Workspace{#workspace}
   + [Workspace](/help/interface/interface.md)
   + [ワークスペースのカスタマイズ](/help/interface/customizing-your-wor/customizing-your-workspace.md)
@@ -77,7 +66,6 @@ ht-degree: 22%
       + [フレーム](/help/interface/the-graph-view/graph-items/frame/frame.md)
       + [注釈](/help/interface/the-graph-view/graph-items/comment/comment.md)
       + [ピン](/help/interface/the-graph-view/graph-items/navigation-pin/navigation-pin.md)
-  + {hide-from-toc}[キーボードショートカット](/help/interface/shortcuts/shortcuts.md)
   + ライブラリ{#library}
     + [ライブラリ](/help/interface/the-library/the-library.md)
     + [カスタムコンテンツとフィルターの管理](/help/interface/the-library/managing-custom-content/managing-custom-content-and-filters.md)
@@ -97,6 +85,7 @@ ht-degree: 22%
       + [OpenGL - GLSLFXシェーダ](/help/interface/3d-view/glslfx-shaders/glslfx-shaders.md)
       + [OpenGL – シェーダをOpenGLコアプロファイルに切り替える](/help/interface/3d-view/switching-your-shaders/switching-your-shaders-to-opengl-core-profile.md)
   + [依存関係マネージャー](/help/interface/dependency-manager/dependency-manager.md)
+  + [キーボードショートカット](/help/interface/shortcuts/shortcuts.md)
 + リソース{#resources}
   + [リソース](/help/resources/resources.md)
   + [新しいリソースの読み込み、リンクおよび追加](/help/resources/importing-linking-and-new/importing-linking-and-new-resources.md)
@@ -107,8 +96,8 @@ ht-degree: 22%
     + [ベクターグラフィック - SVGリソース](/help/resources/vector-graphics-svg-res/vector-graphics-svg-resource.md)
     + [ベクター編集ツール](/help/resources/vector-graphics-svg-res/vector-editing-tools/vector-editing-tools.md)
   + [3D シーンリソース](/help/resources/3d-scene-resource/3d-scene-resource.md)
-  + {hide-from-toc}[Photoshopファイルを読み込んでいます](/help/resources/psd-resource/psd-resource.md)
-  + {hide-from-toc}[Illustratorファイルを読み込んでいます](/help/resources/ai-artboard-resource/ai-artboard-resource.md)
+  + [Photoshopファイルの読み込み](/help/resources/psd-resource/psd-resource.md)
+  + [Illustratorファイルの読み込み](/help/resources/ai-artboard-resource/ai-artboard-resource.md)
   + [AxF – アピアランス交換形式](/help/resources/axf-appearance-exchange/axf-appearance-exchange-format.md)
   + [フォントリソース](/help/resources/font-resource/font-resource.md)
   + [依存関係からの警告](/help/resources/warnings-from-dep/warnings-from-dependencies.md)
@@ -130,8 +119,8 @@ ht-degree: 22%
   + [Substance グラフの値](/help/compositing-graphs/values-compositing-graphs/values-in-substance-compositing-graphs.md)
   + [Substance 3Dアセットファイルの公開 – SBSAR](/help/compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)
   + [ビットマップの書き出し](/help/compositing-graphs/exporting-bitmaps/exporting-bitmaps.md)
+  + [MaterialX への書き出し](/help/compositing-graphs/export-materialx/export-materialx.md)
   + [PSD ファイルの書き出し](/help/compositing-graphs/exporting-psd-files/exporting-psd-files.md)
-  + [サンプル Substance グラフ](/help/compositing-graphs/sample-compositing-graphs/sample-substance-compositing-graphs.md)
   + [Substance グラフの警告](/help/compositing-graphs/warnings-compositing-gra/warnings-in-substance-compositing-graphs.md)
   + Substance グラフのノード参照{#nodes-reference-for-substance-graphs}
     + [Substance グラフのノード参照](/help/compositing-graphs/nodes-reference-for-com/nodes-reference-for-substance-compositing-graphs.md)
@@ -575,7 +564,6 @@ ht-degree: 22%
           + [Triplanar](/help/compositing-graphs/nodes-reference-for-com/node-library/mesh-based-generators/utilities-mesh-based-gen/tri-planar/tri-planar.md)
       + スプラインパスツール{#spline-path-tools}
         + [スプラインパスツール](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-paths-tools.md)
-        + [パススプラインツールの操作](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/working-with-path-and-spl/working-with-path-and-spline-tools.md)
         + [スプラインへのパス](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-to-spline/paths-to-spline.md)
         + パスツール{#path-tools}
           + [パスツール](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/path-tools.md)
@@ -661,7 +649,6 @@ ht-degree: 22%
       + [Samplerノードの使用](/help/function-graphs/fxmaps/using-functions-in-fxmaps/using-the-sampler-nodes/using-the-sampler-nodes.md)
       + [Set/Sequenceノードの使用](/help/function-graphs/fxmaps/using-functions-in-fxmaps/using-the-set-sequence/using-the-set-sequence-nodes.md)
   + [Substance関数グラフの警告](/help/function-graphs/warnings-function-graphs/warnings-in-function-graphs.md)
-  + [Substance関数グラフの例](/help/function-graphs/sample-function-graphs/sample-function-graphs.md)
   + Substance関数グラフのNodesリファレンス{#nodes-reference-for-substance-function-graphs}
     + [Substance関数グラフのNodesリファレンス](/help/function-graphs/nodes-reference-for-fun/nodes-reference-for-function-graphs.md)
     + [関数ノードの概要](/help/function-graphs/nodes-reference-for-fun/function-nodes-overview/function-nodes-overview.md)
@@ -680,7 +667,6 @@ ht-degree: 22%
     + 関数ノードライブラリ{#function-node-library}
       + [関数ノードライブラリ](/help/function-graphs/nodes-reference-for-fun/function-node-library/function-node-library.md)
       + SDF 関数{#sdf-functions}
-        + [SDF 関数の操作](/help/function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/working-with-sdf-functions.md)
         + プリミティブ{#sdf-functions-primitives}
           + [キャップ付き円錐](/help/function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/sdf-functions-primitives/3d-sdf-capped-cone/3d-sdf-capped-cone.md)
           + [キャップ付き円錐（2点）](/help/function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/sdf-functions-primitives/3d-sdf-capped-cone-2-points/3d-sdf-capped-cone-2-points.md)
@@ -736,19 +722,9 @@ ht-degree: 22%
       + ランダム{#random}
         + [ランダム](/help/function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-random/function-nodes-random.md)
         + [ハッシュ関数](/help/function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-random/hash-functions/hash-functions.md)
-+ 3D シーンの操作{#working-with-3d-scenes}
-  + [3D シーンの操作](/help/working-with-3d-scenes/working-with-3d-scenes.md)
-  + [マテリアルの上書き](/help/working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md)
-  + [マテリアルの価値観とテクスチャを抽出する](/help/working-with-3d-scenes/extracting-materials-val/extracting-materials-values-and-textures.md)
-  + [シーンの書き出し](/help/working-with-3d-scenes/exporting-scenes/exporting-scenes.md)
 + ベイカー{#bakers}
   + [ベイカー](/help/bakers/bakers.md)
   + [ベイカーレガシーインターフェイス](/help/bakers/bakers-legacy-interface/bakers-legacy-interface.md)
-+ ベストプラクティス{#best-practices}
-  + [ベストプラクティス](/help/best-practices/best-practices.md)
-  + [Filesizeの削減ガイドライン](/help/best-practices/filesize-reduction-gui/filesize-reduction-guidelines.md)
-  + [グラフ作成のエチケット](/help/best-practices/graph-creation-etiquette/graph-creation-etiquette.md)
-  + [パフォーマンス最適化ガイドライン](/help/best-practices/performance-optimization/performance-optimization-guidelines.md)
 + パイプラインおよびプロジェクト設定{#pipeline-and-project-configuration}
   + [パイプラインおよびプロジェクト設定](/help/pipeline-and-project-con/pipeline-and-project-configuration.md)
   + [プロジェクト設定ファイル - SBSPRJ](/help/pipeline-and-project-con/project-configuration-fil/project-configuration-files-sbsprj.md)
@@ -798,7 +774,7 @@ ht-degree: 22%
 + リリースノート{#release-notes}
   + [リリースノート](/help/release-notes/release-notes.md)
   + [すべての変更](/help/release-notes/all-changes/all-changes.md)
-  + {hide-from-toc}[バージョン16.1](/help/release-notes/version-16-1/version-16-1.md)
+  + [バージョン16.1](/help/release-notes/version-16-1/version-16-1.md)
   + [バージョン16.0](/help/release-notes/version-16-0/version-16-0.md)
   + [バージョン15.1](/help/release-notes/version-15-1/version-15-1.md)
   + [バージョン15.0](/help/release-notes/version-15-0/version-15-0.md)

@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/jp/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/path-tools/paths-vertex-processor.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: 「パス」頂点プロセッサーノードを使用すると、詳細オプションを使用してパス頂点を変形および操作できます。
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Node library > Spline  Path Tools > Path Tools > Paths Vertex Processor
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Paths 頂点プロセッサ
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: f9ae596767e754b5c0f62ed6bdb6f16dd33bb799
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 7226507e2d8cca84ec61fb479e77ad998e3d27d9
 workflow-type: tm+mt
 source-wordcount: '434'
 ht-degree: 1%
-
 ---
-
 
 # Paths 頂点プロセッサ
 
@@ -73,7 +71,7 @@ ht-degree: 1%
 
 |  |  |
 |:---|:---|
-| <b>パス</b> <i>色</i> | 変換されたパス。 [パスのプレビュー](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md)を使用して、結果がどんな結果になるかを把握したり、別のパス処理ノードを使用したり、[スプラインへのパス](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-to-spline/paths-to-spline.md)に入力して、さらにスプラインとして処理したりすることができます。 |
+| <b>パス</b> <i>色</i> | 変形パス。 [パスのプレビュー](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md)を使用して、結果がどのようなものかを把握したり、別のパス処理ノードを使用したり、[スプラインへのパス](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-to-spline/paths-to-spline.md)に入力して、さらにスプラインとして処理したりすることができます。 |
 
 <a name="parameters"></a>
 
@@ -81,10 +79,10 @@ ht-degree: 1%
 
 |  |  |
 |:---|:---|
-| <b>前のアクセス頂点</b> <i>整数</i> | このパラメーターを使用すると、<b>path</b>パラメーター関数の<b>Get</b>ノードを使用して、頂点単位関数 (*prev.pos*)および前の頂点(*prev[2].pos*)に沿った前の頂点の場所を取得できます。 |
-| <b>次にアクセスされた頂点</b> <i>整数</i> | このパラメーターを使用すると、<b>path</b>パラメーター関数の<b>Get</b>ノードを使用して、頂点単位関数 (*next.pos*)に沿った次の頂点の位置と、次の頂点(*next[2].pos*)を取得できます。 |
-| <b>画像入力数</b> <i>整数</i> | <b>頂点単位関数</b>パラメーター関数でサンプリングする必要があるイメージを接続するための表示可能な<b>入力#</b>入力コネクタの数。<br>必要なサンプルをすべて設定したら、このパラメーターの値を0に戻すことにより、未使用のピンを非表示にすることができます。 |
-| <b>頂点単位関数</b> <i>浮動小数点2</i> | 各頂点に適用される関数。 新しい頂点位置を返す必要があります。<br>ガイダンスについては、このページの<b>説明</b>セクションを参照してください。 |
+| <b>以前の頂点へのアクセス</b> <i>整数</i> | このパラメーターを使用すると、<b>頂点単位関数</b>パラメーター関数の<b>Get</b> 頂点を使用して、パス(*prev.pos*)に沿った前の頂点の位置と、前のノード(*prev[2].pos*)を取得できます。 |
+| <b>次のアクセス頂点</b> <i>整数</i> | このパラメーターを使用すると、<b>頂点単位関数</b>パラメーター関数の<b>Get</b> 頂点を使用して、パス(*next.pos*)と次の頂点 (*next[2].pos*)に沿って次のノードの位置を取得できます。 |
+| <b>画像入力数</b> <i>整数</i> | <b>頂点単位関数</b>パラメーター関数でサンプリングする必要があるイメージを接続するための、表示可能な<b>入力#</b>入力コネクターーの数。<br>必要なサンプルをすべて設定したら、このパラメーターの値を0に戻すことにより、未使用のピンを非表示にすることができます。 |
+| <b>頂点単位関数</b> <i>浮動小数2</i> | 各頂点に適用される関数。 新しい頂点位置を返す必要があります。<br>ガイダンスについては、このページの<b>説明</b>セクションを参照してください。 |
 
 ## 例
 

@@ -1,24 +1,24 @@
 ---
 title: ユニオン面取り
 description: Designer > Substance合成グラフ >ノード合成のノードリファレンスグラフ > Substanceライブラリ> SDF 関数 >演算子>ユニオン面取り
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '101'
-ht-degree: 1%
+source-wordcount: '103'
+ht-degree: 3%
 ---
 
 # ユニオン面取り
 
 <table>
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![ユニオン面取りアイコン](./3d-sdf-op-union-chamfer.png "ユニオン面取り")
 
-<b>イン：</b> SDF 関数 >演算子
+**イン：** SDF 関数 >演算子
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## 説明
 
@@ -28,16 +28,14 @@ ht-degree: 1%
 </tr>
 </table>
 
-<a name='inputs'></a>
-
 >[!INFO]
 > 
-> SDF 関数に関する概念やワークフローについて詳しくは、専用ページ（[SDF 関数の操作](../../working-with-sdf-functions.md)）を参照してください
+> SDF 関数に関する概念やワークフローについて詳しくは、専用ページ（[SDF 関数の操作](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)）を参照してください
 
 ## 入力
 
-|  |  |
+| 名前 | 説明 |
 | :--- | :--- |
 | <b>SDF 1</b> *浮動小数* | 最初のSDFシェイプ。 |
 | <b>SDF 2</b> *浮動小数* | 2番目のSDFシェイプ。 |
-| <b>半径</b> *浮動小数* | シェイプの交差のエッジに沿って追加されたボリュームの半径。<br><br><i>既定： 0</i> |
+| **半径** *浮動小数* | シェイプの交差のエッジに沿って追加されたボリュームの半径。<br><br><i>既定： 0</i> |

@@ -1,7 +1,7 @@
 ---
 helpx_url: "https://helpx.adobe.com/jp/substance-3d-designer/substance-compositing-graphs/creating-a-substance-compositing-graph/graph-instances-sub-graphs.html"
 breadcrumb-title: ""
-description: グラフインスタンスとサブグラフを使用して、再利用可能なグラフコンポーネントとモジュール化されたマテリアルワークフローを作成します。
+description: グラフインスタンスとサブグラフを使用して、再利用可能なグラフコンポーネントやモジュール化されたマテリアルワークフローを作成できます。
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Creating a Substance compositing graph > Graph instances and subgraphs
 helpx_experience_level: ""
@@ -10,9 +10,9 @@ helpx_tags: ""
 title: グラフインスタンスとサブグラフ
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c460f605a97021efd2143941c28a977e12452299
+source-git-commit: 26b8fdac084dab153d72a29e520f7ede751ddfd3
 workflow-type: tm+mt
-source-wordcount: '601'
+source-wordcount: '579'
 ht-degree: 0%
 ---
 
@@ -20,58 +20,60 @@ ht-degree: 0%
 
 ![](graph-instances-sub-graphs.resources/sub-graph.png)
 
-グラフインスタンスは、<b>別のグラフを参照</b>するノードです。 ホストグラフのインスタンスノードによって参照されるグラフは、ホストグラフの<b>サブグラフ</b>と呼ばれることがあります。
+グラフインスタンスとは、<b>別のグラフを参照</b>するノードです。 ホストグラフのインスタンス化によって参照されるグラフは、ホストグラフの<b>サブグラフ</b>と呼ばれることがあります。
 
-インスタンスを使用すると、グラフは1つ以上のグラフで何度も再利用でき、異なるパッケージ間でも再利用できます。
+インスタンスを使用すると、グラフを1つ以上のグラフで何度も再利用できるようになります。これは異なるパッケージ間でも可能です。
 
-## グラフインスタンスを使用する理由
+## なぜグラフインスタンスを使用する必要があるのですか？
 
-<b>グラフを複数のサブグラフに分割</b>すると、*はるかに*&#x200B;より効率的に<b>作業できます。</b>
+<b>グラフを複数のサブグラフに分割</b>すると、*はるかに*&#x200B;効率的に<b>作業できます。</b>
 
 Designerで複数のノードのチェーンを複製する場合は、再利用と更新を容易にするために、そのチェーンをサブグラフに分割しておくことをお勧めします。
 
->[!NOTE]
->
-> *カスタム*&#x200B;フィルターのサブグラフの簡単な設定を示すプロジェクトファイルは、このドキュメントの[Substanceグラフのサンプル](../../../compositing-graphs/sample-compositing-graphs/sample-substance-compositing-graphs.md)セクションにあります。
+### グラフインスタンスの作り方を教えてください。
 
-### グラフインスタンスを作成するにはどうすればよいですか？
+グラフ Aをエクスプローラーから別のグラフ Bにドラッグして、グラフ Aを参照する<b>インスタンス化</b>を作成します。
 
-エクスプローラーからグラフAを別のグラフBにドラッグして、グラフAを参照する<b>インスタンスノード</b>を作成します。
+ノードを選択し、コンテキストメニューの「選択項目からグラフを作成」を使用すると、グラフを新しいノードにすばやく分割できます。 次に、新しいグラフの識別子を指定するように求められます。これは一意である必要があります。
 
-ノードを選択し、コンテキストメニューの「選択範囲からグラフを作成」を使用すると、ノードを新しいグラフにすばやく分割できます。 次に、新しいグラフの識別子を設定するよう求められます。この識別子は一意である必要があります。
+選択したノードがグラフ内の他のノードに接続されていた場合、新しいグラフに[Input](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/input-color/input-color.md)および[Output](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md)のノードも作成して、これらの接続をサブグラフに引き継ぐ必要があることに注意してください。
 
-選択したノードがグラフ内の他のノードに接続されていた場合、それらの接続をサブグラフに引き継ぐには、新しいグラフに[入力](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/input-color/input-color.md)および[出力](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md)ノードも作成する必要があることに注意してください。
+また、元のノードを、新しいノードを参照するインスタンス化で置き換える場合は、後で手動で行う必要があります。
 
-また、元のノードを、新しいグラフを参照するインスタンスノードに置き換えるのは、後から手動で行う必要があります。
+最後に、プロジェクトを共有可能なSbsar ファイルに公開するときに、サブグラフをユーザーに表示するかどうかを決める必要があります。 [グラフのプロパティ](../../../compositing-graphs/graph-parameters/graph-parameters.md)で、&#39;SBSARで表示&#39;パラメーターを参照してください。
 
-最後に、プロジェクトを共有可能なSBSARファイルに公開するときに、サブグラフをユーザーに公開するかどうかを決める必要があります。 [グラフのプロパティ](../../../compositing-graphs/graph-parameters/graph-parameters.md)で、&#39;Exposed in SBSAR&#39;パラメーターを参照してください。
+### 継承に関する言葉
 
-### 遺伝に関する言葉
+サブグラフを使用するもう1つの利点は、サブグラフの各インスタンスを<b>使用中のコンテキストに適応</b>できることです。 言い換えると、同じグラフの2つのインスタンスで、異なる出力解像度、ビット深度およびタイリングモードを使用できます。
 
-サブグラフを使用するもう1つの利点は、サブグラフの各インスタンスを<b>使用中のコンテキストに適応</b>できることです。 つまり、同じグラフの2つのインスタンスの出力解像度、ビット深度、タイリングモードが異なる場合があります。
+これは、グラフで作業するための<b>基本コンセプト</b>です。インスタンスをさらに使用する準備が整ったら、[Substanceグラフの継承](../../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md)について詳しく学ぶことを強くお勧めします。
 
-これはグラフを操作する<b>基本概念</b>です。インスタンスをさらに使用する準備ができたら、[Substanceグラフでの継承](../../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md)について詳しく学ぶことを強くお勧めします。
+グラフインスタンスとサブグラフのコンセプトはSubstance機能グラフにも当てはまりますが、このページで説明する継承はSubstanceグラフにのみ当てはまります。
 
-グラフインスタンスとサブグラフの概念はSubstance関数グラフにも適用されますが、このページで説明する継承はSubstanceグラフにのみ適用されます。
-
-### 独自のグラフインスタンスをノードライブラリに追加できますか？
+### 独自のノードをグラフインスタンスライブラリに追加できますか？
 
 <b>はい、可能です</b>ただし、特定の設定が必要です。 詳細については、このドキュメントの[カスタムコンテンツとフィルターの管理](../../../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md)ページを参照してください。
 
-### グラフインスタンスのソースグラフを検査できますか？
+### グラフインスタンスのソースグラフを確認できますか？
 
-![(tick)](graph-instances-sub-graphs.resources/check.svg)はい。**Substance 3Dファイル(SBS)**&#x200B;から読み込まれたグラフのインスタンスの場合は、*のみ*&#x200B;です。 これらのインスタンスノードには&#x200B;*濃い赤*&#x200B;ラベルがあります。\
+![(tick)](graph-instances-sub-graphs.resources/check.svg)はい。**Substance 3Dファイル(SBS)**&#x200B;から読み込まれたグラフのインスタンスの場合は、*のみ*&#x200B;です。 これらのインスタンス化には、*濃い赤*&#x200B;のラベルが付いています。\
 ノードを右クリックしてコンテキストメニューを開き、[**参照を開く**]オプションを選択します。
 
 >[!NOTE]
 >
-> ソースグラフを検査するときに、[環境設定](../../../interface/preferences-window/preferences-window.md)の&#x200B;**グラフ**&#x200B;セクションで&#x200B;**コンテキスト内編集**&#x200B;オプションが&#x200B;*オン*&#x200B;の場合は、インスタンスのグラフの入力データを使用できます。
+> ソースグラフを調べる際に、[環境設定](../../../interface/preferences-window/preferences-window.md)の&#x200B;**グラフ**&#x200B;セクションで&#x200B;**コンテキスト内編集**&#x200B;オプションが&#x200B;*オン*&#x200B;の場合は、インスタンスのグラフの入力データを使用できます。
 
-![(minus)](graph-instances-sub-graphs.resources/forbidden.svg) **Substance 3Dアセット(SBSAR)**&#x200B;インスタンスから読み込まれたグラフは既にコンパイルされているため、*検査できません*。 公開されたグラフのリストとそのパラメーターを確認するには、**エクスプローラー**&#x200B;パネルにアセットを読み込むだけです。 これらのインスタンスノードには&#x200B;*緑*&#x200B;ラベルがあります。\
+![(minus)](graph-instances-sub-graphs.resources/forbidden.svg) **Substance 3Dアセット(SBSAR)**&#x200B;インスタンスから読み込まれたグラフは既にコンパイルされているため、*検査できません*。 表示されたグラフの一覧とそのパラメーターを確認するには、**エクスプローラー**&#x200B;パネルにアセットを読み込むだけです。 これらのインスタンス化には、*緑*&#x200B;のラベルが付いています。\
 ノードを右クリックしてコンテキストメニューを開き、[**パッケージの読み込み**]オプションを選択します。
 
 >[!NOTE]
 >
 > **アトミックノード**
 > 
-> *Atomic*&#x200B;ノードは、Substanceエンジンのコードによって直接実装され、グラフの&#x200B;*ではなく*&#x200B;インスタンスであるため、atomicという名前が付けられています。[Substanceグラフ](../../../compositing-graphs/substance-compositing-graphs.md)の他のノードに対する&#x200B;*すべて*&#x200B;の&#x200B;*最小の構成要素*&#x200B;です。
+> *Atomic*&#x200B;ノードは、エンジン内のコードを介して直接実装され、ノードの&#x200B;*ではなく*&#x200B;インスタンスであるため、atomicという名前が付けられています。これらは、[Substanceグラフ](../../../compositing-graphs/substance-compositing-graphs.md)内の他のグラフの&#x200B;*すべて*&#x200B;に対する&#x200B;*最小の構成要素*&#x200B;です。
+
+### サンプルプロジェクト
+
+<table style="border: 0">
+{{sample-filters}}
+</table>

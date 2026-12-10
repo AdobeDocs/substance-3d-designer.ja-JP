@@ -10,7 +10,7 @@ helpx_tags: ""
 title: スプラインツール
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: c430e734c4e1174e6e2be3d59d2eca894de84264
 workflow-type: tm+mt
 source-wordcount: '181'
 ht-degree: 1%
@@ -26,7 +26,7 @@ ht-degree: 1%
 
 >[!TIP]
 >
-> [パスとスプラインツールの操作](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/working-with-path-and-spl/working-with-path-and-spline-tools.md)について学習して、ツールセットを最大限に活用することをお勧めします。
+> [パスとスプラインツールの操作](../../../../../learning-tutorials/workflows/working-with-path-and-splines/working-with-path-and-spline-tools.md)について学習して、ツールセットを最大限に活用することをお勧めします。
 
 ## ノードリスト
 
