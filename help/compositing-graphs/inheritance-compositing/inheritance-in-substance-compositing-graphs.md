@@ -250,7 +250,7 @@ ht-degree: 1%
 ## サンプルプロジェクト
 
 <table style="border: 0">
-{{sample-継承}}
+{{sample-inheritance}}
 </table>
 
 ## 継承の問題のトラブルシューティング
