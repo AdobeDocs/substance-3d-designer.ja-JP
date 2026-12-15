@@ -1,9 +1,9 @@
 ---
 title: MaterialX への書き出し
 description: Designer/Substance合成グラフ/マテリアルXに書き出し
-source-git-commit: 9df21860b983579a237f73a2de3cf3cec43f02e5
+source-git-commit: 6f3e9950e0e1c167d959d40cd07d9994c03c0f8a
 workflow-type: tm+mt
-source-wordcount: '1243'
+source-wordcount: '1372'
 ht-degree: 1%
 ---
 
@@ -164,30 +164,39 @@ RAW値（[定数](../nodes-reference-for-com/node-library/values/constant.md)ノ
 
 DesignerはMaterialX **バージョン1.38**&#x200B;を使用しています。
 
-マテリアルは、&#39;Surface&#39; `surfaceshader`を入力として持つ&#39;マテリアル&#39; `surfacematerial`を使用して定義されています。\
-このシェーダーには、書き出された出力を含む専用の`SurfaceGraph`が入力として含まれています。
+このマテリアルは、`surfacematerial`ルート要素の`surfaceshader`分岐で定義されています。
+
+その分岐では、`SurfaceShader_ND_open_pbr_surface_surfaceshader`ノードを使用してマテリアルを表します。\
+ディスプレイスメントは、同じ`surfacematerial`ルート要素の専用`displacementshader`分岐で定義されています。[以下を参照](#displacement)。
+
++++ サーフェスマテリアルルートの例
+
+```
+<surfacematerial name="Material" type="material">
+  <input name="surfaceshader" type="surfaceshader" nodename="SurfaceShader_ND_open_pbr_surface_surfaceshader" />
+  <input name="displacementshader" type="displacementshader" nodename="geometry_height_displacement" />
+</surfacematerial>
+```
+
++++
 
 ### テクスチャと値
 
-グラフ出力ごとに`input`が`surfaceshader`に追加され、マテリアルプロパティに従って入力されます。
+グラフの出力は、[使用方法](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md#attributes)に従ってそのノードの入力に接続されます。 （用途とマテリアルプロパティ間のマッピングの一覧については、[このページ](../../interface/3d-view/material-properties/material-properties.md#openpbr)を参照してください。）
 
 グラフ出力に&#x200B;*テクスチャ*&#x200B;が提供されている場合、その入力は、そのテクスチャを参照する`SurfaceShader_ND_open_pbr_surface_surfaceshader`ノードの`UsdUVTexture` サブグラフに接続されます。
 
 +++ テクスチャ入力の例
 
 ```
-<open_pbr_surface name="Surface" type="surfaceshader">
-    <input name="base_color" type="color3" output="base_color_rgb" nodegraph="SurfaceShader_ND_open_pbr_surface_surfaceshader" />
+<open_pbr_surface name="SurfaceShader_ND_open_pbr_surface_surfaceshader" type="surfaceshader" nodedef="ND_open_pbr_surface_surfaceshader">
+  <input name="base_color" type="color3" output="rgb" nodename="base_color_ImageTexture" />
+  <input name="base_metalness" type="float" output="r" nodename="base_metalness_ImageTexture" />
+  <input name="geometry_coat_tangent" type="vector3" nodename="geometry_coat_tangent_tangentmap" />
+  <input name="geometry_normal" type="vector3" nodename="geometry_normal_normalmap" />
+  <input name="geometry_tangent" type="vector3" nodename="geometry_tangent_tangentmap" />
+  <input name="specular_roughness" type="float" output="r" nodename="specular_roughness_ImageTexture" />
 </open_pbr_surface>
-<nodegraph name="SurfaceShader_ND_open_pbr_surface_surfaceshader">
-<UsdUVTexture name="base_color_ImageTexture" type="multioutput" nodedef="ND_UsdUVTexture_23">
-    <input name="file" type="filename" value="openpbr_coat/baseColor.png" />
-    <input name="st" type="vector2" nodename="base_color_PrimvarReader" />
-</UsdUVTexture>
-<geompropvalue name="base_color_PrimvarReader" type="vector2" nodedef="ND_geompropvalue_vector2">
-    <input name="geomprop" type="string" value="st" />
-</geompropvalue>
-<output name="base_color_rgb" type="color3" output="rgb" nodename="base_color_ImageTexture" />
 ```
 
 +++
@@ -197,8 +206,9 @@ DesignerはMaterialX **バージョン1.38**&#x200B;を使用しています。
 +++ 値の入力例
 
 ```
-<open_pbr_surface name="Surface" type="surfaceshader">
-    <input name="base_metalness" type="float" value="0.65" />
+<open_pbr_surface name="SurfaceShader_ND_open_pbr_surface_surfaceshader" type="surfaceshader" nodedef="ND_open_pbr_surface_surfaceshader">
+  <input name="base_metalness" type="float" value="0.65" />
+  <input name="geometry_coat_normal" type="vector3" value="0.5, 0.5, 1" />
 </open_pbr_surface>
 ```
 
@@ -206,41 +216,50 @@ DesignerはMaterialX **バージョン1.38**&#x200B;を使用しています。
 
 ### ディスプレイスメント
 
-グラフに使用法`height`を含む出力があり、その値が&#x200B;*テクスチャ*&#x200B;の場合、&#39;マテリアル&#39; `surfacematerial`には追加の&#39;ジオメトリ&#39; `displacementshader`入力があります。\
-そのシェーダーには、専用の`DisplacementGraph`が入力として含まれています。このデータには、`height`の使用状況でエクスポートされた出力が含まれています。
+グラフに`height`の使用状況を持つ出力があり、その値が&#x200B;*テクスチャ*&#x200B;である場合、&#39;マテリアル&#39; `surfacematerial`は`displacementshader`入力を使用してディスプレイスメントを示します。
 
-+++ DisplacementGraphの例
+その入力は`geometry_height_displacement`ノード（定義： `ND_displacement_float`）に接続されています。このノードは、グラフの&#x200B;**Height** （使用法： `height`）と&#x200B;**Heightスケール** （使用法： `heightScale`）の出力を提供します。
+これらの出力は、ノードの`displacement`入力および`scale`入力にそれぞれ接続されます。
+
++++ ディスプレイスメント入力の例
 
 ```
-  <displacement name="Geometry" type="displacementshader" nodedef="ND_displacement_float">
-    <input name="displacement" type="float" output="displacement_out" nodegraph="DisplacementGraph" />
-  </displacement>
-  <nodegraph name="DisplacementGraph">
-    <subtract name="geometry_height_subtract" type="float" nodedef="ND_subtract_float">
-      <input name="in2" type="float" value="0.5" />
-      <input name="in1" type="float" output="r" nodename="geometry_height_ImageTexture" />
-    </subtract>
-    <UsdUVTexture name="geometry_height_ImageTexture" type="multioutput" nodedef="ND_UsdUVTexture_23">
-      <input name="file" type="filename" value="openpbr_coat/height.png" />
-      <input name="st" type="vector2" nodename="geometry_height_Place2d" />
-    </UsdUVTexture>
-    <place2d name="geometry_height_Place2d" type="vector2" nodedef="ND_place2d_vector2">
-      <input name="offset" type="vector2" value="0, 0" />
-      <input name="pivot" type="vector2" value="0, 0" />
-      <input name="rotate" type="float" value="0" />
-      <input name="scale" type="vector2" value="1, 1" />
-      <input name="texcoord" type="vector2" nodename="geometry_height_PrimvarReader" />
-    </place2d>
-    <texcoord name="geometry_height_PrimvarReader" type="vector2" nodedef="ND_texcoord_vector2" />
-    <output name="displacement_out" type="float" nodename="geometry_height_subtract" />
-  </nodegraph>
+<displacement name="geometry_height_displacement" type="displacementshader" nodedef="ND_displacement_float">
+  <input name="displacement" type="float" nodename="geometry_height_subtract" />
+  <input name="scale" type="float" value="2.5" />
+</displacement>
 ```
 
 +++
 
->[!NOTE]
+`displacement`入力(テクスチャ)は`geometry_height_subtract`ノード（定義： `ND_subtract_float`）に接続されています。このノードは、グラフの&#x200B;**Heightレベル** （使用法： `heightLevel`）出力をHeightテクスチャに引きます。
+この使用方法を使用する出力がグラフに存在しない場合は、デフォルト値の0.5が使用されます。
+
++++ Heightの減算の例
+
+```
+<subtract name="geometry_height_subtract" type="float" nodedef="ND_subtract_float">
+  <input name="in1" type="float" output="r" nodename="geometry_height_ImageTexture" />
+  <input name="in2" type="float" value="0.5" />
+</subtract>
+```
+
++++
+
+>[!INFO]
+> 
+> グラフが&#39;Height&#39;出力を備えている限り、`displacementshader`分岐がMaterialXファイルに存在します。
+> 
+> ただし、&#39;Heightスケール&#39;と&#39;Heightレベル&#39;の出力は、ディスプレイスメントをエクスポートするために&#x200B;*必要ではありません*。\
+> 次の場合には、それぞれデフォルト値の1.0と0.5が使用されます。
 >
->ディスプレイスメント効果の強さを制御するために使用されるマテリアルの`Height scale`プロパティは、現在MaterialXにエクスポートされていません。以下の[制限事項](#limitations)を参照してください。
+> * グラフには`heightScale` / `heightLevel`の使用状況を持つ出力がありません。
+> * グラフには予期された使用法を含む出力がありますが、その値は現在サポートされていない&#x200B;*テクスチャ*&#x200B;です。
+
+`height`、`heightScale`、および`heightLevel`の使用法を使用してディスプレイスメントを明示的に設定するグラフ出力の例を次に示します。
+
+![materialx-export-Height-outputs.png](export-materialx.resources/materialx-export-height-outputs.png){align="center" width="80%" zoomable="yes"}\
+*`heightScale`の使用方法は、&#39;Heightスケール&#39;出力で設定されています。*
 
 ### カラーマネジメント
 
@@ -293,11 +312,3 @@ rawデータには常に`raw`が使用されますが、レンダリングされ
 |:--|:--|:--|:--|
 | **レガシ** | `lin_rec709_scene` | `raw` | `srgb_rec709_scene` |
 | **OCIO** | 設定ファイルから | `raw` | 設定ファイルから |
-
-
-### 制限
-
-**Heightスケール**
-
-グラフが`heightScale`を使用する出力を定義している場合、Designerは現在、&#39;ジオメトリ&#39; `displacementshader`の`scale`入力にこの値をエクスポートできません。\
-したがって、当面は、この値をファイルまたはファイルを使用するマテリアルX グラフエディタで手動で設定する必要があります。
