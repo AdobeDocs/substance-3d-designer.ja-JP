@@ -10,15 +10,24 @@ helpx_tags: ""
 title: すべての変更
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 8bbaab9bd3f9f1e38e695dca991e5eba9837041c
+source-git-commit: e66ca92ae60f76c6ac4991a1af1407e73a692a2c
 workflow-type: tm+mt
-source-wordcount: '32988'
+source-wordcount: '33027'
 ht-degree: 0%
 ---
 
 # すべての変更
 
 ## バージョン16
+
+### 16.1.2
+
+*（2026年12月18日リリース）*
+
+**修正済み：**
+
+* [グラフ]プロパティで編集すると、グラフの種類とマテリアルモデルの属性が正しく保存されない
+* [グラフ]ノードが約50個以上表示されている機能グラフでパンまたはズームインすると、フレーム率が低下する
 
 ### 16.1.1
 
