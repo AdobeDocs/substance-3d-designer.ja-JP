@@ -10,15 +10,35 @@ helpx_tags: ""
 title: すべての変更
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 16afd1130a180f5332750922621e8efa87981a4e
+source-git-commit: 8bbaab9bd3f9f1e38e695dca991e5eba9837041c
 workflow-type: tm+mt
-source-wordcount: '32856'
+source-wordcount: '32988'
 ht-degree: 0%
 ---
 
 # すべての変更
 
 ## バージョン16
+
+### 16.1.1
+
+*（2026年12月15日リリース）*
+
+**追加：**
+
+* [エンジン] Substance engineをバージョン9.8.0にアップデートします。
+* [書き出し]&#x200B;[MaterialX]書き出したグラフ構造を統合して、サードパーティ製アプリケーションでの編集を容易にします
+
+**修正済み：**
+
+* [3D ビュー]&#x200B;[MacOS]ラスタライザーまたはGPUパストレーサーでテクスチャをアップデートすると、メモリリークが発生する
+* [書き出し]&#x200B;[MaterialX]Heightスケール出力が書き出されたディスプレイスメントグラフに存在しない
+* [書き出し]&#x200B;[MaterialX] 法線マップノードが誤った入力タイプを使用しています
+* [ライブラリ] Illustratorアートボードは、ソースファイルがパッケージに読み込まれた後にのみ表示されます
+* [ライブラリ]特定の非正規のUnicode文字が含まれているファイル名でサムネールが更新されない
+* [プロパティ] グラフインスタンスの列挙パラメータの連続した編集は、取り消し履歴に個別に記録されません
+* [Resources]ファイル名に特殊文字が含まれているPhotoshopファイルを読み込むことができない
+* [Resources]ファイル名に特殊文字が含まれているIllustratorファイルを読み込むことができない
 
 ### 16.1.0
 

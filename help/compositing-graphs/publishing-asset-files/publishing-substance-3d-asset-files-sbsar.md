@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Substance 3D アセットファイル（SBSAR）の公開
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
 workflow-type: tm+mt
 source-wordcount: '1238'
 ht-degree: 2%
@@ -30,7 +30,7 @@ ht-degree: 2%
 
 * パッケージ</b>を公開するとき、個々の[グラフ](../../compositing-graphs/substance-compositing-graphs.md)ではなく、すべてのコンテンツを含めることができます。<b> これにより、Substance 3Dアセットを使用して、このパッケージ内のすべてのSubstanceグラフからコンテンツを生成できるようになります。
 * 公開されたパッケージは<b>完全にスタンドアロン</b>です。必要なすべてのリソースがファイルに埋め込まれています。 つまり、SBSファイルよりも簡単に共有できます。
-* Substance 3Dアセットからの出力は<b>完全に動的</b>にすることができます。 [解決策が設定されていません。表示されるパラメーターは変更できます。](../../compositing-graphs/compositing-graph-key-con/substance-compositing-graph-key-concepts.md) ただし、グラフを編集することはできなくなりました。
+* Substance 3Dアセットからの出力は<b>完全に動的</b>にすることができます。 [解決策が設定されていません。表示されるパラメーターは変更できます。](../../learning-tutorials/essentials/key-concepts/substance-graph-key-concepts.md) ただし、グラフを編集することはできなくなりました。
 * Substance 3Dのアセットは、Designer以外で、すべてのAdobeのSubstance 3D製品、Adobe Dimension、および[Substance連携](https://experienceleague.adobe.com/ja/docs/substance-3d/ecosystem/home)を備えたその他のアプリケーションで使用できます。
 * 公開は[書き出し](../../compositing-graphs/exporting-bitmaps/exporting-bitmaps.md)とは異なります。違いをよく理解してください。
 
